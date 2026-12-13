@@ -1,0 +1,15 @@
+{
+  "bit_count": 2440,
+  "bit_order": "bit j is (byte[j >> 3] >> (j & 7)) & 1 (LSB-first)",
+  "byte_length": 305,
+  "dataset_sha256": "beb6f56beff4d0c1a7e86cd4f61638860d2bb37647034bcdc2d7443d15977cf4",
+  "estimated_false_positive_rate": 9.813981829878286e-05,
+  "file": "evm.bloom",
+  "file_sha256": "f46479c2088e2d8d0816b1adb8f86d09d838ae92a580312083e7b40d5b8b467a",
+  "hash": "sha256",
+  "hash_count": 13,
+  "index_formula": "(h1 + i * h2) mod bit_count for i in 0..hash_count-1; h1 = uint32_be(sha256[0:4]), h2 = uint32_be(sha256[4:8])",
+  "item_count": 127,
+  "item_encoding": "UTF-8 bytes of address_normalized",
+  "target_false_positive_rate": 0.0001
+}

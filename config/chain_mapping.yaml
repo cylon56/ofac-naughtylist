@@ -16,6 +16,8 @@ direct_mappings:
   BSC: bsc
   TRX: tron
   SOL: solana
+  DOGE: dogecoin
+  BNB: bnb_beacon
 
 # Tickers that are multi-chain tokens — require address format inference
 multi_chain_tickers:

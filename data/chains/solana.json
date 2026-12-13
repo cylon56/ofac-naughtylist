@@ -1,12 +1,49 @@
 {
-  "address_count": 6,
+  "address_count": 4,
   "addresses": [
     {
       "address": "42RLPACwZPx3vYYmxSueqsogfynBDqXK298EDsNoyoHi",
+      "address_checksum": null,
+      "address_normalized": "42RLPACwZPx3vYYmxSueqsogfynBDqXK298EDsNoyoHi",
+      "chain": "solana",
+      "chains": [
+        "solana"
+      ],
       "date_listed": "2025-11-19",
-      "entity_id": 56360,
+      "entities": [
+        {
+          "aliases": [],
+          "comments": [],
+          "entity_designation_date": "2025-11-19",
+          "entity_id": "56360",
+          "entity_name": "Sokolovski Rolan",
+          "party_type": "Individual",
+          "programs": [
+            "ILLICIT-DRUGS-EO14059"
+          ],
+          "related_entities": [
+            {
+              "direction": "outgoing",
+              "entity_id": "56357",
+              "entity_name": "Wedding Ryan James",
+              "former": false,
+              "relation_type": "Providing support to"
+            },
+            {
+              "direction": "incoming",
+              "entity_id": "56368",
+              "entity_name": "2351885 ONTARIO INC",
+              "former": false,
+              "relation_type": "Owned or Controlled By"
+            }
+          ]
+        }
+      ],
+      "entity_designation_date": "2025-11-19",
+      "entity_id": "56360",
       "entity_name": "Sokolovski Rolan",
       "evm_compatible": false,
+      "first_seen": "2026-12-10",
       "ofac_tickers": [
         "SOL"
       ],
@@ -19,10 +56,34 @@
     },
     {
       "address": "6wjqWWra8ombzaw6VHrG5xpQ972jCYF6bbHiFCbWmr4U",
+      "address_checksum": null,
+      "address_normalized": "6wjqWWra8ombzaw6VHrG5xpQ972jCYF6bbHiFCbWmr4U",
+      "chain": "solana",
+      "chains": [
+        "solana"
+      ],
       "date_listed": "2026-08-07",
-      "entity_id": 58287,
+      "entities": [
+        {
+          "aliases": [
+            "Shelbit Exchange"
+          ],
+          "comments": [],
+          "entity_designation_date": "2026-08-07",
+          "entity_id": "58287",
+          "entity_name": "SHPS Shelbit",
+          "party_type": "Entity",
+          "programs": [
+            "SDGT"
+          ],
+          "related_entities": []
+        }
+      ],
+      "entity_designation_date": "2026-08-07",
+      "entity_id": "58287",
       "entity_name": "SHPS Shelbit",
       "evm_compatible": false,
+      "first_seen": "2026-12-10",
       "ofac_tickers": [
         "SOL"
       ],
@@ -34,43 +95,41 @@
       ]
     },
     {
-      "address": "DHzAVdEoL3PjGeLWNdEJwwMA1CeQ9J9Cpo",
-      "date_listed": "2026-07-13",
-      "entity_id": 57978,
-      "entity_name": "Rashevskyi Dmytro",
-      "evm_compatible": false,
-      "ofac_tickers": [
-        "DOGE"
-      ],
-      "programs": [
-        "CYBER4"
-      ],
-      "source_feature_ids": [
-        98896
-      ]
-    },
-    {
-      "address": "DTqpKQ96rqkTvHcohQQd9BksmgRjasHgGo",
-      "date_listed": "2026-07-13",
-      "entity_id": 57978,
-      "entity_name": "Rashevskyi Dmytro",
-      "evm_compatible": false,
-      "ofac_tickers": [
-        "DOGE"
-      ],
-      "programs": [
-        "CYBER4"
-      ],
-      "source_feature_ids": [
-        98900
-      ]
-    },
-    {
       "address": "Fc1EwQUZyTEagaDvA1utHXCcZNyG1x2PLt2DfNu1cJdH",
+      "address_checksum": null,
+      "address_normalized": "Fc1EwQUZyTEagaDvA1utHXCcZNyG1x2PLt2DfNu1cJdH",
+      "chain": "solana",
+      "chains": [
+        "solana"
+      ],
       "date_listed": "2026-07-13",
-      "entity_id": 57978,
+      "entities": [
+        {
+          "aliases": [
+            "Rashevsky Dmitry",
+            "Sorin Maksim",
+            "Chabanenko Roman",
+            "Walker Johny",
+            "johnyw255",
+            "jobberjobber777",
+            "rashdv7"
+          ],
+          "comments": [],
+          "entity_designation_date": "2026-07-13",
+          "entity_id": "57978",
+          "entity_name": "Rashevskyi Dmytro",
+          "party_type": "Individual",
+          "programs": [
+            "CYBER4"
+          ],
+          "related_entities": []
+        }
+      ],
+      "entity_designation_date": "2026-07-13",
+      "entity_id": "57978",
       "entity_name": "Rashevskyi Dmytro",
       "evm_compatible": false,
+      "first_seen": "2026-12-10",
       "ofac_tickers": [
         "SOL"
       ],
@@ -83,10 +142,40 @@
     },
     {
       "address": "FuCC7GoYwt5TsNTjWL23Xx9UKCvC18chjMEFPL3vJDCC",
+      "address_checksum": null,
+      "address_normalized": "FuCC7GoYwt5TsNTjWL23Xx9UKCvC18chjMEFPL3vJDCC",
+      "chain": "solana",
+      "chains": [
+        "solana"
+      ],
       "date_listed": "2026-07-13",
-      "entity_id": 57978,
+      "entities": [
+        {
+          "aliases": [
+            "Rashevsky Dmitry",
+            "Sorin Maksim",
+            "Chabanenko Roman",
+            "Walker Johny",
+            "johnyw255",
+            "jobberjobber777",
+            "rashdv7"
+          ],
+          "comments": [],
+          "entity_designation_date": "2026-07-13",
+          "entity_id": "57978",
+          "entity_name": "Rashevskyi Dmytro",
+          "party_type": "Individual",
+          "programs": [
+            "CYBER4"
+          ],
+          "related_entities": []
+        }
+      ],
+      "entity_designation_date": "2026-07-13",
+      "entity_id": "57978",
       "entity_name": "Rashevskyi Dmytro",
       "evm_compatible": false,
+      "first_seen": "2026-12-10",
       "ofac_tickers": [
         "SOL"
       ],
@@ -100,5 +189,5 @@
   ],
   "chain": "solana",
   "source_list": "SDN",
-  "source_xml_url": "https://www.treasury.gov/ofac/downloads/sanctions/1.0/sdn_advanced.xml"
+  "source_xml_url": "https://sanctionslistservice.ofac.treas.gov/api/publicationpreview/exports/sdn_advanced.xml"
 }

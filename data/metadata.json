@@ -4,19 +4,22 @@
     "bitcoin_cash": 7,
     "bitcoin_gold": 1,
     "bitcoin_sv": 1,
+    "bnb_beacon": 1,
     "dash": 5,
+    "dogecoin": 2,
     "ethereum": 127,
     "litecoin": 13,
     "monero": 11,
     "ripple": 1,
-    "solana": 6,
+    "solana": 4,
     "tron": 352,
-    "unknown": 1,
     "verge": 1,
     "zcash": 4
   },
-  "last_checked": "2026-12-13T13:03:22Z",
+  "dataset_sha256": "beb6f56beff4d0c1a7e86cd4f61638860d2bb37647034bcdc2d7443d15977cf4",
+  "last_checked": "2026-12-13T18:53:42Z",
   "last_updated": "2026-11-20T06:55:50Z",
+  "ofac_date_of_issue": "2026-12-10",
   "ofac_tickers_found": [
     "ARB",
     "BCH",
@@ -39,9 +42,11 @@
     "XVG",
     "ZEC"
   ],
-  "schema_version": "1.0.0",
+  "schema_version": "2.0.0",
   "source_list": "SDN",
-  "source_xml_url": "https://www.treasury.gov/ofac/downloads/sanctions/1.0/sdn_advanced.xml",
+  "source_xml_sha256": "6bd2972b60f5a2c606e533641d130f490489f2c2197e5cbf95f88132c0f1d418",
+  "source_xml_url": "https://sanctionslistservice.ofac.treas.gov/api/publicationpreview/exports/sdn_advanced.xml",
   "total_addresses": 1065,
-  "total_unique_entities": 114
+  "total_unique_entities": 114,
+  "unmapped_tickers": []
 }

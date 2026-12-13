@@ -1,0 +1,15 @@
+{
+  "bit_count": 20424,
+  "bit_order": "bit j is (byte[j >> 3] >> (j & 7)) & 1 (LSB-first)",
+  "byte_length": 2553,
+  "dataset_sha256": "beb6f56beff4d0c1a7e86cd4f61638860d2bb37647034bcdc2d7443d15977cf4",
+  "estimated_false_positive_rate": 9.978649280069e-05,
+  "file": "all.bloom",
+  "file_sha256": "0f68c8cd0fd8df05e4ad1413b71a2493fa3cb08ba6f37cb7dea97baf733a5ddc",
+  "hash": "sha256",
+  "hash_count": 13,
+  "index_formula": "(h1 + i * h2) mod bit_count for i in 0..hash_count-1; h1 = uint32_be(sha256[0:4]), h2 = uint32_be(sha256[4:8])",
+  "item_count": 1065,
+  "item_encoding": "UTF-8 bytes of address_normalized",
+  "target_false_positive_rate": 0.0001
+}

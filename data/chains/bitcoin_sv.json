@@ -3,10 +3,33 @@
   "addresses": [
     {
       "address": "12sjrrhoFEsedNRhtgwvvRqjFTh8fZTDX9",
+      "address_checksum": null,
+      "address_normalized": "12sjrrhoFEsedNRhtgwvvRqjFTh8fZTDX9",
+      "chain": "bitcoin_sv",
+      "chains": [
+        "bitcoin_sv"
+      ],
       "date_listed": "2020-09-10",
-      "entity_id": 29703,
+      "entities": [
+        {
+          "aliases": [],
+          "comments": [],
+          "entity_designation_date": "2020-09-10",
+          "entity_id": "29703",
+          "entity_name": "Andreyev Anton Nikolaeyvich",
+          "party_type": "Individual",
+          "programs": [
+            "CYBER2",
+            "ELECTION-EO13848"
+          ],
+          "related_entities": []
+        }
+      ],
+      "entity_designation_date": "2020-09-10",
+      "entity_id": "29703",
       "entity_name": "Andreyev Anton Nikolaeyvich",
       "evm_compatible": false,
+      "first_seen": "2026-12-10",
       "ofac_tickers": [
         "BSV"
       ],
@@ -21,5 +44,5 @@
   ],
   "chain": "bitcoin_sv",
   "source_list": "SDN",
-  "source_xml_url": "https://www.treasury.gov/ofac/downloads/sanctions/1.0/sdn_advanced.xml"
+  "source_xml_url": "https://sanctionslistservice.ofac.treas.gov/api/publicationpreview/exports/sdn_advanced.xml"
 }

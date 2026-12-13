@@ -1,0 +1,722 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>OFAC Naughty List — Sanctioned Crypto Address Screening</title>
+  <meta name="description" content="Free daily-updated U.S. Treasury OFAC SDN digital currency address lookup, k-anonymity screening API, MCP server, and open static exports." />
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --surface-2: #f1f5f9;
+      --border: #e2e8f0;
+      --text: #0f172a;
+      --muted: #475569;
+      --accent: #2563eb;
+      --accent-soft: #eff6ff;
+      --danger: #dc2626;
+      --danger-soft: #fef2f2;
+      --danger-border: #fecaca;
+      --warn: #b45309;
+      --warn-soft: #fffbeb;
+      --warn-border: #fde68a;
+      --ok: #15803d;
+      --ok-soft: #f0fdf4;
+      --ok-border: #bbf7d0;
+      --mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      --sans: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root:not([data-theme="light"]) {
+        --bg: #0b1120;
+        --surface: #111827;
+        --surface-2: #1e293b;
+        --border: #1f2937;
+        --text: #f1f5f9;
+        --muted: #94a3b8;
+        --accent: #60a5fa;
+        --accent-soft: #172554;
+        --danger: #f87171;
+        --danger-soft: #2a1215;
+        --danger-border: #7f1d1d;
+        --warn: #fbbf24;
+        --warn-soft: #271f09;
+        --warn-border: #78350f;
+        --ok: #4ade80;
+        --ok-soft: #0c2418;
+        --ok-border: #14532d;
+      }
+    }
+    :root[data-theme="dark"] {
+      --bg: #0b1120;
+      --surface: #111827;
+      --surface-2: #1e293b;
+      --border: #1f2937;
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+      --accent: #60a5fa;
+      --accent-soft: #172554;
+      --danger: #f87171;
+      --danger-soft: #2a1215;
+      --danger-border: #7f1d1d;
+      --warn: #fbbf24;
+      --warn-soft: #271f09;
+      --warn-border: #78350f;
+      --ok: #4ade80;
+      --ok-soft: #0c2418;
+      --ok-border: #14532d;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: var(--sans);
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    code, pre, .mono { font-family: var(--mono); }
+    .container { max-width: 1100px; margin: 0 auto; padding: 24px 18px 64px; }
+    header {
+      display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-start;
+      gap: 16px; margin-bottom: 24px; padding-bottom: 18px; border-bottom: 1px solid var(--border);
+    }
+    .brand h1 { margin: 0; font-size: 1.55rem; letter-spacing: -0.02em; display: flex; align-items: center; gap: 10px; }
+    .brand p { margin: 4px 0 0; color: var(--muted); font-size: 0.92rem; max-width: 640px; }
+    .pill {
+      display: inline-flex; align-items: center; gap: 6px; padding: 2px 9px;
+      border-radius: 999px; font-size: 0.75rem; font-weight: 600; border: 1px solid var(--border);
+      background: var(--surface-2); color: var(--muted);
+    }
+    .pill-danger { background: var(--danger-soft); color: var(--danger); border-color: var(--danger-border); }
+    .pill-ok { background: var(--ok-soft); color: var(--ok); border-color: var(--ok-border); }
+    .pill-warn { background: var(--warn-soft); color: var(--warn); border-color: var(--warn-border); }
+    .pill-accent { background: var(--accent-soft); color: var(--accent); border-color: transparent; }
+    .header-actions { display: flex; gap: 8px; align-items: center; }
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+      padding: 8px 13px; border-radius: 8px; border: 1px solid var(--border);
+      background: var(--surface); color: var(--text); font-size: 0.85rem; font-weight: 600;
+      cursor: pointer; transition: border-color .15s, background .15s;
+    }
+    .btn:hover { border-color: var(--accent); }
+    .btn-primary { background: var(--accent); color: #fff; border-color: var(--accent); }
+    .btn-primary:hover { opacity: 0.92; }
+    .btn-sm { padding: 4px 9px; font-size: 0.78rem; border-radius: 6px; }
+    .stats-grid {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
+      gap: 12px; margin-bottom: 22px;
+    }
+    .stat-card {
+      background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 14px 16px;
+    }
+    .stat-label { font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.05em; color: var(--muted); }
+    .stat-value { font-size: 1.35rem; font-weight: 700; margin-top: 2px; font-variant-numeric: tabular-nums; }
+    .stat-sub { font-size: 0.78rem; color: var(--muted); margin-top: 2px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+    .card {
+      background: var(--surface); border: 1px solid var(--border); border-radius: 12px;
+      padding: 18px 20px; margin-bottom: 20px;
+    }
+    .card-header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 10px; margin-bottom: 14px; }
+    .card-title { margin: 0; font-size: 1.05rem; font-weight: 700; }
+    .lookup-form { display: flex; gap: 8px; flex-wrap: wrap; }
+    .input, select {
+      background: var(--bg); color: var(--text); border: 1px solid var(--border);
+      border-radius: 8px; padding: 10px 12px; font-size: 0.92rem; outline: none;
+    }
+    .input:focus, select:focus { border-color: var(--accent); }
+    .lookup-input { flex: 1; min-width: 240px; font-family: var(--mono); }
+    .examples { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; align-items: center; font-size: 0.78rem; color: var(--muted); }
+    .example-btn {
+      background: var(--surface-2); border: 1px solid var(--border); color: var(--text);
+      border-radius: 6px; padding: 3px 8px; font-size: 0.76rem; font-family: var(--mono); cursor: pointer;
+    }
+    .example-btn:hover { border-color: var(--accent); }
+    .result-box {
+      margin-top: 16px; border-radius: 10px; padding: 16px; border: 1px solid var(--border);
+      display: none;
+    }
+    .result-box.visible { display: block; }
+    .result-box.sanctioned { background: var(--danger-soft); border-color: var(--danger-border); }
+    .result-box.clean { background: var(--ok-soft); border-color: var(--ok-border); }
+    .warning-banner {
+      margin-top: 12px; padding: 10px 12px; border-radius: 8px;
+      background: var(--warn-soft); border: 1px solid var(--warn-border); color: var(--warn);
+      font-size: 0.85rem;
+    }
+    .meta-kv { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 10px; margin-top: 12px; }
+    .kv-item { background: var(--surface); border: 1px solid var(--border); border-radius: 8px; padding: 9px 11px; }
+    .kv-label { font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); }
+    .kv-val { font-size: 0.86rem; font-weight: 600; word-break: break-word; margin-top: 2px; }
+    .entity-card {
+      margin-top: 10px; background: var(--surface); border: 1px solid var(--border);
+      border-radius: 8px; padding: 12px 14px;
+    }
+    .entity-card h4 { margin: 0 0 6px; font-size: 0.94rem; display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+    .entity-detail { font-size: 0.83rem; color: var(--muted); margin: 4px 0; }
+    .entity-detail strong { color: var(--text); }
+    .filters { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 12px; }
+    .filters .input { flex: 1; min-width: 200px; padding: 8px 11px; font-size: 0.86rem; }
+    .filters select { padding: 8px 10px; font-size: 0.86rem; }
+    .table-wrap { overflow-x: auto; border: 1px solid var(--border); border-radius: 8px; }
+    table { width: 100%; border-collapse: collapse; font-size: 0.84rem; }
+    th, td { text-align: left; padding: 9px 11px; border-bottom: 1px solid var(--border); vertical-align: top; }
+    th { background: var(--surface-2); font-size: 0.74rem; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); }
+    tbody tr { cursor: pointer; }
+    tbody tr:hover { background: var(--surface-2); }
+    tbody tr:last-child td { border-bottom: none; }
+    .addr-cell { font-family: var(--mono); font-size: 0.8rem; word-break: break-all; max-width: 340px; }
+    .pager { display: flex; justify-content: space-between; align-items: center; gap: 10px; margin-top: 12px; font-size: 0.83rem; color: var(--muted); }
+    .two-col { display: grid; grid-template-columns: repeat(auto-fit, minmax(310px, 1fr)); gap: 18px; }
+    .changelog-list { list-style: none; padding: 0; margin: 8px 0 0; max-height: 220px; overflow-y: auto; }
+    .changelog-list li {
+      padding: 6px 8px; border-radius: 6px; border: 1px solid var(--border);
+      margin-bottom: 6px; font-size: 0.8rem; display: flex; justify-content: space-between; gap: 8px; cursor: pointer;
+    }
+    .changelog-list li:hover { border-color: var(--accent); }
+    .snippet-tabs { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 10px; }
+    .tab-btn {
+      padding: 5px 10px; border-radius: 6px; border: 1px solid var(--border);
+      background: var(--surface-2); color: var(--muted); font-size: 0.8rem; font-weight: 600; cursor: pointer;
+    }
+    .tab-btn.active { background: var(--accent); color: #fff; border-color: var(--accent); }
+    pre.code-block {
+      margin: 0; padding: 13px; border-radius: 8px; background: var(--bg);
+      border: 1px solid var(--border); overflow-x: auto; font-size: 0.8rem; line-height: 1.5;
+    }
+    .export-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 10px; }
+    .export-link {
+      display: block; padding: 10px 12px; border-radius: 8px; border: 1px solid var(--border);
+      background: var(--bg); color: var(--text); text-decoration: none;
+    }
+    .export-link:hover { border-color: var(--accent); text-decoration: none; }
+    .export-link strong { display: block; font-size: 0.86rem; font-family: var(--mono); color: var(--accent); }
+    .export-link span { display: block; font-size: 0.78rem; color: var(--muted); margin-top: 2px; }
+    footer {
+      margin-top: 28px; padding-top: 16px; border-top: 1px solid var(--border);
+      font-size: 0.8rem; color: var(--muted); display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <h1>OFAC Naughty List <span class="pill pill-danger" id="status-pill">Loading…</span></h1>
+        <p>Open-source U.S. Treasury OFAC SDN digital currency sanctions lookup, k-anonymity screening API, MCP server, and static exports.</p>
+      </div>
+      <div class="header-actions">
+        <a class="btn btn-sm" href="/openapi.json">OpenAPI</a>
+        <a class="btn btn-sm" href="/llms.txt">llms.txt</a>
+        <button class="btn btn-sm" id="theme-toggle" type="button" title="Toggle light/dark theme">Theme</button>
+      </div>
+    </header>
+
+    <section class="stats-grid" aria-label="Dataset summary">
+      <div class="stat-card">
+        <div class="stat-label">Sanctioned Addresses</div>
+        <div class="stat-value" id="stat-addresses">—</div>
+        <div class="stat-sub" id="stat-chains">—</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-label">Unique Entities</div>
+        <div class="stat-value" id="stat-entities">—</div>
+        <div class="stat-sub" id="stat-tickers">—</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-label">OFAC Date of Issue</div>
+        <div class="stat-value" id="stat-issue">—</div>
+        <div class="stat-sub" id="stat-updated">—</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-label">Dataset SHA-256</div>
+        <div class="stat-value mono" style="font-size:1rem;padding-top:4px" id="stat-sha">—</div>
+        <div class="stat-sub" id="stat-schema">—</div>
+      </div>
+    </section>
+
+    <section class="card" aria-label="Instant address lookup">
+      <div class="card-header">
+        <h2 class="card-title">Instant Address Lookup</h2>
+        <span class="pill">In-browser · zero network roundtrip</span>
+      </div>
+      <form class="lookup-form" id="lookup-form">
+        <input class="input lookup-input" id="lookup-input" type="text" placeholder="Paste any 0x, bc1, BTC, TRX, SOL, XMR… address" autocomplete="off" spellcheck="false" />
+        <button class="btn btn-primary" type="submit">Check Address</button>
+        <button class="btn" id="lookup-clear" type="button">Clear</button>
+      </form>
+      <div class="examples" id="example-pills"></div>
+      <div class="result-box" id="lookup-result" aria-live="polite"></div>
+    </section>
+
+    <section class="card" aria-label="Sanctioned addresses browser">
+      <div class="card-header">
+        <h2 class="card-title">Browse Sanctioned Addresses</h2>
+        <span class="pill" id="table-count">0 matching</span>
+      </div>
+      <div class="filters">
+        <input class="input" id="filter-search" type="search" placeholder="Filter by address, entity, alias, ID, or ticker…" />
+        <select id="filter-chain" aria-label="Filter by chain"><option value="">All chains</option></select>
+        <select id="filter-program" aria-label="Filter by sanctions program"><option value="">All programs</option></select>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Address</th>
+              <th>Chain</th>
+              <th>Entity</th>
+              <th>Programs</th>
+              <th>Listed</th>
+            </tr>
+          </thead>
+          <tbody id="table-body">
+            <tr><td colspan="5" style="color:var(--muted)">Loading dataset…</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="pager">
+        <span id="pager-info">—</span>
+        <div style="display:flex;gap:6px">
+          <button class="btn btn-sm" id="prev-page" type="button">Prev</button>
+          <button class="btn btn-sm" id="next-page" type="button">Next</button>
+        </div>
+      </div>
+    </section>
+
+    <div class="two-col">
+      <section class="card" aria-label="Latest additions and delistings">
+        <div class="card-header">
+          <h2 class="card-title">Latest Additions &amp; Delistings</h2>
+          <span class="pill" id="changelog-date">—</span>
+        </div>
+        <div id="changelog-panel" style="font-size:0.86rem;color:var(--muted)">Loading changelog…</div>
+      </section>
+
+      <section class="card" aria-label="Developer API and MCP snippets">
+        <div class="card-header">
+          <h2 class="card-title">API, k-Anonymity &amp; MCP</h2>
+          <button class="btn btn-sm" id="copy-snippet" type="button">Copy</button>
+        </div>
+        <div class="snippet-tabs" role="tablist">
+          <button class="tab-btn active" data-tab="curl" type="button">curl</button>
+          <button class="tab-btn" data-tab="batch" type="button">Batch</button>
+          <button class="tab-btn" data-tab="kanon" type="button">k-Anonymity</button>
+          <button class="tab-btn" data-tab="mcp" type="button">MCP</button>
+        </div>
+        <pre class="code-block"><code id="snippet-code"></code></pre>
+      </section>
+    </div>
+
+    <section class="card" aria-label="Static data exports">
+      <div class="card-header">
+        <h2 class="card-title">Static Exports &amp; Feeds</h2>
+        <span class="pill">CORS * · ETag · SWR cached</span>
+      </div>
+      <div class="export-grid">
+        <a class="export-link" href="/all_addresses.json"><strong>/all_addresses.json</strong><span>Complete combined address dataset</span></a>
+        <a class="export-link" href="/chains/evm.json"><strong>/chains/evm.json</strong><span>Consolidated EVM-compatible addresses</span></a>
+        <a class="export-link" href="/exports/naughtylist.sqlite"><strong>/exports/naughtylist.sqlite</strong><span>Queryable SQLite database export</span></a>
+        <a class="export-link" href="/feed.xml"><strong>/feed.xml</strong><span>Atom/RSS feed of sanctions updates</span></a>
+        <a class="export-link" href="/llms.txt"><strong>/llms.txt</strong><span>Agent-friendly API &amp; schema guide</span></a>
+        <a class="export-link" href="/openapi.json"><strong>/openapi.json</strong><span>OpenAPI 3.1.0 specification</span></a>
+        <a class="export-link" href="/by-address.json"><strong>/by-address.json</strong><span>Normalized O(1) lookup dictionary</span></a>
+        <a class="export-link" href="/entities.json"><strong>/entities.json</strong><span>Sanctioned entities &amp; wallet index</span></a>
+      </div>
+    </section>
+
+    <footer>
+      <div id="footer-provenance">Source: U.S. Treasury OFAC SDN Advanced XML</div>
+      <div>Informational use only — verify legal compliance directly with <a href="https://ofac.treasury.gov/" target="_blank" rel="noopener">OFAC</a>.</div>
+    </footer>
+  </div>
+
+  <script>
+    (() => {
+      const EVM_RE = /^0x[0-9a-fA-F]{40}$/;
+      const BECH32_RE = /^(?:bc1|tb1|ltc1)[0-9a-zA-Z]+$/i;
+      const PAGE_SIZE = 25;
+
+      const state = {
+        meta: null,
+        byAddress: {},
+        records: [],
+        filtered: [],
+        page: 1,
+        activeTab: "curl",
+        sampleAddr: "0x8589427373d6d84e98730d7795d8f6f8731fda16",
+      };
+
+      const $ = (id) => document.getElementById(id);
+      const esc = (s) =>
+        String(s ?? "")
+          .replace(/&/g, "&amp;")
+          .replace(/</g, "&lt;")
+          .replace(/>/g, "&gt;")
+          .replace(/"/g, "&quot;")
+          .replace(/'/g, "&#39;");
+
+      function normalizeAddress(addr) {
+        const trimmed = String(addr || "").trim();
+        return EVM_RE.test(trimmed) || BECH32_RE.test(trimmed) ? trimmed.toLowerCase() : trimmed;
+      }
+
+      function aliasLabel(a) {
+        return typeof a === "string" ? a : a?.name || "";
+      }
+
+      // Theme toggle
+      const root = document.documentElement;
+      const savedTheme = localStorage.getItem("ofac-theme");
+      if (savedTheme === "dark" || savedTheme === "light") root.dataset.theme = savedTheme;
+      $("theme-toggle").addEventListener("click", () => {
+        const isDark =
+          root.dataset.theme === "dark" ||
+          (!root.dataset.theme && window.matchMedia("(prefers-color-scheme: dark)").matches);
+        root.dataset.theme = isDark ? "light" : "dark";
+        localStorage.setItem("ofac-theme", root.dataset.theme);
+      });
+
+      // Snippets
+      function buildSnippets() {
+        const origin = window.location.origin;
+        const addr = state.sampleAddr;
+        return {
+          curl: `curl -s "${origin}/v1/check/${addr}" | jq`,
+          batch: `curl -s -X POST "${origin}/v1/check/batch" \\\n  -H "Content-Type: application/json" \\\n  -d '{"addresses":["${addr}","0x0000000000000000000000000000000000000000"]}' | jq`,
+          kanon: `# Privacy-preserving HIBP-style lookup (full address never sent)\nADDR="$(printf '%s' "${addr}" | tr '[:upper:]' '[:lower:]')"\nHASH="$(printf '%s' "$ADDR" | shasum -a 256 | awk '{print $1}')"\ncurl -s "${origin}/v1/hash-prefix/\${HASH:0:5}" | grep -q "$HASH" && echo "SANCTIONED" || echo "CLEAN"`,
+          mcp: `// Streamable HTTP MCP client config (protocolVersion: 2025-03-26)\n{\n  "mcpServers": {\n    "ofac-naughtylist": {\n      "type": "http",\n      "url": "${origin}/mcp"\n    }\n  }\n}`,
+        };
+      }
+
+      function renderSnippet() {
+        $("snippet-code").textContent = buildSnippets()[state.activeTab];
+      }
+
+      document.querySelectorAll(".tab-btn").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          document.querySelectorAll(".tab-btn").forEach((b) => b.classList.remove("active"));
+          btn.classList.add("active");
+          state.activeTab = btn.dataset.tab;
+          renderSnippet();
+        });
+      });
+
+      $("copy-snippet").addEventListener("click", async () => {
+        try {
+          await navigator.clipboard.writeText($("snippet-code").textContent);
+          $("copy-snippet").textContent = "Copied!";
+          setTimeout(() => ($("copy-snippet").textContent = "Copy"), 1500);
+        } catch {
+          $("copy-snippet").textContent = "Copy failed";
+        }
+      });
+
+      // Instant lookup rendering
+      function runLookup(rawQuery, pushUrl = false) {
+        const box = $("lookup-result");
+        const query = String(rawQuery || "").trim();
+        if (!query) {
+          box.className = "result-box";
+          box.innerHTML = "";
+          return;
+        }
+        const normalized = normalizeAddress(query);
+        const match = state.byAddress[normalized] || null;
+        if (pushUrl) {
+          const url = new URL(window.location.href);
+          url.searchParams.set("address", query);
+          window.history.replaceState(null, "", url);
+        }
+        if (!match) {
+          box.className = "result-box visible clean";
+          box.innerHTML = `
+            <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap">
+              <span class="pill pill-ok">NOT ON LIST</span>
+              <span class="mono" style="font-size:0.86rem;word-break:break-all">${esc(normalized)}</span>
+            </div>
+            <p style="margin:8px 0 0;font-size:0.85rem;color:var(--muted)">
+              No exact match found in the current OFAC SDN digital currency dataset. Absence from this list does not guarantee an address is risk-free or not indirectly linked to sanctioned parties.
+            </p>`;
+          return;
+        }
+
+        const entities = Array.isArray(match.entities) && match.entities.length
+          ? match.entities
+          : [{
+              entity_id: match.entity_id,
+              entity_name: match.entity_name,
+              programs: match.programs || [],
+              entity_designation_date: match.entity_designation_date,
+              aliases: [],
+              comments: null,
+              related_entities: [],
+            }];
+
+        const chains = Array.isArray(match.chains) && match.chains.length ? match.chains : [match.chain].filter(Boolean);
+        const tickers = Array.isArray(match.ofac_tickers) ? match.ofac_tickers : [];
+        const evmBanner = match.evm_compatible
+          ? `<div class="warning-banner"><strong>EVM Cross-Chain Warning:</strong> This <code>0x</code> address is EVM-compatible. Treat it as sanctioned across <strong>all</strong> EVM networks (Ethereum, Arbitrum, Optimism, Polygon, Base, BSC, Avalanche, etc.), not only the ticker listed by OFAC.</div>`
+          : "";
+
+        const entitiesHtml = entities.map((e) => {
+          const progs = (e.programs || []).map((p) => `<span class="pill pill-danger">${esc(p)}</span>`).join(" ");
+          const aliases = (e.aliases || []).map(aliasLabel).filter(Boolean);
+          const related = (e.related_entities || []).map((r) => (typeof r === "string" ? r : r?.entity_name || r?.name || JSON.stringify(r))).filter(Boolean);
+          return `
+            <div class="entity-card">
+              <h4>
+                <span>${esc(e.entity_name || "Unknown Entity")}</span>
+                ${e.entity_id != null ? `<span class="pill mono">ID ${esc(e.entity_id)}</span>` : ""}
+                ${e.party_type ? `<span class="pill">${esc(e.party_type)}</span>` : ""}
+                ${progs}
+              </h4>
+              ${e.entity_designation_date ? `<div class="entity-detail"><strong>Designation date:</strong> ${esc(e.entity_designation_date)}</div>` : ""}
+              ${aliases.length ? `<div class="entity-detail"><strong>Aliases:</strong> ${esc(aliases.join("; "))}</div>` : ""}
+              ${e.comments ? `<div class="entity-detail"><strong>OFAC remarks:</strong> ${esc(e.comments)}</div>` : ""}
+              ${related.length ? `<div class="entity-detail"><strong>Related entities:</strong> ${esc(related.join(", "))}</div>` : ""}
+            </div>`;
+        }).join("");
+
+        box.className = "result-box visible sanctioned";
+        box.innerHTML = `
+          <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap">
+            <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap">
+              <span class="pill pill-danger">SANCTIONED</span>
+              <span class="mono" style="font-size:0.88rem;font-weight:700;word-break:break-all">${esc(match.address || normalized)}</span>
+            </div>
+            <span class="pill mono">${esc(chains.join(", ") || "unknown")}</span>
+          </div>
+          ${evmBanner}
+          <div class="meta-kv">
+            <div class="kv-item"><div class="kv-label">Normalized</div><div class="kv-val mono">${esc(match.address_normalized || normalized)}</div></div>
+            <div class="kv-item"><div class="kv-label">OFAC Tickers</div><div class="kv-val mono">${esc(tickers.join(", ") || "—")}</div></div>
+            <div class="kv-item"><div class="kv-label">Date Listed</div><div class="kv-val">${esc(match.date_listed || "—")}</div></div>
+            <div class="kv-item"><div class="kv-label">First Seen</div><div class="kv-val">${esc(match.first_seen || match.entity_designation_date || "—")}</div></div>
+          </div>
+          ${entitiesHtml}`;
+      }
+
+      $("lookup-form").addEventListener("submit", (e) => {
+        e.preventDefault();
+        runLookup($("lookup-input").value, true);
+      });
+      $("lookup-input").addEventListener("input", () => {
+        const val = $("lookup-input").value.trim();
+        if (val.length >= 20) runLookup(val, false);
+        else if (!val) runLookup("", false);
+      });
+      $("lookup-clear").addEventListener("click", () => {
+        $("lookup-input").value = "";
+        runLookup("", false);
+        const url = new URL(window.location.href);
+        url.searchParams.delete("address");
+        window.history.replaceState(null, "", url);
+      });
+
+      // Filterable table
+      function applyFilters() {
+        const q = $("filter-search").value.trim().toLowerCase();
+        const chain = $("filter-chain").value;
+        const program = $("filter-program").value;
+        state.filtered = state.records.filter((r) => {
+          if (chain) {
+            const cList = Array.isArray(r.chains) && r.chains.length ? r.chains : [r.chain];
+            if (!cList.includes(chain)) return false;
+          }
+          if (program && !(r.programs || []).includes(program)) return false;
+          if (q && !r._search.includes(q)) return false;
+          return true;
+        });
+        state.page = 1;
+        renderTable();
+      }
+
+      function renderTable() {
+        const total = state.filtered.length;
+        const pages = Math.max(1, Math.ceil(total / PAGE_SIZE));
+        state.page = Math.min(state.page, pages);
+        const start = (state.page - 1) * PAGE_SIZE;
+        const rows = state.filtered.slice(start, start + PAGE_SIZE);
+        $("table-count").textContent = `${total.toLocaleString()} matching`;
+        $("pager-info").textContent = total
+          ? `Showing ${start + 1}–${Math.min(start + PAGE_SIZE, total)} of ${total.toLocaleString()} (Page ${state.page}/${pages})`
+          : "No matching addresses";
+        $("prev-page").disabled = state.page <= 1;
+        $("next-page").disabled = state.page >= pages;
+
+        if (!rows.length) {
+          $("table-body").innerHTML = `<tr><td colspan="5" style="color:var(--muted)">No addresses match the current filters.</td></tr>`;
+          return;
+        }
+        $("table-body").innerHTML = rows.map((r) => `
+          <tr data-addr="${esc(r.address || r.address_normalized)}">
+            <td class="addr-cell">${esc(r.address || r.address_normalized)}</td>
+            <td><span class="pill">${esc(r.chain || "unknown")}</span>${r.evm_compatible ? ' <span class="pill pill-warn">EVM</span>' : ""}</td>
+            <td>${esc(r.entity_name || "—")}</td>
+            <td>${(r.programs || []).slice(0, 3).map((p) => `<span class="pill">${esc(p)}</span>`).join(" ")}</td>
+            <td class="mono" style="white-space:nowrap">${esc(r.date_listed || "—")}</td>
+          </tr>`).join("");
+      }
+
+      $("table-body").addEventListener("click", (e) => {
+        const tr = e.target.closest("tr[data-addr]");
+        if (!tr) return;
+        $("lookup-input").value = tr.dataset.addr;
+        runLookup(tr.dataset.addr, true);
+        $("lookup-input").scrollIntoView({ behavior: "smooth", block: "center" });
+      });
+      $("filter-search").addEventListener("input", applyFilters);
+      $("filter-chain").addEventListener("change", applyFilters);
+      $("filter-program").addEventListener("change", applyFilters);
+      $("prev-page").addEventListener("click", () => { if (state.page > 1) { state.page--; renderTable(); } });
+      $("next-page").addEventListener("click", () => { state.page++; renderTable(); });
+
+      function renderChangelog(changelog) {
+        const el = $("changelog-panel");
+        if (!changelog) {
+          $("changelog-date").textContent = "No diff yet";
+          el.textContent = "No recent changelog snapshot has been published yet.";
+          return;
+        }
+        $("changelog-date").textContent = changelog.date || changelog.ofac_date_of_issue || "Latest";
+        const added = Array.isArray(changelog.added) ? changelog.added : [];
+        const removed = Array.isArray(changelog.removed) ? changelog.removed : [];
+        const itemHtml = (item, kind) => {
+          const addr = typeof item === "string" ? item : item.address || item.address_normalized || "";
+          const name = typeof item === "object" ? item.entity_name || "" : "";
+          const cls = kind === "add" ? "pill-danger" : "pill-ok";
+          const sign = kind === "add" ? "+" : "−";
+          return `<li data-addr="${esc(addr)}"><span class="mono" style="overflow:hidden;text-overflow:ellipsis">${esc(addr)}</span><span class="pill ${cls}">${sign} ${esc(name || kind)}</span></li>`;
+        };
+        el.innerHTML = `
+          <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:8px">
+            <span class="pill pill-danger">+${esc(changelog.added_count ?? added.length)} added</span>
+            <span class="pill pill-ok">−${esc(changelog.removed_count ?? removed.length)} removed</span>
+            ${changelog.ofac_date_of_issue ? `<span class="pill">OFAC ${esc(changelog.ofac_date_of_issue)}</span>` : ""}
+          </div>
+          ${added.length ? `<strong style="font-size:0.78rem;color:var(--text)">Added</strong><ul class="changelog-list">${added.slice(0, 15).map((x) => itemHtml(x, "add")).join("")}</ul>` : ""}
+          ${removed.length ? `<strong style="font-size:0.78rem;color:var(--text)">Removed</strong><ul class="changelog-list">${removed.slice(0, 15).map((x) => itemHtml(x, "rem")).join("")}</ul>` : ""}
+          ${!added.length && !removed.length ? `<p style="margin:6px 0 0">No additions or delistings in the latest update.</p>` : ""}`;
+        el.querySelectorAll("li[data-addr]").forEach((li) => {
+          li.addEventListener("click", () => {
+            if (!li.dataset.addr) return;
+            $("lookup-input").value = li.dataset.addr;
+            runLookup(li.dataset.addr, true);
+            $("lookup-input").scrollIntoView({ behavior: "smooth", block: "center" });
+          });
+        });
+      }
+
+      // Bootstrap data
+      async function init() {
+        renderSnippet();
+        try {
+          const [metaRes, byAddrRes, changelogRes] = await Promise.all([
+            fetch("/metadata.json"),
+            fetch("/by-address.json"),
+            fetch("/changelog/latest.json").catch(() => null),
+          ]);
+          if (!metaRes.ok || !byAddrRes.ok) throw new Error("Failed to load dataset JSON");
+          state.meta = await metaRes.json();
+          state.byAddress = await byAddrRes.json();
+          const changelog = changelogRes && changelogRes.ok ? await changelogRes.json() : null;
+
+          // Populate summary stats
+          const chainEntries = Object.entries(state.meta.chains || {});
+          const activeChains = chainEntries.filter(([, v]) => (typeof v === "number" ? v > 0 : (v?.count ?? v?.address_count ?? 1) > 0)).length;
+          $("status-pill").textContent = `${(state.meta.total_addresses ?? Object.keys(state.byAddress).length).toLocaleString()} addresses`;
+          $("stat-addresses").textContent = (state.meta.total_addresses ?? Object.keys(state.byAddress).length).toLocaleString();
+          $("stat-chains").textContent = `${activeChains} active chains`;
+          $("stat-entities").textContent = (state.meta.total_unique_entities ?? "—").toLocaleString();
+          $("stat-tickers").textContent = `${(state.meta.ofac_tickers_found || []).length} OFAC tickers`;
+          $("stat-issue").textContent = state.meta.ofac_date_of_issue || (state.meta.last_updated || "").slice(0, 10) || "—";
+          $("stat-updated").textContent = state.meta.last_updated ? `Updated ${state.meta.last_updated.replace("T", " ").slice(0, 19)} UTC` : "—";
+          const sha = state.meta.dataset_sha256 || "";
+          $("stat-sha").textContent = sha ? `${sha.slice(0, 12)}…` : "—";
+          $("stat-sha").title = sha;
+          $("stat-schema").textContent = `Schema v${state.meta.schema_version || "1.0.0"}`;
+          $("footer-provenance").textContent = `OFAC issue ${state.meta.ofac_date_of_issue || "N/A"} · Schema ${state.meta.schema_version || "1.0.0"}${sha ? ` · SHA-256 ${sha.slice(0, 16)}…` : ""}`;
+
+          // Build flat list & filter options
+          const chainSet = new Set();
+          const progSet = new Set();
+          state.records = Object.entries(state.byAddress).map(([normKey, rec]) => {
+            const chains = Array.isArray(rec.chains) && rec.chains.length ? rec.chains : [rec.chain || "unknown"];
+            chains.forEach((c) => chainSet.add(c));
+            (rec.programs || []).forEach((p) => progSet.add(p));
+            const aliasTexts = (rec.entities || []).flatMap((e) => (e.aliases || []).map(aliasLabel));
+            return {
+              ...rec,
+              address_normalized: rec.address_normalized || normKey,
+              _search: [
+                rec.address,
+                normKey,
+                rec.entity_name,
+                rec.entity_id,
+                ...(rec.ofac_tickers || []),
+                ...(rec.programs || []),
+                ...aliasTexts,
+              ].filter(Boolean).join(" ").toLowerCase(),
+            };
+          });
+
+          // Populate dropdowns
+          [...chainSet].sort().forEach((c) => {
+            const opt = document.createElement("option");
+            opt.value = c;
+            opt.textContent = c;
+            $("filter-chain").appendChild(opt);
+          });
+          [...progSet].sort().forEach((p) => {
+            const opt = document.createElement("option");
+            opt.value = p;
+            opt.textContent = p;
+            $("filter-program").appendChild(opt);
+          });
+
+          // Quick examples from actual data
+          const sampleEvm = state.records.find((r) => r.evm_compatible);
+          const sampleBtc = state.records.find((r) => r.chain === "bitcoin");
+          const sampleTrx = state.records.find((r) => r.chain === "tron");
+          const samples = [sampleEvm, sampleBtc, sampleTrx].filter(Boolean);
+          if (samples[0]) {
+            state.sampleAddr = samples[0].address || samples[0].address_normalized;
+            renderSnippet();
+          }
+          if (samples.length) {
+            $("example-pills").innerHTML = `<span>Try:</span>` + samples.map((s) =>
+              `<button class="example-btn" type="button" data-addr="${esc(s.address || s.address_normalized)}">${esc(s.chain)}: ${esc((s.address || s.address_normalized).slice(0, 12))}…</button>`
+            ).join("");
+            $("example-pills").querySelectorAll(".example-btn").forEach((b) => {
+              b.addEventListener("click", () => {
+                $("lookup-input").value = b.dataset.addr;
+                runLookup(b.dataset.addr, true);
+              });
+            });
+          }
+
+          applyFilters();
+          renderChangelog(changelog);
+
+          const initialAddr = new URLSearchParams(window.location.search).get("address");
+          if (initialAddr) {
+            $("lookup-input").value = initialAddr;
+            runLookup(initialAddr, false);
+          }
+        } catch (err) {
+          $("status-pill").textContent = "Load error";
+          $("table-body").innerHTML = `<tr><td colspan="5" style="color:var(--danger)">Could not load static dataset files (${esc(err.message)}).</td></tr>`;
+          $("changelog-panel").textContent = "Unavailable.";
+        }
+      }
+
+      init();
+    })();
+  </script>
+</body>
+</html>

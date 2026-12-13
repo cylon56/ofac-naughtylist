@@ -3,10 +3,34 @@
   "addresses": [
     {
       "address": "GPwg61XoHqQPNmAucFACuQ5H9sGCDv9TpS",
+      "address_checksum": null,
+      "address_normalized": "GPwg61XoHqQPNmAucFACuQ5H9sGCDv9TpS",
+      "chain": "bitcoin_gold",
+      "chains": [
+        "bitcoin_gold"
+      ],
       "date_listed": "2020-09-16",
-      "entity_id": 29585,
+      "entities": [
+        {
+          "aliases": [
+            "Karasavidi Dmitriy"
+          ],
+          "comments": [],
+          "entity_designation_date": "2020-09-16",
+          "entity_id": "29585",
+          "entity_name": "KARASAVIDI Dmitrii",
+          "party_type": "Individual",
+          "programs": [
+            "CYBER2"
+          ],
+          "related_entities": []
+        }
+      ],
+      "entity_designation_date": "2020-09-16",
+      "entity_id": "29585",
       "entity_name": "KARASAVIDI Dmitrii",
       "evm_compatible": false,
+      "first_seen": "2026-12-10",
       "ofac_tickers": [
         "BTG"
       ],
@@ -20,5 +44,5 @@
   ],
   "chain": "bitcoin_gold",
   "source_list": "SDN",
-  "source_xml_url": "https://www.treasury.gov/ofac/downloads/sanctions/1.0/sdn_advanced.xml"
+  "source_xml_url": "https://sanctionslistservice.ofac.treas.gov/api/publicationpreview/exports/sdn_advanced.xml"
 }

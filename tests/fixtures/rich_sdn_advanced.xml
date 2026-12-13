@@ -1,0 +1,220 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<Sanctions xmlns="https://sanctionslistservice.ofac.treas.gov/api/PublicationPreview/exports/ADVANCED_XML" Version="3">
+  <!-- Production format: DateOfIssue uses child elements -->
+  <DateOfIssue CalendarTypeID="1">
+    <Year>2026</Year>
+    <Month>12</Month>
+    <Day>10</Day>
+  </DateOfIssue>
+
+  <ReferenceValueSets>
+    <AliasTypeValues>
+      <AliasType ID="1400">A.K.A.</AliasType>
+      <AliasType ID="1403">Name</AliasType>
+    </AliasTypeValues>
+    <FeatureTypeValues>
+      <FeatureType ID="345" FeatureTypeGroupID="1">Digital Currency Address - ETH</FeatureType>
+      <FeatureType ID="887" FeatureTypeGroupID="1">Digital Currency Address - USDT</FeatureType>
+      <FeatureType ID="1200" FeatureTypeGroupID="1">Digital Currency Address - DOGE</FeatureType>
+      <FeatureType ID="1201" FeatureTypeGroupID="1">Digital Currency Address - BNB</FeatureType>
+      <FeatureType ID="1202" FeatureTypeGroupID="1">Digital Currency Address - NEWCOIN</FeatureType>
+      <FeatureType ID="21" FeatureTypeGroupID="1">Email Address</FeatureType>
+    </FeatureTypeValues>
+    <PartySubTypeValues>
+      <PartySubType ID="1" PartyTypeID="4">Vessel</PartySubType>
+      <PartySubType ID="2" PartyTypeID="4">Aircraft</PartySubType>
+      <PartySubType ID="3" PartyTypeID="2">Unknown</PartySubType>
+      <PartySubType ID="4" PartyTypeID="1">Unknown</PartySubType>
+    </PartySubTypeValues>
+    <PartyTypeValues>
+      <PartyType ID="1">Individual</PartyType>
+      <PartyType ID="2">Entity</PartyType>
+      <PartyType ID="4">Transport</PartyType>
+    </PartyTypeValues>
+    <RelationTypeValues>
+      <RelationType ID="1555" Symmetrical="false">Associate Of</RelationType>
+      <RelationType ID="15003" Symmetrical="false">Owned or Controlled By</RelationType>
+    </RelationTypeValues>
+    <SanctionsTypeValues>
+      <SanctionsType ID="1705">Block</SanctionsType>
+      <SanctionsType ID="92087">Executive Order 14024 Directive 3</SanctionsType>
+      <SanctionsType ID="1">Program</SanctionsType>
+    </SanctionsTypeValues>
+  </ReferenceValueSets>
+
+  <Locations />
+  <IDRegDocuments />
+
+  <DistinctParties>
+    <!-- Individual with an AKA, a remark, a DOGE address and a checksummed ETH address -->
+    <DistinctParty FixedRef="100">
+      <Comment>Remark about individual 100.</Comment>
+      <Profile ID="100" PartySubTypeID="4">
+        <Identity ID="1100" FixedRef="100" Primary="true" False="false">
+          <Alias FixedRef="100" AliasTypeID="1403" Primary="true" LowQuality="false">
+            <DocumentedName ID="1" FixedRef="100" DocNameStatusID="1">
+              <DocumentedNamePart>
+                <NamePartValue NamePartGroupID="1">DOE</NamePartValue>
+              </DocumentedNamePart>
+              <DocumentedNamePart>
+                <NamePartValue NamePartGroupID="2">John</NamePartValue>
+              </DocumentedNamePart>
+            </DocumentedName>
+          </Alias>
+          <Alias FixedRef="100" AliasTypeID="1400" Primary="false" LowQuality="false">
+            <DocumentedName ID="2" FixedRef="100" DocNameStatusID="2">
+              <DocumentedNamePart>
+                <NamePartValue NamePartGroupID="1">CRYPTOJOHN</NamePartValue>
+              </DocumentedNamePart>
+            </DocumentedName>
+          </Alias>
+        </Identity>
+        <Feature ID="5001" FeatureTypeID="1200">
+          <FeatureVersion ID="5001" ReliabilityID="1">
+            <Comment>No associated forks.</Comment>
+            <VersionDetail DetailTypeID="1432">DHzAVdEoL3PjGeLWNdEJwwMA1CeQ9J9Cpo</VersionDetail>
+          </FeatureVersion>
+        </Feature>
+        <Feature ID="5002" FeatureTypeID="345">
+          <FeatureVersion ID="5002" ReliabilityID="1">
+            <Comment />
+            <VersionDetail DetailTypeID="1432">0x5aAeb6053F3E94C9b9A09f33669435E7Ef1BeAed</VersionDetail>
+          </FeatureVersion>
+        </Feature>
+        <Feature ID="5003" FeatureTypeID="21">
+          <FeatureVersion ID="5003" ReliabilityID="1">
+            <Comment />
+            <VersionDetail DetailTypeID="1432">john@example.com</VersionDetail>
+          </FeatureVersion>
+        </Feature>
+      </Profile>
+    </DistinctParty>
+
+    <!-- Entity co-owning the same ETH address (lowercase variant) plus a BNB address -->
+    <DistinctParty FixedRef="200">
+      <Comment />
+      <Profile ID="200" PartySubTypeID="3">
+        <Identity ID="1200" FixedRef="200" Primary="true" False="false">
+          <Alias FixedRef="200" AliasTypeID="1403" Primary="true" LowQuality="false">
+            <DocumentedName ID="3" FixedRef="200" DocNameStatusID="1">
+              <DocumentedNamePart>
+                <NamePartValue NamePartGroupID="1">ACME MIXER LLC</NamePartValue>
+              </DocumentedNamePart>
+            </DocumentedName>
+          </Alias>
+        </Identity>
+        <Feature ID="6001" FeatureTypeID="345">
+          <FeatureVersion ID="6001" ReliabilityID="1">
+            <Comment />
+            <VersionDetail DetailTypeID="1432">0x5aaeb6053f3e94c9b9a09f33669435e7ef1beaed</VersionDetail>
+          </FeatureVersion>
+        </Feature>
+        <Feature ID="6002" FeatureTypeID="1201">
+          <FeatureVersion ID="6002" ReliabilityID="1">
+            <Comment />
+            <VersionDetail DetailTypeID="1432">bnb136ns6lfw4zs5hg4n85vdthaad7hq5m4gtkgf23</VersionDetail>
+          </FeatureVersion>
+        </Feature>
+      </Profile>
+    </DistinctParty>
+
+    <!-- Vessel with no digital currency features (relationship target only) -->
+    <DistinctParty FixedRef="300">
+      <Comment />
+      <Profile ID="300" PartySubTypeID="1">
+        <Identity ID="1300" FixedRef="300" Primary="true" False="false">
+          <Alias FixedRef="300" AliasTypeID="1403" Primary="true" LowQuality="false">
+            <DocumentedName ID="4" FixedRef="300" DocNameStatusID="1">
+              <DocumentedNamePart>
+                <NamePartValue NamePartGroupID="1">SHELL HOLDINGS LTD</NamePartValue>
+              </DocumentedNamePart>
+            </DocumentedName>
+          </Alias>
+        </Identity>
+      </Profile>
+    </DistinctParty>
+
+    <!-- Unrecognized ticker with a Solana-looking address: must NOT be regex-guessed -->
+    <DistinctParty FixedRef="400">
+      <Comment />
+      <Profile ID="400" PartySubTypeID="3">
+        <Identity ID="1400" FixedRef="400" Primary="true" False="false">
+          <Alias FixedRef="400" AliasTypeID="1403" Primary="true" LowQuality="false">
+            <DocumentedName ID="5" FixedRef="400" DocNameStatusID="1">
+              <DocumentedNamePart>
+                <NamePartValue NamePartGroupID="1">NEWCOIN EXCHANGE</NamePartValue>
+              </DocumentedNamePart>
+            </DocumentedName>
+          </Alias>
+        </Identity>
+        <Feature ID="7001" FeatureTypeID="1202">
+          <FeatureVersion ID="7001" ReliabilityID="1">
+            <Comment />
+            <VersionDetail DetailTypeID="1432">6wjqWWra8ombzaw6VHrG5xpQ972jCYF6bbHiFCbWmr4U</VersionDetail>
+          </FeatureVersion>
+        </Feature>
+      </Profile>
+    </DistinctParty>
+  </DistinctParties>
+
+  <ProfileRelationships>
+    <ProfileRelationship ID="1" From-ProfileID="100" To-ProfileID="300" RelationTypeID="15003" RelationQualityID="1" Former="false" SanctionsEntryID="100" />
+    <ProfileRelationship ID="2" From-ProfileID="200" To-ProfileID="100" RelationTypeID="1555" RelationQualityID="1" Former="true" SanctionsEntryID="200" />
+  </ProfileRelationships>
+
+  <SanctionsEntries>
+    <SanctionsEntry ID="100" ProfileID="100" ListID="1550">
+      <EntryEvent ID="100" EntryEventTypeID="1" LegalBasisID="1">
+        <Comment />
+        <Date CalendarTypeID="1">
+          <Year>2020</Year>
+          <Month>5</Month>
+          <Day>1</Day>
+        </Date>
+      </EntryEvent>
+      <SanctionsMeasure ID="1" SanctionsTypeID="1705">
+        <DatePeriod CalendarTypeID="1" YearFixed="true" MonthFixed="true" DayFixed="true" />
+      </SanctionsMeasure>
+      <SanctionsMeasure ID="2" SanctionsTypeID="92087">
+        <Comment>Not a program</Comment>
+      </SanctionsMeasure>
+      <SanctionsMeasure ID="3" SanctionsTypeID="1">
+        <Comment>CYBER2</Comment>
+      </SanctionsMeasure>
+    </SanctionsEntry>
+    <SanctionsEntry ID="200" ProfileID="200" ListID="1550">
+      <EntryEvent ID="201" EntryEventTypeID="1" LegalBasisID="1">
+        <Comment />
+        <Date CalendarTypeID="1">
+          <Year>2021</Year>
+          <Month>3</Month>
+          <Day>3</Day>
+        </Date>
+      </EntryEvent>
+      <EntryEvent ID="200" EntryEventTypeID="1" LegalBasisID="1">
+        <Comment />
+        <Date CalendarTypeID="1">
+          <Year>2019</Year>
+          <Month>1</Month>
+          <Day>15</Day>
+        </Date>
+      </EntryEvent>
+      <SanctionsMeasure ID="4" SanctionsTypeID="1">
+        <Comment>SDGT</Comment>
+      </SanctionsMeasure>
+    </SanctionsEntry>
+    <SanctionsEntry ID="400" ProfileID="400" ListID="1550">
+      <EntryEvent ID="400" EntryEventTypeID="1" LegalBasisID="1">
+        <Comment />
+        <Date CalendarTypeID="1">
+          <Year>2024</Year>
+          <Month>7</Month>
+          <Day>4</Day>
+        </Date>
+      </EntryEvent>
+      <SanctionsMeasure ID="5" SanctionsTypeID="1">
+        <Comment>CYBER2</Comment>
+      </SanctionsMeasure>
+    </SanctionsEntry>
+  </SanctionsEntries>
+</Sanctions>
