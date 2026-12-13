@@ -2,7 +2,7 @@
 
 The U.S. Treasury's Office of Foreign Assets Control (OFAC) publishes sanctioned digital currency addresses as part of its [Specially Designated Nationals (SDN) list](https://ofac.treasury.gov/specially-designated-nationals-and-blocked-persons-list-sdn-human-readable-lists). This data is freely available — but it's buried inside a ~129 MB XML file alongside thousands of non-crypto sanctions entries, with no separation by blockchain network.
 
-Commercial services like Chainalysis charge significant fees to provide this same public data in a usable format. **This tool does it for free.** It downloads the official OFAC SDN Advanced XML, parses out every "Digital Currency Address" feature along with entity metadata (name, sanctions programs, listing date), infers the blockchain network from address format and ticker context, and publishes structured, per-chain JSON files plus ready-to-use exports. It checks every 6 hours, commits only when the data changes, and serves everything (including a lookup API and MCP server) from Cloudflare's edge.
+Commercial services like Chainalysis charge significant fees to provide this same public data in a usable format. **This tool does it for free.** It downloads the official OFAC SDN Advanced XML, parses out every "Digital Currency Address" feature along with entity metadata (name, sanctions programs, listing date), infers the blockchain network from address format and ticker context, and publishes structured, per-chain JSON files plus ready-to-use exports. It checks every 6 hours, commits only when the data changes, and serves everything — browser lookup UI, REST & k-anonymity API, feeds, bulk exports, and a read-only MCP server — at **[ofac.naughtylist.net](https://ofac.naughtylist.net)**.
 
 Inspired by [0xB10C/ofac-sanctioned-digital-currency-addresses](https://github.com/0xB10C/ofac-sanctioned-digital-currency-addresses), which organizes addresses by ticker symbol (ETH.txt, XBT.txt, USDT.txt). This project takes a different approach: organizing by **chain** (ethereum.json, bitcoin.json, tron.json) — which is what compliance engines and on-chain screening tools actually need. A USDT address on Tron and a USDT address on Ethereum require different screening logic, and this tool handles that distinction automatically.
 
@@ -32,10 +32,14 @@ curl https://raw.githubusercontent.com/cylon56/ofac-naughtylist/main/data/all_ad
 curl https://raw.githubusercontent.com/cylon56/ofac-naughtylist/main/data/chains/evm.json
 ```
 
-Or ask the edge API (see [Cloudflare deployment](#cloudflare-deployment)):
+Or query the live edge API at **[ofac.naughtylist.net](https://ofac.naughtylist.net)** (see [Cloudflare deployment](#cloudflare-deployment)):
 
 ```bash
-curl https://<your-worker-origin>/v1/check/0x7F367cC41522cE07553e823bf3be79A889DEbe1B
+# Single address check
+curl https://ofac.naughtylist.net/v1/check/0x7F367cC41522cE07553e823bf3be79A889DEbe1B
+
+# Static per-chain or consolidated EVM JSON from the edge
+curl https://ofac.naughtylist.net/chains/evm.json
 ```
 
 ## Current sanctions snapshot
@@ -151,6 +155,8 @@ Schema version `2.0.0`. Each per-chain file (`data/chains/<chain>.json`) contain
 9. **Open or update an issue** labelled `unmapped-ticker` if OFAC used a ticker missing from `config/chain_mapping.yaml`
 
 ## Cloudflare deployment
+
+Live at **[https://ofac.naughtylist.net](https://ofac.naughtylist.net)** (lookup UI at `/`, agent guide at [`/llms.txt`](https://ofac.naughtylist.net/llms.txt), OpenAPI spec at [`/openapi.json`](https://ofac.naughtylist.net/openapi.json), Atom feed at [`/feed.xml`](https://ofac.naughtylist.net/feed.xml), and MCP server at `https://ofac.naughtylist.net/mcp`).
 
 `wrangler.jsonc` serves `data/` with [Workers Static Assets](https://developers.cloudflare.com/workers/static-assets/). The pipeline copies the site templates from `static/` (`index.html`, `llms.txt`, `openapi.json`, `_headers`) into `data/`, so the deployed origin has a browser lookup page and machine-readable docs next to the data. Only the API routes below run the Worker (`worker/index.js`, no dependencies); every other path is a static file with CORS enabled.
 
