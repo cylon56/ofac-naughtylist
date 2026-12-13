@@ -328,6 +328,17 @@ export default {
       return new Response(null, { status: 204, headers: { ...CORS_HEADERS, "Access-Control-Max-Age": "86400" } });
     }
 
+    if (env.API_LIMIT) {
+      const ip = request.headers.get("CF-Connecting-IP") || "unknown";
+      const { success } = await env.API_LIMIT.limit({ key: ip });
+      if (!success) {
+        return new Response(JSON.stringify({ error: "Rate limit exceeded" }), {
+          status: 429,
+          headers: { ...CORS_HEADERS, "Content-Type": "application/json; charset=utf-8", "Retry-After": "60" },
+        });
+      }
+    }
+
     const meta = await loadAssetJson(env, "/metadata.json");
     if (pathname === "/mcp") return handleMcp(request, env, meta);
 

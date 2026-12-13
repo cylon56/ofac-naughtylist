@@ -469,4 +469,15 @@ describe("Static fallback and OpenAPI spec integrity", () => {
       assert.ok(spec.paths[p], `Missing OpenAPI path: ${p}`);
     }
   });
+
+  it("returns 429 when API_LIMIT rate limiter blocks a request", async () => {
+    const env = makeEnv();
+    env.API_LIMIT = { async limit() { return { success: false }; } };
+    const res = await req(env, "/v1/shields.json");
+    assert.equal(res.status, 429);
+    assert.equal(res.headers.get("Retry-After"), "60");
+    assert.equal(res.headers.get("Access-Control-Allow-Origin"), "*");
+    const body = await res.json();
+    assert.match(body.error, /Rate limit/i);
+  });
 });
