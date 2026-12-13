@@ -12,8 +12,6 @@
       "date_listed": "2020-09-10",
       "entities": [
         {
-          "aliases": [],
-          "comments": [],
           "entity_designation_date": "2020-09-10",
           "entity_id": "29703",
           "entity_name": "Andreyev Anton Nikolaeyvich",
@@ -21,8 +19,7 @@
           "programs": [
             "CYBER2",
             "ELECTION-EO13848"
-          ],
-          "related_entities": []
+          ]
         }
       ],
       "entity_designation_date": "2020-09-10",

@@ -12,11 +12,6 @@
       "date_listed": "2021-04-15",
       "entities": [
         {
-          "aliases": [
-            "RAZA Mujtaba",
-            "Lilani Mujtaba Ali"
-          ],
-          "comments": [],
           "entity_designation_date": "2021-04-15",
           "entity_id": "30520",
           "entity_name": "RAZA Mujtaba Ali",
@@ -24,43 +19,6 @@
           "programs": [
             "CYBER2",
             "ELECTION-EO13848"
-          ],
-          "related_entities": [
-            {
-              "direction": "outgoing",
-              "entity_id": "30518",
-              "entity_name": "Secondeye Solution",
-              "former": false,
-              "relation_type": "Providing support to"
-            },
-            {
-              "direction": "incoming",
-              "entity_id": "30521",
-              "entity_name": "The Oxytech",
-              "former": false,
-              "relation_type": "Providing support to"
-            },
-            {
-              "direction": "incoming",
-              "entity_id": "30522",
-              "entity_name": "LIKE WISE",
-              "former": false,
-              "relation_type": "Providing support to"
-            },
-            {
-              "direction": "incoming",
-              "entity_id": "30523",
-              "entity_name": "Fresh Air Farm House",
-              "former": false,
-              "relation_type": "Providing support to"
-            },
-            {
-              "direction": "incoming",
-              "entity_id": "30524",
-              "entity_name": "MKSOFTTECH",
-              "former": false,
-              "relation_type": "Providing support to"
-            }
           ]
         }
       ],

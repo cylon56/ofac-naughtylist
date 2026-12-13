@@ -12,24 +12,13 @@
       "date_listed": "2026-07-13",
       "entities": [
         {
-          "aliases": [
-            "Rashevsky Dmitry",
-            "Sorin Maksim",
-            "Chabanenko Roman",
-            "Walker Johny",
-            "johnyw255",
-            "jobberjobber777",
-            "rashdv7"
-          ],
-          "comments": [],
           "entity_designation_date": "2026-07-13",
           "entity_id": "57978",
           "entity_name": "Rashevskyi Dmytro",
           "party_type": "Individual",
           "programs": [
             "CYBER4"
-          ],
-          "related_entities": []
+          ]
         }
       ],
       "entity_designation_date": "2026-07-13",
@@ -58,10 +47,6 @@
       "date_listed": "2021-04-15",
       "entities": [
         {
-          "aliases": [
-            "AFRIC"
-          ],
-          "comments": [],
           "entity_designation_date": "2021-04-15",
           "entity_id": "31164",
           "entity_name": "Association for Free Research and International Cooperation",
@@ -70,15 +55,6 @@
             "CYBER2",
             "ELECTION-EO13848",
             "UKRAINE-EO13661"
-          ],
-          "related_entities": [
-            {
-              "direction": "outgoing",
-              "entity_id": "21171",
-              "entity_name": "Prigozhin Yevgeniy Viktorovich",
-              "former": false,
-              "relation_type": "Acting for or on behalf of"
-            }
           ]
         }
       ],
@@ -110,8 +86,6 @@
       "date_listed": "2020-09-10",
       "entities": [
         {
-          "aliases": [],
-          "comments": [],
           "entity_designation_date": "2020-09-10",
           "entity_id": "29703",
           "entity_name": "Andreyev Anton Nikolaeyvich",
@@ -119,8 +93,7 @@
           "programs": [
             "CYBER2",
             "ELECTION-EO13848"
-          ],
-          "related_entities": []
+          ]
         }
       ],
       "entity_designation_date": "2020-09-10",
@@ -150,18 +123,13 @@
       "date_listed": "2020-09-16",
       "entities": [
         {
-          "aliases": [
-            "Karasavidi Dmitriy"
-          ],
-          "comments": [],
           "entity_designation_date": "2020-09-16",
           "entity_id": "29585",
           "entity_name": "KARASAVIDI Dmitrii",
           "party_type": "Individual",
           "programs": [
             "CYBER2"
-          ],
-          "related_entities": []
+          ]
         }
       ],
       "entity_designation_date": "2020-09-16",

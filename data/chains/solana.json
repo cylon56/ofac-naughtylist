@@ -12,30 +12,12 @@
       "date_listed": "2025-11-19",
       "entities": [
         {
-          "aliases": [],
-          "comments": [],
           "entity_designation_date": "2025-11-19",
           "entity_id": "56360",
           "entity_name": "Sokolovski Rolan",
           "party_type": "Individual",
           "programs": [
             "ILLICIT-DRUGS-EO14059"
-          ],
-          "related_entities": [
-            {
-              "direction": "outgoing",
-              "entity_id": "56357",
-              "entity_name": "Wedding Ryan James",
-              "former": false,
-              "relation_type": "Providing support to"
-            },
-            {
-              "direction": "incoming",
-              "entity_id": "56368",
-              "entity_name": "2351885 ONTARIO INC",
-              "former": false,
-              "relation_type": "Owned or Controlled By"
-            }
           ]
         }
       ],
@@ -65,18 +47,13 @@
       "date_listed": "2026-08-07",
       "entities": [
         {
-          "aliases": [
-            "Shelbit Exchange"
-          ],
-          "comments": [],
           "entity_designation_date": "2026-08-07",
           "entity_id": "58287",
           "entity_name": "SHPS Shelbit",
           "party_type": "Entity",
           "programs": [
             "SDGT"
-          ],
-          "related_entities": []
+          ]
         }
       ],
       "entity_designation_date": "2026-08-07",
@@ -105,24 +82,13 @@
       "date_listed": "2026-07-13",
       "entities": [
         {
-          "aliases": [
-            "Rashevsky Dmitry",
-            "Sorin Maksim",
-            "Chabanenko Roman",
-            "Walker Johny",
-            "johnyw255",
-            "jobberjobber777",
-            "rashdv7"
-          ],
-          "comments": [],
           "entity_designation_date": "2026-07-13",
           "entity_id": "57978",
           "entity_name": "Rashevskyi Dmytro",
           "party_type": "Individual",
           "programs": [
             "CYBER4"
-          ],
-          "related_entities": []
+          ]
         }
       ],
       "entity_designation_date": "2026-07-13",
@@ -151,24 +117,13 @@
       "date_listed": "2026-07-13",
       "entities": [
         {
-          "aliases": [
-            "Rashevsky Dmitry",
-            "Sorin Maksim",
-            "Chabanenko Roman",
-            "Walker Johny",
-            "johnyw255",
-            "jobberjobber777",
-            "rashdv7"
-          ],
-          "comments": [],
           "entity_designation_date": "2026-07-13",
           "entity_id": "57978",
           "entity_name": "Rashevskyi Dmytro",
           "party_type": "Individual",
           "programs": [
             "CYBER4"
-          ],
-          "related_entities": []
+          ]
         }
       ],
       "entity_designation_date": "2026-07-13",

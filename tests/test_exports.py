@@ -118,7 +118,11 @@ class TestFlatAndTabular:
     def test_ndjson(self, out, by_address):
         lines = (out / "exports" / "all.ndjson").read_text().splitlines()
         records = [json.loads(line) for line in lines]
-        assert {r["address_normalized"]: r for r in records} == by_address
+        # NDJSON carries the full entity details; by-address.json the summaries.
+        assert {r["address_normalized"]: output_mod.lean_record(r) for r in records} == by_address
+        for r in records:
+            for e in r["entities"]:
+                assert {"aliases", "comments", "related_entities"} <= set(e)
 
 
 class TestSqlite:

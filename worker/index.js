@@ -20,10 +20,12 @@ const CACHE_CONTROL = "public, max-age=300, stale-while-revalidate=86400";
 const encoder = new TextEncoder();
 const assetCache = new Map();
 let hashIndexPromise = null;
+let entityIndexPromise = null;
 
 export function _resetCache() {
   assetCache.clear();
   hashIndexPromise = null;
+  entityIndexPromise = null;
 }
 
 export function normalizeAddress(addr) {
@@ -73,6 +75,38 @@ function getHashPrefixIndex(env) {
   return hashIndexPromise;
 }
 
+// Address records carry compact entity summaries; aliases, comments and
+// related_entities live only in /entities.json and are joined in here.
+function getEntityIndex(env) {
+  if (entityIndexPromise) return entityIndexPromise;
+  entityIndexPromise = loadAssetJson(env, "/entities.json", { optional: true })
+    .then((doc) => new Map((doc?.entities || []).map((e) => [String(e.entity_id), e])))
+    .catch((err) => {
+      entityIndexPromise = null;
+      throw err;
+    });
+  return entityIndexPromise;
+}
+
+function enrichEntity(summary, entityIndex) {
+  const full = entityIndex.get(String(summary?.entity_id));
+  if (!full) return summary;
+  return {
+    ...summary,
+    aliases: full.aliases ?? [],
+    comments: full.comments ?? [],
+    related_entities: full.related_entities ?? [],
+  };
+}
+
+async function loadLookup(env) {
+  const [byAddress, entityIndex] = await Promise.all([
+    loadAssetJson(env, "/by-address.json"),
+    getEntityIndex(env).catch(() => new Map()),
+  ]);
+  return { byAddress, entityIndex };
+}
+
 function buildProvenance(meta) {
   return {
     ofac_date_of_issue: meta?.ofac_date_of_issue ?? null,
@@ -106,9 +140,12 @@ function jsonResponse(body, meta, status = 200, request = null, extraHeaders = {
   return new Response(JSON.stringify(body), { status, headers });
 }
 
-function checkRecord(query, byAddress) {
+function checkRecord(query, { byAddress, entityIndex }) {
   const address_normalized = normalizeAddress(query);
-  const match = address_normalized ? (byAddress[address_normalized] ?? null) : null;
+  const record = address_normalized ? (byAddress[address_normalized] ?? null) : null;
+  const match = record && Array.isArray(record.entities)
+    ? { ...record, entities: record.entities.map((e) => enrichEntity(e, entityIndex)) }
+    : record;
   return {
     sanctioned: match !== null,
     query,
@@ -172,8 +209,7 @@ async function runMcpTool(name, args, env, meta) {
     if (typeof args?.address !== "string" || !args.address.trim()) {
       throw { code: -32602, message: "Missing required string parameter: address" };
     }
-    const byAddress = await loadAssetJson(env, "/by-address.json");
-    return { ...checkRecord(args.address, byAddress), provenance };
+    return { ...checkRecord(args.address, await loadLookup(env)), provenance };
   }
   if (name === "search_entities") {
     if (typeof args?.query !== "string" || !args.query.trim()) {
@@ -324,8 +360,8 @@ export default {
       if (body.addresses.length > MAX_BATCH_SIZE) {
         return jsonResponse({ error: `Batch exceeds maximum of ${MAX_BATCH_SIZE} addresses` }, meta, 400);
       }
-      const byAddress = await loadAssetJson(env, "/by-address.json");
-      const results = body.addresses.map((addr) => checkRecord(addr, byAddress));
+      const lookup = await loadLookup(env);
+      const results = body.addresses.map((addr) => checkRecord(addr, lookup));
       const sanctioned_count = results.reduce((n, r) => n + (r.sanctioned ? 1 : 0), 0);
       return jsonResponse({ checked: results.length, sanctioned_count, results, provenance: buildProvenance(meta) }, meta);
     }
@@ -339,8 +375,7 @@ export default {
         return jsonResponse({ error: "Malformed address encoding" }, meta, 400);
       }
       if (!query.trim()) return jsonResponse({ error: "Address parameter is required" }, meta, 400);
-      const byAddress = await loadAssetJson(env, "/by-address.json");
-      return jsonResponse({ ...checkRecord(query, byAddress), provenance: buildProvenance(meta) }, meta, 200, request);
+      return jsonResponse({ ...checkRecord(query, await loadLookup(env)), provenance: buildProvenance(meta) }, meta, 200, request);
     }
 
     if (pathname.startsWith("/v1/hash-prefix/")) {

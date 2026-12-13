@@ -12,12 +12,6 @@
       "date_listed": "2021-04-15",
       "entities": [
         {
-          "aliases": [
-            "Forwarderz"
-          ],
-          "comments": [
-            "This address is only active on the BCH blockchain."
-          ],
           "entity_designation_date": "2021-04-15",
           "entity_id": "30518",
           "entity_name": "Secondeye Solution",
@@ -25,57 +19,6 @@
           "programs": [
             "CYBER2",
             "ELECTION-EO13848"
-          ],
-          "related_entities": [
-            {
-              "direction": "outgoing",
-              "entity_id": "23943",
-              "entity_name": "Internet Research Agency LLC",
-              "former": false,
-              "relation_type": "Providing support to"
-            },
-            {
-              "direction": "incoming",
-              "entity_id": "30519",
-              "entity_name": "RAZA Mohsin",
-              "former": false,
-              "relation_type": "Providing support to"
-            },
-            {
-              "direction": "incoming",
-              "entity_id": "30520",
-              "entity_name": "RAZA Mujtaba Ali",
-              "former": false,
-              "relation_type": "Providing support to"
-            },
-            {
-              "direction": "incoming",
-              "entity_id": "30525",
-              "entity_name": "AHMED Shahzad",
-              "former": false,
-              "relation_type": "Providing support to"
-            },
-            {
-              "direction": "incoming",
-              "entity_id": "30550",
-              "entity_name": "RAZA Syed Ali",
-              "former": false,
-              "relation_type": "Providing support to"
-            },
-            {
-              "direction": "incoming",
-              "entity_id": "30551",
-              "entity_name": "Hayat Muhammad Khizar",
-              "former": false,
-              "relation_type": "Providing support to"
-            },
-            {
-              "direction": "incoming",
-              "entity_id": "30552",
-              "entity_name": "Hasnain Syed Johar",
-              "former": false,
-              "relation_type": "Providing support to"
-            }
           ]
         }
       ],
@@ -106,11 +49,6 @@
       "date_listed": "2021-04-15",
       "entities": [
         {
-          "aliases": [
-            "South Front",
-            "SouthFront: Analysis & Intelligence"
-          ],
-          "comments": [],
           "entity_designation_date": "2021-04-15",
           "entity_id": "31212",
           "entity_name": "SOUTHFRONT",
@@ -119,43 +57,6 @@
             "CYBER2",
             "ELECTION-EO13848",
             "NPWMD"
-          ],
-          "related_entities": [
-            {
-              "direction": "outgoing",
-              "entity_id": "21344",
-              "entity_name": "FEDERAL SECURITY SERVICE",
-              "former": false,
-              "relation_type": "Owned or Controlled By"
-            },
-            {
-              "direction": "incoming",
-              "entity_id": "34836",
-              "entity_name": "Mamakova Aelita Leonidovna",
-              "former": false,
-              "relation_type": "Providing support to"
-            },
-            {
-              "direction": "incoming",
-              "entity_id": "35130",
-              "entity_name": "Gafner Denis Yakovlevich",
-              "former": false,
-              "relation_type": "Providing support to"
-            },
-            {
-              "direction": "incoming",
-              "entity_id": "35131",
-              "entity_name": "Chuguleva Aleyona Anatolyevna",
-              "former": false,
-              "relation_type": "Providing support to"
-            },
-            {
-              "direction": "incoming",
-              "entity_id": "35133",
-              "entity_name": "Kalabayeva Valeriya",
-              "former": false,
-              "relation_type": "Providing support to"
-            }
           ]
         }
       ],
@@ -187,47 +88,12 @@
       "date_listed": "2022-11-09",
       "entities": [
         {
-          "aliases": [
-            "Peijnenburg Aam",
-            "Peijnenburg Alex Adrianus Martin"
-          ],
-          "comments": [],
           "entity_designation_date": "2022-11-09",
           "entity_id": "39585",
           "entity_name": "Peijnenburg Alex Adrianus Martinus",
           "party_type": "Individual",
           "programs": [
             "ILLICIT-DRUGS-EO14059"
-          ],
-          "related_entities": [
-            {
-              "direction": "incoming",
-              "entity_id": "39584",
-              "entity_name": "ORGANIC DISTRICT B.V.",
-              "former": false,
-              "relation_type": "Owned or Controlled By"
-            },
-            {
-              "direction": "incoming",
-              "entity_id": "39589",
-              "entity_name": "GREEN DISTRICT B.V.",
-              "former": false,
-              "relation_type": "Owned or Controlled By"
-            },
-            {
-              "direction": "incoming",
-              "entity_id": "39591",
-              "entity_name": "A.A.M. PEIJNENBURG HOLDING B.V.",
-              "former": false,
-              "relation_type": "Owned or Controlled By"
-            },
-            {
-              "direction": "incoming",
-              "entity_id": "39592",
-              "entity_name": "BEST SPORT COMPANY B.V",
-              "former": false,
-              "relation_type": "Owned or Controlled By"
-            }
           ]
         }
       ],
@@ -257,11 +123,6 @@
       "date_listed": "2021-04-15",
       "entities": [
         {
-          "aliases": [
-            "South Front",
-            "SouthFront: Analysis & Intelligence"
-          ],
-          "comments": [],
           "entity_designation_date": "2021-04-15",
           "entity_id": "31212",
           "entity_name": "SOUTHFRONT",
@@ -270,43 +131,6 @@
             "CYBER2",
             "ELECTION-EO13848",
             "NPWMD"
-          ],
-          "related_entities": [
-            {
-              "direction": "outgoing",
-              "entity_id": "21344",
-              "entity_name": "FEDERAL SECURITY SERVICE",
-              "former": false,
-              "relation_type": "Owned or Controlled By"
-            },
-            {
-              "direction": "incoming",
-              "entity_id": "34836",
-              "entity_name": "Mamakova Aelita Leonidovna",
-              "former": false,
-              "relation_type": "Providing support to"
-            },
-            {
-              "direction": "incoming",
-              "entity_id": "35130",
-              "entity_name": "Gafner Denis Yakovlevich",
-              "former": false,
-              "relation_type": "Providing support to"
-            },
-            {
-              "direction": "incoming",
-              "entity_id": "35131",
-              "entity_name": "Chuguleva Aleyona Anatolyevna",
-              "former": false,
-              "relation_type": "Providing support to"
-            },
-            {
-              "direction": "incoming",
-              "entity_id": "35133",
-              "entity_name": "Kalabayeva Valeriya",
-              "former": false,
-              "relation_type": "Providing support to"
-            }
           ]
         }
       ],
@@ -338,30 +162,12 @@
       "date_listed": "2022-11-09",
       "entities": [
         {
-          "aliases": [],
-          "comments": [],
           "entity_designation_date": "2022-11-09",
           "entity_id": "39593",
           "entity_name": "Grimm Matthew Simon",
           "party_type": "Individual",
           "programs": [
             "ILLICIT-DRUGS-EO14059"
-          ],
-          "related_entities": [
-            {
-              "direction": "incoming",
-              "entity_id": "39594",
-              "entity_name": "NATURAL GIFTS B.V.",
-              "former": false,
-              "relation_type": "Owned or Controlled By"
-            },
-            {
-              "direction": "incoming",
-              "entity_id": "39595",
-              "entity_name": "ERJM LIMITED",
-              "former": false,
-              "relation_type": "Owned or Controlled By"
-            }
           ]
         }
       ],
@@ -391,30 +197,12 @@
       "date_listed": "2022-11-09",
       "entities": [
         {
-          "aliases": [],
-          "comments": [],
           "entity_designation_date": "2022-11-09",
           "entity_id": "39593",
           "entity_name": "Grimm Matthew Simon",
           "party_type": "Individual",
           "programs": [
             "ILLICIT-DRUGS-EO14059"
-          ],
-          "related_entities": [
-            {
-              "direction": "incoming",
-              "entity_id": "39594",
-              "entity_name": "NATURAL GIFTS B.V.",
-              "former": false,
-              "relation_type": "Owned or Controlled By"
-            },
-            {
-              "direction": "incoming",
-              "entity_id": "39595",
-              "entity_name": "ERJM LIMITED",
-              "former": false,
-              "relation_type": "Owned or Controlled By"
-            }
           ]
         }
       ],
@@ -444,11 +232,6 @@
       "date_listed": "2021-04-15",
       "entities": [
         {
-          "aliases": [
-            "South Front",
-            "SouthFront: Analysis & Intelligence"
-          ],
-          "comments": [],
           "entity_designation_date": "2021-04-15",
           "entity_id": "31212",
           "entity_name": "SOUTHFRONT",
@@ -457,43 +240,6 @@
             "CYBER2",
             "ELECTION-EO13848",
             "NPWMD"
-          ],
-          "related_entities": [
-            {
-              "direction": "outgoing",
-              "entity_id": "21344",
-              "entity_name": "FEDERAL SECURITY SERVICE",
-              "former": false,
-              "relation_type": "Owned or Controlled By"
-            },
-            {
-              "direction": "incoming",
-              "entity_id": "34836",
-              "entity_name": "Mamakova Aelita Leonidovna",
-              "former": false,
-              "relation_type": "Providing support to"
-            },
-            {
-              "direction": "incoming",
-              "entity_id": "35130",
-              "entity_name": "Gafner Denis Yakovlevich",
-              "former": false,
-              "relation_type": "Providing support to"
-            },
-            {
-              "direction": "incoming",
-              "entity_id": "35131",
-              "entity_name": "Chuguleva Aleyona Anatolyevna",
-              "former": false,
-              "relation_type": "Providing support to"
-            },
-            {
-              "direction": "incoming",
-              "entity_id": "35133",
-              "entity_name": "Kalabayeva Valeriya",
-              "former": false,
-              "relation_type": "Providing support to"
-            }
           ]
         }
       ],

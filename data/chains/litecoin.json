@@ -12,23 +12,13 @@
       "date_listed": "2024-05-28",
       "entities": [
         {
-          "aliases": [
-            "Wan Jack",
-            "Wang Jack",
-            "Wong Jack",
-            "Trafficcash",
-            "Trafficcarb",
-            "Wilson William"
-          ],
-          "comments": [],
           "entity_designation_date": "2024-05-28",
           "entity_id": "43421",
           "entity_name": "Wang Yunhe",
           "party_type": "Individual",
           "programs": [
             "CYBER2"
-          ],
-          "related_entities": []
+          ]
         }
       ],
       "entity_designation_date": "2024-05-28",
@@ -57,18 +47,13 @@
       "date_listed": "2020-09-16",
       "entities": [
         {
-          "aliases": [
-            "Karasavidi Dmitriy"
-          ],
-          "comments": [],
           "entity_designation_date": "2020-09-16",
           "entity_id": "29585",
           "entity_name": "KARASAVIDI Dmitrii",
           "party_type": "Individual",
           "programs": [
             "CYBER2"
-          ],
-          "related_entities": []
+          ]
         }
       ],
       "entity_designation_date": "2020-09-16",
@@ -97,10 +82,6 @@
       "date_listed": "2021-04-15",
       "entities": [
         {
-          "aliases": [
-            "Forwarderz"
-          ],
-          "comments": [],
           "entity_designation_date": "2021-04-15",
           "entity_id": "30518",
           "entity_name": "Secondeye Solution",
@@ -108,57 +89,6 @@
           "programs": [
             "CYBER2",
             "ELECTION-EO13848"
-          ],
-          "related_entities": [
-            {
-              "direction": "outgoing",
-              "entity_id": "23943",
-              "entity_name": "Internet Research Agency LLC",
-              "former": false,
-              "relation_type": "Providing support to"
-            },
-            {
-              "direction": "incoming",
-              "entity_id": "30519",
-              "entity_name": "RAZA Mohsin",
-              "former": false,
-              "relation_type": "Providing support to"
-            },
-            {
-              "direction": "incoming",
-              "entity_id": "30520",
-              "entity_name": "RAZA Mujtaba Ali",
-              "former": false,
-              "relation_type": "Providing support to"
-            },
-            {
-              "direction": "incoming",
-              "entity_id": "30525",
-              "entity_name": "AHMED Shahzad",
-              "former": false,
-              "relation_type": "Providing support to"
-            },
-            {
-              "direction": "incoming",
-              "entity_id": "30550",
-              "entity_name": "RAZA Syed Ali",
-              "former": false,
-              "relation_type": "Providing support to"
-            },
-            {
-              "direction": "incoming",
-              "entity_id": "30551",
-              "entity_name": "Hayat Muhammad Khizar",
-              "former": false,
-              "relation_type": "Providing support to"
-            },
-            {
-              "direction": "incoming",
-              "entity_id": "30552",
-              "entity_name": "Hasnain Syed Johar",
-              "former": false,
-              "relation_type": "Providing support to"
-            }
           ]
         }
       ],
@@ -189,8 +119,6 @@
       "date_listed": "2020-09-10",
       "entities": [
         {
-          "aliases": [],
-          "comments": [],
           "entity_designation_date": "2020-09-10",
           "entity_id": "29703",
           "entity_name": "Andreyev Anton Nikolaeyvich",
@@ -198,8 +126,7 @@
           "programs": [
             "CYBER2",
             "ELECTION-EO13848"
-          ],
-          "related_entities": []
+          ]
         }
       ],
       "entity_designation_date": "2020-09-10",
@@ -229,8 +156,6 @@
       "date_listed": "2020-09-10",
       "entities": [
         {
-          "aliases": [],
-          "comments": [],
           "entity_designation_date": "2020-09-10",
           "entity_id": "29703",
           "entity_name": "Andreyev Anton Nikolaeyvich",
@@ -238,8 +163,7 @@
           "programs": [
             "CYBER2",
             "ELECTION-EO13848"
-          ],
-          "related_entities": []
+          ]
         }
       ],
       "entity_designation_date": "2020-09-10",
@@ -269,16 +193,13 @@
       "date_listed": "2019-08-21",
       "entities": [
         {
-          "aliases": [],
-          "comments": [],
           "entity_designation_date": "2019-08-21",
           "entity_id": "26323",
           "entity_name": "Zheng Guanghua",
           "party_type": "Individual",
           "programs": [
             "SDNTK"
-          ],
-          "related_entities": []
+          ]
         }
       ],
       "entity_designation_date": "2019-08-21",
@@ -307,24 +228,13 @@
       "date_listed": "2026-07-13",
       "entities": [
         {
-          "aliases": [
-            "Rashevsky Dmitry",
-            "Sorin Maksim",
-            "Chabanenko Roman",
-            "Walker Johny",
-            "johnyw255",
-            "jobberjobber777",
-            "rashdv7"
-          ],
-          "comments": [],
           "entity_designation_date": "2026-07-13",
           "entity_id": "57978",
           "entity_name": "Rashevskyi Dmytro",
           "party_type": "Individual",
           "programs": [
             "CYBER4"
-          ],
-          "related_entities": []
+          ]
         }
       ],
       "entity_designation_date": "2026-07-13",
@@ -353,24 +263,13 @@
       "date_listed": "2026-07-13",
       "entities": [
         {
-          "aliases": [
-            "Rashevsky Dmitry",
-            "Sorin Maksim",
-            "Chabanenko Roman",
-            "Walker Johny",
-            "johnyw255",
-            "jobberjobber777",
-            "rashdv7"
-          ],
-          "comments": [],
           "entity_designation_date": "2026-07-13",
           "entity_id": "57978",
           "entity_name": "Rashevskyi Dmytro",
           "party_type": "Individual",
           "programs": [
             "CYBER4"
-          ],
-          "related_entities": []
+          ]
         }
       ],
       "entity_designation_date": "2026-07-13",
@@ -399,10 +298,6 @@
       "date_listed": "2021-04-15",
       "entities": [
         {
-          "aliases": [
-            "Forwarderz"
-          ],
-          "comments": [],
           "entity_designation_date": "2021-04-15",
           "entity_id": "30518",
           "entity_name": "Secondeye Solution",
@@ -410,65 +305,9 @@
           "programs": [
             "CYBER2",
             "ELECTION-EO13848"
-          ],
-          "related_entities": [
-            {
-              "direction": "outgoing",
-              "entity_id": "23943",
-              "entity_name": "Internet Research Agency LLC",
-              "former": false,
-              "relation_type": "Providing support to"
-            },
-            {
-              "direction": "incoming",
-              "entity_id": "30519",
-              "entity_name": "RAZA Mohsin",
-              "former": false,
-              "relation_type": "Providing support to"
-            },
-            {
-              "direction": "incoming",
-              "entity_id": "30520",
-              "entity_name": "RAZA Mujtaba Ali",
-              "former": false,
-              "relation_type": "Providing support to"
-            },
-            {
-              "direction": "incoming",
-              "entity_id": "30525",
-              "entity_name": "AHMED Shahzad",
-              "former": false,
-              "relation_type": "Providing support to"
-            },
-            {
-              "direction": "incoming",
-              "entity_id": "30550",
-              "entity_name": "RAZA Syed Ali",
-              "former": false,
-              "relation_type": "Providing support to"
-            },
-            {
-              "direction": "incoming",
-              "entity_id": "30551",
-              "entity_name": "Hayat Muhammad Khizar",
-              "former": false,
-              "relation_type": "Providing support to"
-            },
-            {
-              "direction": "incoming",
-              "entity_id": "30552",
-              "entity_name": "Hasnain Syed Johar",
-              "former": false,
-              "relation_type": "Providing support to"
-            }
           ]
         },
         {
-          "aliases": [
-            "RAZA Mujtaba",
-            "Lilani Mujtaba Ali"
-          ],
-          "comments": [],
           "entity_designation_date": "2021-04-15",
           "entity_id": "30520",
           "entity_name": "RAZA Mujtaba Ali",
@@ -476,43 +315,6 @@
           "programs": [
             "CYBER2",
             "ELECTION-EO13848"
-          ],
-          "related_entities": [
-            {
-              "direction": "outgoing",
-              "entity_id": "30518",
-              "entity_name": "Secondeye Solution",
-              "former": false,
-              "relation_type": "Providing support to"
-            },
-            {
-              "direction": "incoming",
-              "entity_id": "30521",
-              "entity_name": "The Oxytech",
-              "former": false,
-              "relation_type": "Providing support to"
-            },
-            {
-              "direction": "incoming",
-              "entity_id": "30522",
-              "entity_name": "LIKE WISE",
-              "former": false,
-              "relation_type": "Providing support to"
-            },
-            {
-              "direction": "incoming",
-              "entity_id": "30523",
-              "entity_name": "Fresh Air Farm House",
-              "former": false,
-              "relation_type": "Providing support to"
-            },
-            {
-              "direction": "incoming",
-              "entity_id": "30524",
-              "entity_name": "MKSOFTTECH",
-              "former": false,
-              "relation_type": "Providing support to"
-            }
           ]
         }
       ],
@@ -544,8 +346,6 @@
       "date_listed": "2020-09-10",
       "entities": [
         {
-          "aliases": [],
-          "comments": [],
           "entity_designation_date": "2020-09-10",
           "entity_id": "29702",
           "entity_name": "Lifshits Artem Mikhaylovich",
@@ -553,8 +353,7 @@
           "programs": [
             "ELECTION-EO13848",
             "CYBER2"
-          ],
-          "related_entities": []
+          ]
         }
       ],
       "entity_designation_date": "2020-09-10",
@@ -584,10 +383,6 @@
       "date_listed": "2021-04-15",
       "entities": [
         {
-          "aliases": [
-            "Forwarderz"
-          ],
-          "comments": [],
           "entity_designation_date": "2021-04-15",
           "entity_id": "30518",
           "entity_name": "Secondeye Solution",
@@ -595,57 +390,6 @@
           "programs": [
             "CYBER2",
             "ELECTION-EO13848"
-          ],
-          "related_entities": [
-            {
-              "direction": "outgoing",
-              "entity_id": "23943",
-              "entity_name": "Internet Research Agency LLC",
-              "former": false,
-              "relation_type": "Providing support to"
-            },
-            {
-              "direction": "incoming",
-              "entity_id": "30519",
-              "entity_name": "RAZA Mohsin",
-              "former": false,
-              "relation_type": "Providing support to"
-            },
-            {
-              "direction": "incoming",
-              "entity_id": "30520",
-              "entity_name": "RAZA Mujtaba Ali",
-              "former": false,
-              "relation_type": "Providing support to"
-            },
-            {
-              "direction": "incoming",
-              "entity_id": "30525",
-              "entity_name": "AHMED Shahzad",
-              "former": false,
-              "relation_type": "Providing support to"
-            },
-            {
-              "direction": "incoming",
-              "entity_id": "30550",
-              "entity_name": "RAZA Syed Ali",
-              "former": false,
-              "relation_type": "Providing support to"
-            },
-            {
-              "direction": "incoming",
-              "entity_id": "30551",
-              "entity_name": "Hayat Muhammad Khizar",
-              "former": false,
-              "relation_type": "Providing support to"
-            },
-            {
-              "direction": "incoming",
-              "entity_id": "30552",
-              "entity_name": "Hasnain Syed Johar",
-              "former": false,
-              "relation_type": "Providing support to"
-            }
           ]
         }
       ],
@@ -676,10 +420,6 @@
       "date_listed": "2024-09-26",
       "entities": [
         {
-          "aliases": [
-            "International Payment Service Provider LLC"
-          ],
-          "comments": [],
           "entity_designation_date": "2024-09-26",
           "entity_id": "50641",
           "entity_name": "Cryptex",
@@ -687,8 +427,7 @@
           "programs": [
             "CYBER2",
             "RUSSIA-EO14024"
-          ],
-          "related_entities": []
+          ]
         }
       ],
       "entity_designation_date": "2024-09-26",
@@ -718,20 +457,13 @@
       "date_listed": "2026-07-13",
       "entities": [
         {
-          "aliases": [
-            "1VPNS",
-            "FVPNS",
-            "FirstVPN"
-          ],
-          "comments": [],
           "entity_designation_date": "2026-07-13",
           "entity_id": "57975",
           "entity_name": "First VPN Service",
           "party_type": "Entity",
           "programs": [
             "CYBER4"
-          ],
-          "related_entities": []
+          ]
         }
       ],
       "entity_designation_date": "2026-07-13",

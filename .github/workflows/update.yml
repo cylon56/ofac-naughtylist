@@ -6,6 +6,11 @@ on:
     - cron: '17 */6 * * *'
   workflow_dispatch:
     # Allow manual trigger
+  push:
+    # Redeploy when the site/API changes; the copies in data/ are gitignored
+    # build artifacts, so they no longer show up as a data diff.
+    branches: [main]
+    paths: ['static/**', 'worker/**', 'wrangler.jsonc', 'src/**']
 
 concurrency:
   group: update-ofac-data
@@ -93,12 +98,12 @@ jobs:
           fi
 
       - name: Set up Node
-        if: env.CLOUDFLARE_API_TOKEN != '' && (steps.diff.outputs.changed == 'true' || github.event_name == 'workflow_dispatch')
+        if: env.CLOUDFLARE_API_TOKEN != '' && (steps.diff.outputs.changed == 'true' || github.event_name != 'schedule')
         uses: actions/setup-node@v4
         with:
           node-version: '22'
 
       - name: Deploy to Cloudflare Workers
         # Skipped until CLOUDFLARE_API_TOKEN / CLOUDFLARE_ACCOUNT_ID secrets are set.
-        if: env.CLOUDFLARE_API_TOKEN != '' && (steps.diff.outputs.changed == 'true' || github.event_name == 'workflow_dispatch')
+        if: env.CLOUDFLARE_API_TOKEN != '' && (steps.diff.outputs.changed == 'true' || github.event_name != 'schedule')
         run: npx --yes wrangler@4 deploy

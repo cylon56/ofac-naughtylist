@@ -313,15 +313,25 @@
           "entity_name": { "type": "string" },
           "party_type": { "type": ["string", "null"] },
           "programs": { "type": "array", "items": { "type": "string" } },
-          "entity_designation_date": { "type": ["string", "null"] },
-          "aliases": { "type": "array", "items": {} },
-          "comments": { "type": ["string", "null"] },
-          "related_entities": { "type": "array", "items": {} }
+          "entity_designation_date": { "type": ["string", "null"] }
         }
+      },
+      "EntityDetails": {
+        "allOf": [
+          { "$ref": "#/components/schemas/EntitySummary" },
+          {
+            "type": "object",
+            "properties": {
+              "aliases": { "type": "array", "items": { "type": "string" } },
+              "comments": { "type": "array", "items": { "type": "string" } },
+              "related_entities": { "type": "array", "items": { "type": "object" } }
+            }
+          }
+        ]
       },
       "EntityRecord": {
         "allOf": [
-          { "$ref": "#/components/schemas/EntitySummary" },
+          { "$ref": "#/components/schemas/EntityDetails" },
           {
             "type": "object",
             "properties": {
@@ -365,8 +375,19 @@
           "query": { "type": "string" },
           "address_normalized": { "type": "string" },
           "match": {
+            "description": "The address record, with each entity's aliases, comments and related_entities joined from /entities.json.",
             "oneOf": [
-              { "$ref": "#/components/schemas/AddressRecord" },
+              {
+                "allOf": [
+                  { "$ref": "#/components/schemas/AddressRecord" },
+                  {
+                    "type": "object",
+                    "properties": {
+                      "entities": { "type": "array", "items": { "$ref": "#/components/schemas/EntityDetails" } }
+                    }
+                  }
+                ]
+              },
               { "type": "null" }
             ]
           },

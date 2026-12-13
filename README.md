@@ -96,10 +96,7 @@ Schema version `2.0.0`. Each per-chain file (`data/chains/<chain>.json`) contain
           "entity_name": "Potekhin Danil",
           "party_type": "Individual",
           "programs": ["CYBER2"],
-          "entity_designation_date": "2020-09-16",
-          "aliases": ["cronuswar", "Sergey Kireev Valerievich"],
-          "comments": [],
-          "related_entities": []
+          "entity_designation_date": "2020-09-16"
         }
       ]
     }
@@ -107,26 +104,28 @@ Schema version `2.0.0`. Each per-chain file (`data/chains/<chain>.json`) contain
 }
 ```
 
-- `entity_id` is the OFAC profile ID as a string. An address listed under several parties has every party in `entities`; the top-level entity fields describe the earliest-designated one.
+- `entity_id` is the OFAC profile ID as a string. An address listed under several parties has every party in `entities`; the top-level entity fields describe the earliest-designated one. Address records carry only an entity summary; each party's `aliases`, `comments`, and `related_entities` live in `entities.json` (the API joins them into `/v1/check` results).
 - `address_normalized` is the lookup key: EVM and bech32 addresses are lowercased, everything else keeps its case.
 - `first_seen` is the OFAC issue date of the first published list that contained the address (the v2 migration seeded existing addresses with that run's issue date).
 
 `data/metadata.json` holds the provenance and aggregate statistics:
 - `ofac_date_of_issue`: the `DateOfIssue` of the source XML
 - `source_xml_sha256`: SHA-256 of the downloaded XML
-- `dataset_sha256`: SHA-256 over the canonical JSON of every address record; it changes only when the data does, and it is the API's `ETag`
+- `dataset_sha256`: SHA-256 over the canonical JSON of every address record with its full entity details; it changes only when the data does, and it is the API's `ETag`
 - `last_updated`: when `dataset_sha256` last changed
 - `last_checked`: when a run last rewrote the files (unchanged runs write nothing)
 - counts, per-chain totals, `ofac_tickers_found`, and `unmapped_tickers`
 
 ### Other published files
 
+`chains/`, `all_addresses.json`, `entities.json`, `metadata.json`, `changelog/`, and `delisted.json` are committed to this repository. Everything else is a build artifact: it is regenerated on every run, served from the Cloudflare deployment, and not committed.
+
 | Path | Contents |
 | ---- | -------- |
 | `all_addresses.json` | Every address record, sorted by chain then address |
 | `chains/evm.json` | Deduplicated union of all `evm_compatible` addresses across chains |
 | `by-address.json` | Records keyed by `address_normalized` for O(1) lookup |
-| `entities.json` | `{ total_entities, entities: [...] }` with each party's aliases, programs, chains, and addresses |
+| `entities.json` | `{ total_entities, entities: [...] }` with each party's aliases, comments, related entities, programs, chains, and addresses |
 | `programs.json` | `{ total_programs, programs: { "<PROGRAM>": { address_count, entity_count, addresses } } }` |
 | `changelog/YYYY-MM-DD.json`, `changelog/latest.json`, `changelog/index.json` | Additions and delistings per day, the latest change, and an index |
 | `delisted.json` | Addresses removed from the list, with `first_seen` and `removed_at` |
@@ -146,7 +145,7 @@ Schema version `2.0.0`. Each per-chain file (`data/chains/<chain>.json`) contain
 3. **Parse** the XML in one streaming pass to extract every "Digital Currency Address" feature with entity metadata
 4. **Categorize** each address by chain using ticker mapping + address format inference
 5. **Circuit breaker**: stop without writing anything if the file has no digital currency feature types, yields zero addresses, or the address count drops by more than 5% from the last published total (override a real mass delisting with `--force`)
-6. **Generate** the JSON dataset, changelog, feeds, exports, and manifest. If `dataset_sha256` and `ofac_date_of_issue` match what is already published, nothing is rewritten, so unchanged runs make no commit
+6. **Generate** the JSON dataset, changelog, feeds, exports, and manifest. If `dataset_sha256` and `ofac_date_of_issue` match what is already published, the committed files are left byte-identical (only the gitignored build artifacts are regenerated), so unchanged runs make no commit
 7. **Refresh** the snapshot table in this README
 8. **Commit** changes to `data/` and `README.md`, then deploy to Cloudflare Workers
 9. **Open or update an issue** labelled `unmapped-ticker` if OFAC used a ticker missing from `config/chain_mapping.yaml`

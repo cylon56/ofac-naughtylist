@@ -12,16 +12,13 @@
       "date_listed": "2021-11-08",
       "entities": [
         {
-          "aliases": [],
-          "comments": [],
           "entity_designation_date": "2021-11-08",
           "entity_id": "33854",
           "entity_name": "CHATEX",
           "party_type": "Entity",
           "programs": [
             "CYBER2"
-          ],
-          "related_entities": []
+          ]
         }
       ],
       "entity_designation_date": "2021-11-08",

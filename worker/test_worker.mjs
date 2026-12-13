@@ -23,6 +23,7 @@ const FIXTURES = {
     chains: { ethereum: 1, bitcoin: 1, tron: 1 },
     ofac_tickers_found: ["ETH", "XBT", "USDT"],
   },
+  // Address records carry compact entity summaries only (as published).
   "/by-address.json": {
     [EVM_ADDR_NORM]: {
       address: EVM_ADDR_RAW,
@@ -44,9 +45,6 @@ const FIXTURES = {
           party_type: "Entity",
           programs: ["CYBER2", "DPRK3"],
           entity_designation_date: "2019-09-13",
-          aliases: ["HIDDEN COBRA", "ZINC"],
-          comments: "North Korean state-sponsored cyber group.",
-          related_entities: ["BLUENOROFF"],
         },
       ],
     },
@@ -70,9 +68,6 @@ const FIXTURES = {
           party_type: "Entity",
           programs: ["CYBER2", "DPRK3"],
           entity_designation_date: "2019-09-13",
-          aliases: ["HIDDEN COBRA", "ZINC"],
-          comments: "North Korean state-sponsored cyber group.",
-          related_entities: ["BLUENOROFF"],
         },
       ],
     },
@@ -96,9 +91,6 @@ const FIXTURES = {
           party_type: "Entity",
           programs: ["RUSSIA-EO14024"],
           entity_designation_date: "2022-04-05",
-          aliases: ["GARANTEX"],
-          comments: null,
-          related_entities: [],
         },
       ],
     },
@@ -113,8 +105,8 @@ const FIXTURES = {
         programs: ["CYBER2", "DPRK3"],
         entity_designation_date: "2019-09-13",
         aliases: ["HIDDEN COBRA", "ZINC"],
-        comments: "North Korean state-sponsored cyber group.",
-        related_entities: ["BLUENOROFF"],
+        comments: ["North Korean state-sponsored cyber group."],
+        related_entities: [{ entity_id: "40001", entity_name: "BLUENOROFF", relation_type: "Associate Of" }],
         address_count: 2,
         chains: ["ethereum", "bitcoin"],
         addresses: [EVM_ADDR_RAW, BTC_BECH32_RAW],
@@ -126,7 +118,7 @@ const FIXTURES = {
         programs: ["RUSSIA-EO14024"],
         entity_designation_date: "2022-04-05",
         aliases: ["GARANTEX"],
-        comments: null,
+        comments: [],
         related_entities: [],
         address_count: 1,
         chains: ["tron"],
@@ -194,6 +186,10 @@ describe("GET /v1/check/:address", () => {
     assert.equal(data.address_normalized, EVM_ADDR_NORM);
     assert.equal(data.evm_cross_chain_warning, true);
     assert.equal(data.match.entity_id, 39498);
+    assert.deepEqual(data.match.entities[0].aliases, ["HIDDEN COBRA", "ZINC"]);
+    assert.deepEqual(data.match.entities[0].comments, ["North Korean state-sponsored cyber group."]);
+    assert.equal(data.match.entities[0].related_entities[0].entity_name, "BLUENOROFF");
+    assert.equal(data.match.entities[0].party_type, "Entity");
     assert.equal(data.provenance.dataset_sha256, DATASET_SHA);
     assert.equal(data.provenance.ofac_date_of_issue, "2026-10-19");
 
@@ -216,6 +212,19 @@ describe("GET /v1/check/:address", () => {
     assert.equal(btcData.sanctioned, true);
     assert.equal(btcData.address_normalized, BTC_BECH32_RAW);
     assert.equal(btcData.evm_cross_chain_warning, false);
+  });
+
+  it("falls back to the compact entity summary when entities.json lacks the entity", async () => {
+    const env = makeEnv({ "/entities.json": { total_entities: 0, entities: [] } });
+    const data = await (await req(env, `/v1/check/${TRON_ADDR}`)).json();
+    assert.equal(data.sanctioned, true);
+    assert.deepEqual(data.match.entities, FIXTURES["/by-address.json"][TRON_ADDR].entities);
+
+    _resetCache();
+    const missing = makeEnv({ "/entities.json": null });
+    const res = await req(missing, `/v1/check/${TRON_ADDR}`);
+    assert.equal(res.status, 200);
+    assert.equal((await res.json()).match.entities[0].entity_name, "GARANTEX EUROPE OU");
   });
 
   it("returns sanctioned: false on miss and handles OPTIONS preflight", async () => {
@@ -252,6 +261,8 @@ describe("POST /v1/check/batch", () => {
     assert.equal(data.results[0].sanctioned, true);
     assert.equal(data.results[1].sanctioned, false);
     assert.equal(data.results[2].sanctioned, true);
+    assert.deepEqual(data.results[2].match.entities[0].aliases, ["GARANTEX"]);
+    assert.deepEqual(data.results[0].match.entities[0].aliases, ["HIDDEN COBRA", "ZINC"]);
     assert.equal(data.provenance.schema_version, "2.0.0");
 
     // Second request should reuse module-level cache without refetching ASSETS
@@ -374,6 +385,8 @@ describe("MCP endpoint (/mcp)", () => {
     const p1 = JSON.parse(r1.result.content[0].text);
     assert.equal(p1.sanctioned, true);
     assert.equal(p1.evm_cross_chain_warning, true);
+    assert.deepEqual(p1.match.entities[0].aliases, ["HIDDEN COBRA", "ZINC"]);
+    assert.equal(p1.match.entities[0].related_entities[0].entity_name, "BLUENOROFF");
 
     // 2. search_entities (alias substring + limit)
     const r2 = await (

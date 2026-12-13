@@ -1,10 +1,18 @@
 """Generate the schema v2 JSON dataset (and derived exports) from categorized addresses.
 
+Address records are published lean: each address's ``entities`` list holds
+compact summaries (``ENTITY_SUMMARY_FIELDS``), and full entity details
+(``aliases``, ``comments``, ``related_entities``) live only in
+``entities.json``. Derived exports are built from the full in-memory records.
+
 Writes are content-addressed: ``dataset_sha256`` is a SHA-256 over a canonical
-JSON encoding of every address record (excluding history fields such as
+JSON encoding of every full address record (excluding history fields such as
 ``first_seen``). When it and ``ofac_date_of_issue`` match the published
-``metadata.json`` (and the manifest is intact), nothing is rewritten, so the
-scheduled run produces no commit.
+``metadata.json``, the tracked dataset files (metadata, changelog, delisted)
+are left alone and the address/entity files are only rewritten if their bytes
+differ, so the scheduled run produces no commit. Untracked derived artifacts
+(``by-address.json``, ``programs.json``, exports, site, manifest) are rebuilt
+whenever the manifest is missing or stale, e.g. on a fresh CI checkout.
 """
 
 from __future__ import annotations
@@ -30,6 +38,11 @@ EVM_VIEW = "evm"  # chains/evm.json: union of all evm_compatible addresses
 # Fields of a published address record that come from history, not from the
 # OFAC source; excluded from dataset_sha256 so the hash is reproducible.
 _HISTORY_FIELDS = ("first_seen",)
+
+# Per-address entity summary; the remaining entity fields live in entities.json.
+ENTITY_SUMMARY_FIELDS = (
+    "entity_id", "entity_name", "party_type", "programs", "entity_designation_date",
+)
 
 # Fields kept for each address in changelog / delisted entries.
 _CHANGE_FIELDS = (
@@ -63,7 +76,10 @@ def _entity_dict(entity) -> dict:
 
 
 def build_address_record(addr: CategorizedAddress) -> dict:
-    """The canonical v2 record for one address (without history fields)."""
+    """The full v2 record for one address (without history fields).
+
+    Entities carry every detail; ``lean_record`` gives the published form.
+    """
     return {
         "address": addr.address,
         "address_normalized": addr.address_normalized or normalize_address(addr.address),
@@ -89,6 +105,26 @@ def build_address_record(addr: CategorizedAddress) -> dict:
             "related_entities": [],
         }],
     }
+
+
+def lean_record(record: dict) -> dict:
+    """The published address record: entities reduced to ENTITY_SUMMARY_FIELDS."""
+    return {**record, "entities": [
+        {k: e.get(k) for k in ENTITY_SUMMARY_FIELDS} for e in record["entities"]
+    ]}
+
+
+def _write_if_changed(path: str, obj) -> bool:
+    """write_json only when the serialized bytes differ; True if written."""
+    data = exports.dump_json(obj).encode("utf-8")
+    try:
+        with open(path, "rb") as f:
+            if f.read() == data:
+                return False
+    except FileNotFoundError:
+        pass
+    exports.atomic_write_bytes(path, data)
+    return True
 
 
 def compute_dataset_sha256(records: list[dict]) -> str:
@@ -122,14 +158,13 @@ def _manifest_intact(output_dir: str) -> bool:
     )
 
 
-def _can_skip(output_dir: str, prev_meta: dict | None, dataset_sha: str,
-              ofac_date_of_issue: str | None) -> bool:
+def _dataset_unchanged(prev_meta: dict | None, dataset_sha: str,
+                       ofac_date_of_issue: str | None) -> bool:
     return (
         isinstance(prev_meta, dict)
         and prev_meta.get("schema_version") == SCHEMA_VERSION
         and prev_meta.get("dataset_sha256") == dataset_sha
         and prev_meta.get("ofac_date_of_issue") == ofac_date_of_issue
-        and _manifest_intact(output_dir)  # manifest.json exists and lists only present files
     )
 
 
@@ -315,8 +350,8 @@ def generate_output(
         static_dir: Directory of site templates to copy in (None to skip).
 
     Returns:
-        OutputResult; ``skipped`` is True when the dataset was unchanged and no
-        data files were rewritten.
+        OutputResult; ``skipped`` is True when the dataset was unchanged, so
+        metadata, changelog, and delisted were left untouched.
     """
     now = _utcnow()
     now_iso = now.strftime("%Y-%m-%dT%H:%M:%SZ")
@@ -329,13 +364,7 @@ def generate_output(
     metadata_path = os.path.join(output_dir, "metadata.json")
     all_path = os.path.join(output_dir, "all_addresses.json")
     prev_meta = load_json(metadata_path)
-
-    if _can_skip(output_dir, prev_meta, dataset_sha, ofac_date_of_issue):
-        logger.info("Dataset unchanged (sha256 %s); skipping rewrite", dataset_sha[:12])
-        if exports.copy_static(static_dir, output_dir):
-            exports.write_manifest(output_dir, prev_meta)
-        return OutputResult(skipped=True, dataset_sha256=dataset_sha,
-                            last_updated=prev_meta.get("last_updated"))
+    unchanged = _dataset_unchanged(prev_meta, dataset_sha, ofac_date_of_issue)
 
     prev_all = load_json(all_path)
     prev = _previous_records(prev_all)
@@ -345,24 +374,28 @@ def generate_output(
     for r in records:
         r["first_seen"] = (prev.get(r["address_normalized"]) or {}).get("first_seen") or seed
 
-    new_keys = {r["address_normalized"] for r in records}
     added: list[dict] = []
     removed: list[dict] = []
-    if prev_all is not None:
-        added = [_change_item(r) for r in records if r["address_normalized"] not in prev]
-        removed = [
-            _change_item(prev[k], first_seen=prev[k].get("first_seen") or None, removed_at=today)
-            for k in sorted(prev) if k not in new_keys
-        ]
-    prev_meta = prev_meta if isinstance(prev_meta, dict) else {}
+    if unchanged:
+        logger.info("Dataset unchanged (sha256 %s)", dataset_sha[:12])
+        last_updated = prev_meta.get("last_updated")
+    else:
+        new_keys = {r["address_normalized"] for r in records}
+        if prev_all is not None:
+            added = [_change_item(r) for r in records if r["address_normalized"] not in prev]
+            removed = [
+                _change_item(prev[k], first_seen=prev[k].get("first_seen") or None, removed_at=today)
+                for k in sorted(prev) if k not in new_keys
+            ]
+        prev_meta = prev_meta if isinstance(prev_meta, dict) else {}
+        # last_updated only moves when the dataset itself changes. For a v1 → v2
+        # migration (no previous hash) fall back to comparing the address sets.
+        prev_sha = prev_meta.get("dataset_sha256")
+        changed = (prev_sha != dataset_sha) if prev_sha else (set(prev) != new_keys)
+        last_updated = prev_meta.get("last_updated") if not changed and prev_meta.get("last_updated") else now_iso
 
-    # last_updated only moves when the dataset itself changes. For a v1 → v2
-    # migration (no previous hash) fall back to comparing the address sets.
-    prev_sha = prev_meta.get("dataset_sha256")
-    changed = (prev_sha != dataset_sha) if prev_sha else (set(prev) != new_keys)
-    last_updated = prev_meta.get("last_updated") if not changed and prev_meta.get("last_updated") else now_iso
-
-    # chains/<chain>.json and chains/evm.json
+    # Tracked address/entity files: rewritten only when their bytes change.
+    wrote = False
     chains_dir = os.path.join(output_dir, "chains")
     os.makedirs(chains_dir, exist_ok=True)
     by_chain: dict[str, list[dict]] = {chain: [] for chain in categorized}
@@ -370,58 +403,68 @@ def generate_output(
         by_chain.setdefault(r["chain"], []).append(r)
     for chain, chain_records in sorted(by_chain.items()):
         chain_records.sort(key=lambda r: r["address"])
-        write_json(os.path.join(chains_dir, f"{chain}.json"),
-                   _chain_file(chain, source_list, source_xml_url, chain_records))
+        wrote |= _write_if_changed(
+            os.path.join(chains_dir, f"{chain}.json"),
+            _chain_file(chain, source_list, source_xml_url, [lean_record(r) for r in chain_records]))
     evm_records = sorted((r for r in records if r["evm_compatible"]),
                          key=lambda r: r["address_normalized"])
-    write_json(os.path.join(chains_dir, f"{EVM_VIEW}.json"),
-               _chain_file(EVM_VIEW, source_list, source_xml_url, evm_records))
+    wrote |= _write_if_changed(
+        os.path.join(chains_dir, f"{EVM_VIEW}.json"),
+        _chain_file(EVM_VIEW, source_list, source_xml_url, [lean_record(r) for r in evm_records]))
     current = {f"{c}.json" for c in by_chain} | {f"{EVM_VIEW}.json"}
     for filename in os.listdir(chains_dir):
         if filename.endswith(".json") and filename not in current:
             logger.info("Removing stale chain file: %s", filename)
             os.remove(os.path.join(chains_dir, filename))
+            wrote = True
 
     records.sort(key=lambda r: (r["chain"], r["address"]))
-    write_json(all_path, {
+    lean = [lean_record(r) for r in records]
+    wrote |= _write_if_changed(all_path, {
         "source_list": source_list,
-        "total_address_count": len(records),
-        "addresses": records,
+        "total_address_count": len(lean),
+        "addresses": lean,
     })
-    write_json(os.path.join(output_dir, "by-address.json"),
-               {r["address_normalized"]: r for r in sorted(records, key=lambda r: r["address_normalized"])})
     entities_doc = _entities_doc(records)
-    write_json(os.path.join(output_dir, "entities.json"), entities_doc)
-    write_json(os.path.join(output_dir, "programs.json"), _programs_doc(records))
+    wrote |= _write_if_changed(os.path.join(output_dir, "entities.json"), entities_doc)
 
-    _update_changelog(output_dir, added, removed, today, now_iso, ofac_date_of_issue, dataset_sha)
+    if unchanged:
+        metadata = prev_meta
+    else:
+        _update_changelog(output_dir, added, removed, today, now_iso, ofac_date_of_issue, dataset_sha)
+        metadata = {
+            "schema_version": SCHEMA_VERSION,
+            "ofac_date_of_issue": ofac_date_of_issue,
+            "source_xml_sha256": source_xml_sha256,
+            "dataset_sha256": dataset_sha,
+            "last_updated": last_updated,
+            "last_checked": now_iso,
+            "source_list": source_list,
+            "source_xml_url": source_xml_url,
+            "total_addresses": len(records),
+            "total_unique_entities": entities_doc["total_entities"],
+            "chains": {chain: len(rs) for chain, rs in sorted(by_chain.items())},
+            "ofac_tickers_found": sorted({t for r in records for t in r["ofac_tickers"]}),
+            "unmapped_tickers": sorted(unmapped_tickers or []),
+        }
+        write_json(metadata_path, metadata)
 
-    metadata = {
-        "schema_version": SCHEMA_VERSION,
-        "ofac_date_of_issue": ofac_date_of_issue,
-        "source_xml_sha256": source_xml_sha256,
-        "dataset_sha256": dataset_sha,
-        "last_updated": last_updated,
-        "last_checked": now_iso,
-        "source_list": source_list,
-        "source_xml_url": source_xml_url,
-        "total_addresses": len(records),
-        "total_unique_entities": entities_doc["total_entities"],
-        "chains": {chain: len(rs) for chain, rs in sorted(by_chain.items())},
-        "ofac_tickers_found": sorted({t for r in records for t in r["ofac_tickers"]}),
-        "unmapped_tickers": sorted(unmapped_tickers or []),
-    }
-    write_json(metadata_path, metadata)
-
-    exports.generate_exports(output_dir, records, metadata)
-    exports.copy_static(static_dir, output_dir)
-    exports.write_manifest(output_dir, metadata)
+    # Untracked derived artifacts (gitignored, deployed to Cloudflare).
+    if not unchanged or wrote or not _manifest_intact(output_dir):
+        write_json(os.path.join(output_dir, "by-address.json"),
+                   {r["address_normalized"]: r for r in sorted(lean, key=lambda r: r["address_normalized"])})
+        write_json(os.path.join(output_dir, "programs.json"), _programs_doc(records))
+        exports.generate_exports(output_dir, records, metadata)
+        exports.copy_static(static_dir, output_dir)
+        exports.write_manifest(output_dir, metadata)
+    elif exports.copy_static(static_dir, output_dir):
+        exports.write_manifest(output_dir, metadata)
 
     if added or removed:
         logger.info("Dataset change: +%d added, -%d removed", len(added), len(removed))
-    return OutputResult(skipped=False, dataset_sha256=dataset_sha, last_updated=last_updated,
+    return OutputResult(skipped=unchanged, dataset_sha256=dataset_sha, last_updated=last_updated,
                         added=len(added), removed=len(removed))
 
 
-__all__ = ["SCHEMA_VERSION", "OutputResult", "build_address_record",
-           "compute_dataset_sha256", "generate_output"]
+__all__ = ["ENTITY_SUMMARY_FIELDS", "SCHEMA_VERSION", "OutputResult", "build_address_record",
+           "compute_dataset_sha256", "generate_output", "lean_record"]

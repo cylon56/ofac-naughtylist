@@ -11,11 +11,15 @@ import pytest
 import src.output as output_mod
 from src.categorize import categorize_addresses_detailed, load_chain_mapping, normalize_address
 from src.main import check_circuit_breaker, main
-from src.output import SCHEMA_VERSION, compute_dataset_sha256, build_address_record, generate_output
+from src.output import (
+    ENTITY_SUMMARY_FIELDS, SCHEMA_VERSION, build_address_record, compute_dataset_sha256,
+    generate_output, lean_record,
+)
 from src.parse import parse_sdn_xml_detailed
 
 HERE = os.path.dirname(__file__)
 FIXTURE_PATH = os.path.join(HERE, "fixtures", "sample_sdn_advanced.xml")
+RICH_FIXTURE_PATH = os.path.join(HERE, "fixtures", "rich_sdn_advanced.xml")
 CONFIG_PATH = os.path.join(HERE, "..", "config", "chain_mapping.yaml")
 STATIC_DIR = os.path.join(HERE, "..", "static")
 ISSUE = "2026-03-23"
@@ -109,8 +113,7 @@ class TestChainFiles:
             assert addr["address_checksum"] is None
             for e in addr["entities"]:
                 assert isinstance(e["entity_id"], str)
-                assert {"entity_name", "party_type", "programs", "aliases", "comments",
-                        "related_entities", "entity_designation_date"} <= set(e)
+                assert set(e) == set(ENTITY_SUMMARY_FIELDS)
 
     def test_evm_checksum(self, output_dir):
         for addr in _load(os.path.join(output_dir, "chains", "ethereum.json"))["addresses"]:
@@ -207,6 +210,71 @@ class TestCoreDocuments:
             "addresses": [], "total_delisted": 0}
 
 
+# Snapshot paths of tracked (committed) dataset files; everything else is a
+# gitignored build artifact regenerated for Cloudflare.
+def _tracked(snapshot):
+    derived = ("by-address.json", "programs.json", "feed.xml", "feed.json", "manifest.json",
+               "SHA256SUMS", "_headers", "index.html", "llms.txt", "openapi.json")
+    return {k: v for k, v in snapshot.items()
+            if k not in derived and not k.startswith("exports" + os.sep)}
+
+
+class TestLeanEntities:
+    @pytest.fixture
+    def rich_out(self, tmp_path, monkeypatch):
+        parsed = parse_sdn_xml_detailed(RICH_FIXTURE_PATH)
+        cats = categorize_addresses_detailed(parsed.addresses, load_chain_mapping(CONFIG_PATH)).chains
+        _freeze(monkeypatch, "2026-03-24T06:17:00Z")
+        _generate(cats, tmp_path)
+        return tmp_path
+
+    def test_address_files_hold_entity_summaries_only(self, rich_out):
+        docs = [_load(rich_out / "all_addresses.json")["addresses"],
+                list(_load(rich_out / "by-address.json").values())]
+        docs += [_load(rich_out / "chains" / f)["addresses"] for f in os.listdir(rich_out / "chains")]
+        for records in docs:
+            for r in records:
+                for e in r["entities"]:
+                    assert set(e) == set(ENTITY_SUMMARY_FIELDS)
+        raw = (rich_out / "all_addresses.json").read_text()
+        assert "CRYPTOJOHN" not in raw and "Remark about individual" not in raw
+
+    def test_entities_json_keeps_full_details(self, rich_out):
+        ents = {e["entity_id"]: e for e in _load(rich_out / "entities.json")["entities"]}
+        john = ents["100"]
+        assert john["aliases"] == ["CRYPTOJOHN"]
+        assert set(john["comments"]) == {"Remark about individual 100.", "No associated forks."}
+        assert {r["entity_id"] for r in john["related_entities"]} == {"200", "300"}
+        assert john["address_count"] == 2 and john["chains"] == ["dogecoin", "ethereum"]
+        assert ents["200"]["related_entities"][0]["entity_name"] == "DOE John"
+
+    def test_exports_keep_full_details(self, rich_out):
+        import sqlite3
+        conn = sqlite3.connect(rich_out / "exports" / "naughtylist.sqlite")
+        try:
+            assert conn.execute("SELECT alias FROM aliases WHERE entity_id = '100'").fetchall() == [
+                ("CRYPTOJOHN",)]
+            comments, related = conn.execute(
+                "SELECT comments, related_entities FROM entities WHERE entity_id = '100'").fetchone()
+        finally:
+            conn.close()
+        assert "Remark about individual 100." in json.loads(comments)
+        assert len(json.loads(related)) == 2
+        stix = _load(rich_out / "exports" / "stix2.json")
+        john = next(o for o in stix["objects"] if o.get("x_ofac_entity_id") == "100")
+        assert john["x_ofac_aliases"] == ["CRYPTOJOHN"]
+        ndjson = (rich_out / "exports" / "all.ndjson").read_text()
+        assert "CRYPTOJOHN" in ndjson
+
+    def test_lean_record(self, categorized):
+        addr = next(a for addrs in categorized.values() for a in addrs)
+        full = build_address_record(addr)
+        lean = lean_record(full)
+        assert set(lean) == set(full)
+        assert all(set(e) == set(ENTITY_SUMMARY_FIELDS) for e in lean["entities"])
+        assert full["entities"][0].keys() >= {"aliases", "comments", "related_entities"}
+
+
 class TestDatasetHash:
     def test_hash_is_order_independent_and_ignores_first_seen(self, categorized):
         records = [build_address_record(a) for addrs in categorized.values() for a in addrs]
@@ -242,12 +310,32 @@ class TestContentAddressedUpdates:
         assert meta["last_updated"] == "2026-03-24T06:17:00Z"
         assert not any(n.startswith("2026") for n in os.listdir(tmp_path / "changelog"))
 
-    def test_missing_manifest_forces_rewrite(self, tmp_path, categorized, monkeypatch):
+    def test_fresh_checkout_rebuilds_derived_only(self, tmp_path, categorized, monkeypatch):
+        """CI checkout: gitignored artifacts are absent; tracked files must not change."""
         _freeze(monkeypatch, "2026-03-24T06:17:00Z")
         _generate(categorized, tmp_path)
-        os.remove(tmp_path / "manifest.json")
-        assert _generate(categorized, tmp_path).skipped is False
-        assert (tmp_path / "manifest.json").exists()
+        full = _snapshot(tmp_path)
+        tracked = _tracked(full)
+        for rel in set(full) - set(tracked):
+            os.remove(tmp_path / rel)
+        _freeze(monkeypatch, "2026-03-24T12:17:00Z")
+        assert _generate(categorized, tmp_path).skipped is True
+        assert _snapshot(tmp_path) == full  # derived rebuilt byte-for-byte, tracked untouched
+
+    def test_schema_migration_rewrites_address_files_only(self, tmp_path, categorized, monkeypatch):
+        """Unchanged dataset with stale address files: rewrite them, keep metadata/changelog."""
+        _freeze(monkeypatch, "2026-03-24T06:17:00Z")
+        _generate(categorized, tmp_path)
+        before = _snapshot(tmp_path)
+        all_path = tmp_path / "all_addresses.json"
+        doc = _load(all_path)
+        for r in doc["addresses"]:
+            for e in r["entities"]:
+                e["aliases"] = []
+        all_path.write_text(json.dumps(doc))
+        _freeze(monkeypatch, "2026-03-24T12:17:00Z")
+        assert _generate(categorized, tmp_path).skipped is True
+        assert _snapshot(tmp_path) == before
 
     def test_removal_and_relisting_changelog(self, tmp_path, categorized, monkeypatch):
         target = "TN2YVFiBnEhM2DFoDqGGoenYbGe8uVJJEY"

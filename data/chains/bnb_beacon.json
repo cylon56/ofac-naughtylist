@@ -12,16 +12,13 @@
       "date_listed": "2026-08-07",
       "entities": [
         {
-          "aliases": [],
-          "comments": [],
           "entity_designation_date": "2026-08-07",
           "entity_id": "58258",
           "entity_name": "CRYPTO HOME DMCC",
           "party_type": "Entity",
           "programs": [
             "SDGT"
-          ],
-          "related_entities": []
+          ]
         }
       ],
       "entity_designation_date": "2026-08-07",

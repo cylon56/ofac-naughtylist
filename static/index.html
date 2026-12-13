@@ -344,6 +344,7 @@
       const state = {
         meta: null,
         byAddress: {},
+        entityById: new Map(),
         records: [],
         filtered: [],
         page: 1,
@@ -367,6 +368,13 @@
 
       function aliasLabel(a) {
         return typeof a === "string" ? a : a?.name || "";
+      }
+
+      // Address records carry entity summaries; join aliases, comments and
+      // related entities from /entities.json.
+      function fullEntity(e) {
+        const full = state.entityById.get(String(e?.entity_id));
+        return full ? { ...full, ...e, aliases: full.aliases, comments: full.comments, related_entities: full.related_entities } : e;
       }
 
       // Theme toggle
@@ -446,7 +454,7 @@
         }
 
         const entities = Array.isArray(match.entities) && match.entities.length
-          ? match.entities
+          ? match.entities.map(fullEntity)
           : [{
               entity_id: match.entity_id,
               entity_name: match.entity_name,
@@ -466,6 +474,7 @@
         const entitiesHtml = entities.map((e) => {
           const progs = (e.programs || []).map((p) => `<span class="pill pill-danger">${esc(p)}</span>`).join(" ");
           const aliases = (e.aliases || []).map(aliasLabel).filter(Boolean);
+          const comments = (Array.isArray(e.comments) ? e.comments : [e.comments]).filter(Boolean);
           const related = (e.related_entities || []).map((r) => (typeof r === "string" ? r : r?.entity_name || r?.name || JSON.stringify(r))).filter(Boolean);
           return `
             <div class="entity-card">
@@ -477,7 +486,7 @@
               </h4>
               ${e.entity_designation_date ? `<div class="entity-detail"><strong>Designation date:</strong> ${esc(e.entity_designation_date)}</div>` : ""}
               ${aliases.length ? `<div class="entity-detail"><strong>Aliases:</strong> ${esc(aliases.join("; "))}</div>` : ""}
-              ${e.comments ? `<div class="entity-detail"><strong>OFAC remarks:</strong> ${esc(e.comments)}</div>` : ""}
+              ${comments.length ? `<div class="entity-detail"><strong>OFAC remarks:</strong> ${esc(comments.join(" "))}</div>` : ""}
               ${related.length ? `<div class="entity-detail"><strong>Related entities:</strong> ${esc(related.join(", "))}</div>` : ""}
             </div>`;
         }).join("");
@@ -616,14 +625,19 @@
       async function init() {
         renderSnippet();
         try {
-          const [metaRes, byAddrRes, changelogRes] = await Promise.all([
+          const [metaRes, byAddrRes, changelogRes, entitiesRes] = await Promise.all([
             fetch("/metadata.json"),
             fetch("/by-address.json"),
             fetch("/changelog/latest.json").catch(() => null),
+            fetch("/entities.json").catch(() => null),
           ]);
           if (!metaRes.ok || !byAddrRes.ok) throw new Error("Failed to load dataset JSON");
           state.meta = await metaRes.json();
           state.byAddress = await byAddrRes.json();
+          if (entitiesRes && entitiesRes.ok) {
+            const doc = await entitiesRes.json().catch(() => null);
+            state.entityById = new Map((doc?.entities || []).map((e) => [String(e.entity_id), e]));
+          }
           const changelog = changelogRes && changelogRes.ok ? await changelogRes.json() : null;
 
           // Populate summary stats
@@ -649,7 +663,7 @@
             const chains = Array.isArray(rec.chains) && rec.chains.length ? rec.chains : [rec.chain || "unknown"];
             chains.forEach((c) => chainSet.add(c));
             (rec.programs || []).forEach((p) => progSet.add(p));
-            const aliasTexts = (rec.entities || []).flatMap((e) => (e.aliases || []).map(aliasLabel));
+            const aliasTexts = (rec.entities || []).flatMap((e) => (fullEntity(e).aliases || []).map(aliasLabel));
             return {
               ...rec,
               address_normalized: rec.address_normalized || normKey,
