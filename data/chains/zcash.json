@@ -3,10 +3,29 @@
   "addresses": [
     {
       "address": "t1LHesgnkapziGQCJtrfZWYXhyjfTVo1dvh",
+      "address_checksum": null,
+      "address_normalized": "t1LHesgnkapziGQCJtrfZWYXhyjfTVo1dvh",
+      "chain": "zcash",
+      "chains": [
+        "zcash"
+      ],
       "date_listed": "2026-07-13",
-      "entity_id": 57978,
+      "entities": [
+        {
+          "entity_designation_date": "2026-07-13",
+          "entity_id": "57978",
+          "entity_name": "Rashevskyi Dmytro",
+          "party_type": "Individual",
+          "programs": [
+            "CYBER4"
+          ]
+        }
+      ],
+      "entity_designation_date": "2026-07-13",
+      "entity_id": "57978",
       "entity_name": "Rashevskyi Dmytro",
       "evm_compatible": false,
+      "first_seen": "2026-12-10",
       "ofac_tickers": [
         "ZEC"
       ],
@@ -19,10 +38,31 @@
     },
     {
       "address": "t1MMXtBrSp1XG38Lx9cePcNUCJj5vdWfUWL",
+      "address_checksum": null,
+      "address_normalized": "t1MMXtBrSp1XG38Lx9cePcNUCJj5vdWfUWL",
+      "chain": "zcash",
+      "chains": [
+        "zcash"
+      ],
       "date_listed": "2021-04-15",
-      "entity_id": 31164,
+      "entities": [
+        {
+          "entity_designation_date": "2021-04-15",
+          "entity_id": "31164",
+          "entity_name": "Association for Free Research and International Cooperation",
+          "party_type": "Entity",
+          "programs": [
+            "CYBER2",
+            "ELECTION-EO13848",
+            "UKRAINE-EO13661"
+          ]
+        }
+      ],
+      "entity_designation_date": "2021-04-15",
+      "entity_id": "31164",
       "entity_name": "Association for Free Research and International Cooperation",
       "evm_compatible": false,
+      "first_seen": "2026-12-10",
       "ofac_tickers": [
         "ZEC"
       ],
@@ -37,10 +77,30 @@
     },
     {
       "address": "t1WSKwCDL1QYRRUrCCknEs5tDLhtGVYu9KM",
+      "address_checksum": null,
+      "address_normalized": "t1WSKwCDL1QYRRUrCCknEs5tDLhtGVYu9KM",
+      "chain": "zcash",
+      "chains": [
+        "zcash"
+      ],
       "date_listed": "2020-09-10",
-      "entity_id": 29703,
+      "entities": [
+        {
+          "entity_designation_date": "2020-09-10",
+          "entity_id": "29703",
+          "entity_name": "Andreyev Anton Nikolaeyvich",
+          "party_type": "Individual",
+          "programs": [
+            "CYBER2",
+            "ELECTION-EO13848"
+          ]
+        }
+      ],
+      "entity_designation_date": "2020-09-10",
+      "entity_id": "29703",
       "entity_name": "Andreyev Anton Nikolaeyvich",
       "evm_compatible": false,
+      "first_seen": "2026-12-10",
       "ofac_tickers": [
         "ZEC"
       ],
@@ -54,10 +114,29 @@
     },
     {
       "address": "t1g7wowvQ8gn2v8jrU1biyJ26sieNqNsBJy",
+      "address_checksum": null,
+      "address_normalized": "t1g7wowvQ8gn2v8jrU1biyJ26sieNqNsBJy",
+      "chain": "zcash",
+      "chains": [
+        "zcash"
+      ],
       "date_listed": "2020-09-16",
-      "entity_id": 29585,
+      "entities": [
+        {
+          "entity_designation_date": "2020-09-16",
+          "entity_id": "29585",
+          "entity_name": "KARASAVIDI Dmitrii",
+          "party_type": "Individual",
+          "programs": [
+            "CYBER2"
+          ]
+        }
+      ],
+      "entity_designation_date": "2020-09-16",
+      "entity_id": "29585",
       "entity_name": "KARASAVIDI Dmitrii",
       "evm_compatible": false,
+      "first_seen": "2026-12-10",
       "ofac_tickers": [
         "ZEC"
       ],
@@ -71,5 +150,5 @@
   ],
   "chain": "zcash",
   "source_list": "SDN",
-  "source_xml_url": "https://www.treasury.gov/ofac/downloads/sanctions/1.0/sdn_advanced.xml"
+  "source_xml_url": "https://sanctionslistservice.ofac.treas.gov/api/publicationpreview/exports/sdn_advanced.xml"
 }

@@ -1,0 +1,6327 @@
+{
+  "entities": [
+    {
+      "address_count": 6,
+      "addresses": [
+        "TAhwhFv3JpK39Nc2m8W5LPCcoTisutiRfp",
+        "TFQbqaNbmq2xsVor2NbufLkYZvxFC9wC7k",
+        "TJdgB1k6ot3f2nLuZug6D8eD3HavTmzmSK",
+        "TNiq9AXBp9EjUqhDhrwrfvAA8U3GUQZH81",
+        "TTiDLWE6fZK8okMJv6ijg42yrH6W2pjSr9",
+        "TXGHxdYbGy574z5hBu4LNzq9NzjZQ9bhUf"
+      ],
+      "aliases": [
+        "CENTRAL BANK OF THE ISLAMIC REPUBLIC OF IRAN",
+        "BANK MARKAZI IRAN",
+        "CENTRAL BANK OF IRAN"
+      ],
+      "chains": [
+        "tron"
+      ],
+      "comments": [],
+      "entity_designation_date": "2010-06-16",
+      "entity_id": "4632",
+      "entity_name": "BANK MARKAZI JOMHOURI ISLAMI IRAN",
+      "party_type": "Entity",
+      "programs": [
+        "IRAN",
+        "IFSR",
+        "IRGC",
+        "SDGT"
+      ],
+      "related_entities": [
+        {
+          "direction": "outgoing",
+          "entity_id": "10465",
+          "entity_name": "ISLAMIC REVOLUTIONARY GUARD CORPS (IRGC)-QODS FORCE",
+          "former": false,
+          "relation_type": "Providing support to"
+        },
+        {
+          "direction": "outgoing",
+          "entity_id": "4697",
+          "entity_name": "HIZBALLAH",
+          "former": false,
+          "relation_type": "Providing support to"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "47576",
+          "entity_name": "Informatics Services Corporation",
+          "former": false,
+          "relation_type": "Providing support to"
+        }
+      ]
+    },
+    {
+      "address_count": 134,
+      "addresses": [
+        "44dZUJ7w1T3fKAvFW8XyXUVoAGSbFvXef2wcbnsjNKGWYorpLJBjth5VKSFhLGkpYKJb2J341tdZHBnbpv72WL7e8zuxfR2",
+        "45ezvPejNsKYntjhyyeb7fbfzi1sxYQozc5Ffseh8jPGW4JZQQVXykNTfK5uGFiij7Hp3qPv3T5HCR7F3Fnmz2mzE1aKQwo",
+        "47FVhkRkWgnLs81UBqgY8ui6axAB1627HJjkY2qPnWxMbGfx7387kcY6RzScHgGMQAaH6CBxKXAS4862tS2fhs9BRdmuyav",
+        "TA3rH2A7iHnm6pKH8gr9cK1EZnShnmZdFg",
+        "TA82wQ77kb9DieW4C8q7C4KwMfnCzfziqN",
+        "TAgZxxuvfuKYJY5UPC1DXF8NPHbKtTzEGu",
+        "TAwNQN5tmzJJ694PPuoFUxQY13quBs8YgA",
+        "TAyyw6ZoTZexvTcN7WRR9t79JUFgSAvkL8",
+        "TB1Bcv3x8mg7PVV4nVM48pgHJKcYboTypU",
+        "TB5J8W166YTUmtpUsy4XnNTKLVtesuE9eV",
+        "TBJqexr1FfGxVKhDsKeou6FVLBW1aS1Ny7",
+        "TBKq3SzXigsGhQNzdCYocpt8RzoMh3uxAr",
+        "TBfVDwNS6hC2Ln2qTLTRKMMPddscFEhhrU",
+        "TBhR5MLrTsNZ8FUyKgzdrCjWkYD2orYLdx",
+        "TBhTMBAaEWiTtMgMdJ97ZmYotgHeY543cc",
+        "TBmqXsFNYTMkyw9jVGBAecGaLyLwbxFTM1",
+        "TBtRqkiFzyuwe8nSAGQghxygAfwAF5eERq",
+        "TByksCkUtMaYwHCSaetmAGufpeyfdXBrJk",
+        "TC7vaJsxZteEEnnm2EFm9BRSZvezvsuA86",
+        "TCCryMcQb5A5FSYkmcVy26Nd8J1FWHtfWh",
+        "TCEe3McjK9FWby8YsNmtRDwJt1x2s5dFTL",
+        "TCUTmWspsaJb3U5JUs5AhVcGwaftyK1qtp",
+        "TCXihiScsAodR942Xq45df9qQAdr5nhkjQ",
+        "TCk1g37N3x6PDda63waydNQwqTUzFNpsrR",
+        "TCn9wM828B1GtsVn8kUaCvoE3RpfCAmtEB",
+        "TCqKhk7MpPnGH3UfygE1TRzUo92a5tuVy6",
+        "TCudJgJ14kk3Ss2PEgsT15frztKpyG7HEh",
+        "TCyAE8Lxa1rmTThhE5Z3X95PC9rgMrReMX",
+        "TD7TXyvmjPfJkfhJuQ58NXA9dX9q81mqAp",
+        "TDHJNJHosn6xNDxMecFZwXyTzE9bYGXp9L",
+        "TDSGtCciE9yFKYzDj1kBBc3F7gosguDqwC",
+        "TDX3dFNPvJeA9eVLLNqf1ixr4U2ktcDmoD",
+        "TDXBEozXRJy7eBYNCoqrDMRCx5QBN4jCCt",
+        "TDhtVUnmYwWfzWVrnzryr3fbQo8VTvj4ji",
+        "TDi9s3GeAtFBbUvGxqXiZnxiaH9QpqjYFn",
+        "TDxXXmCELgrb5VwYobDMyTKVTTdY9LjEjx",
+        "TE5R3hJ6REap6vh14YAqjXczKrYaiteTy3",
+        "TE5paMkU1hPr8BdjkSJLvEyUBxjKKSx1H6",
+        "TE6VgR7rAuY4kuzCjdSVCZFXPjjzSQYY7X",
+        "TEBHpD6iiAqhyS4w7zZFmD1rrv65a5HVTD",
+        "TEKeY9i4CcVySJMmhuh2AxZhtgTmugYUMW",
+        "TER8k4zWt3byuHyvyBkLstz3QVUUuBs9pt",
+        "TETfViHWf9ZNB6WJgZBRMB48pTaBFo5Rmd",
+        "TEtLieZwyjJTth7S5EJqUNjtSbM1ui9toK",
+        "TFS2LHNcrffdAVRHpDUpNvnmCHs78cSNbz",
+        "TFebC149jCDiow1MBphhfpHDLeMAKRNrqJ",
+        "TFh7Z4qmdiT7opAYYLmNVXQJtVCkAtg7Zh",
+        "TFqo5f16FJfSKesPxtGN4VN5HNZJebqMQX",
+        "TFtz6Ae6NNo9VvhnVrj6V1RyEFMtZQMh3r",
+        "TGLrjZc9c48iMFB4ZmDnSjSRMq27MXPg2k",
+        "TGNwKzHjYvYP2SwsrmCYrRRvCRdxQgLq1w",
+        "THPfLwEGvHVgRzi7EMnviAFy5WG1feDH1p",
+        "THfLaNMBAMz7xXnHoz5BkRMmrwuHKqfAfR",
+        "THstQuwNidzC4YeJ7uPowf55ZdVZtGcHJ5",
+        "TJCUwt9EKeTyzDw42658h8aYxQXScLdCZR",
+        "TJGVHmHVNuU1vsXGGALLoirPwoRZoMUuhg",
+        "TK7HUNru8YLMz7vv8kzWRPrE2ZSgZeCaHV",
+        "TKX6rgpGpGrJWzf1qXUUSNL5cYHQt7Z9rY",
+        "TL5WqcFX7XkhVLLwaXrdr57gnjC4stBeSG",
+        "TLC3piEQ5n4tcULKHqLTGhmYFUyHUVSxck",
+        "TLDtPq9PQsDuQunME8CSeVdYaLtRdrVgoJ",
+        "TLFqEhiG7RUSZ9x5iph99Ke5782dkgRnWf",
+        "TLj5ZRvem4DAdbZLTGU3qAbAdLQug57JVo",
+        "TMRxAJt87MVYnadWne53AxZFG1FPKGfoGz",
+        "TMfDhpUqW5W6HcMPXFaJfaiY271CYa51Hs",
+        "TMoMat6oyJLKxSb6SfQWBWc7q5PSm3Gr6U",
+        "TMocScwSbSn2cqRCHVkzZSEar3Jk5AsXgo",
+        "TMuBvwcgrTj6JysMmutXWaPjk1kREK2BDe",
+        "TN56YaCBymut2xoiRvy3v2qZ2pYgmBAtSo",
+        "TNHNySUf8LMzhzSiQnHCXCbgatscQbM4ZQ",
+        "TNKyDgjn2WHZwHhH2Mj5AGMnK4moBX9xQd",
+        "TNVbVXAgUT83Sv7E9oZwWutXqzs13sr6xN",
+        "TNmKrdYLPtFwPNWJUjrXdkQw4gSwpszUJd",
+        "TNsMJKvAtqiWntAnrcS8jkugL37FGzoqss",
+        "TNzvDTvcQTaY9jFrv85JnqibnGcudePj1z",
+        "TPCnxv28xNbvtAaEppddvnfkjQpaFeAkV3",
+        "TPH1ehJuNY8cRuJgWTXoGuzkVpK5ckueLF",
+        "TPTFrDhx5tntyp5mRX423DaAe8aLDMUs31",
+        "TPcwqbJ3ViWMUQMiKfMjDM7VTiCzdRu1cH",
+        "TPkNp2Z5KiA1sLWpPMWsfNErVo2dHxc4iy",
+        "TPnUDsrLYZg1UXGkpXSmhFEY5J5etfzE9S",
+        "TPwjq8YuABThppKM5ppsuagBFwDhzpnY11",
+        "TQ8a74SiDig3EDSC14tosLACWLbvaNYwCJ",
+        "TQVZEuLHacexyJX3nZStaPzxceS63C9bax",
+        "TQb6Pc4PmfUdUokLq5ygNioj4PnodNak9b",
+        "TQetJ6xMqvv2Fu4ftD9UdBhuaKem5HbMou",
+        "TQt3dWHiPdaKioG7nwovoTDUtxfimyuxYa",
+        "TR3yiEuFrbBnP8X5DKYFjRxCwbxcYyftD4",
+        "TR83KsDjUKeds62PcAgo7BfhPJPSpMk7Ba",
+        "TRWDtgCfXzTcMv8W6iJxh6umeqeF3zG7n5",
+        "TRZvMk2D4fmjGjtuZHRVpgw6yjk8NcjsHV",
+        "TRmrnQiUY1ofMcTQUXvgeauKcZPnmwUeUR",
+        "TRqbVMHWck3j2vKzA16L69v3cwuoyQSY8L",
+        "TS729BUXeZWBhJGPKCdK75q7VU4nhkJkYT",
+        "TSE5NWTJckiN8hJCUzwB3RgsMbdF4uCrmr",
+        "TSFCGGbR57b56c4MXdiW5gzpD8j6cmimgo",
+        "TSSQDgExKUELagzAKTAcoLMviq4SZ1eTFm",
+        "TSbGiFzG9xFXUYgGA6RwbS3jvKNpeA4c3R",
+        "TSi1d66cgg3cPm9L6c2ZD8K1381XusSjkc",
+        "TTrJwfL8SCSWBXWAPcZV8Pd5fZf1rznRhz",
+        "TTs7KRq39547ruAsxb9brAPuTLy7h3U6H1",
+        "TTuDmNhu8A6koPJRUd8Q5RnsT1FMfrZnoj",
+        "TU8hJXgHdxWuj4DaaBKQFUwDeB8B5Xacke",
+        "TUErmQ9GtRDGC4g4L5wjWS55Ju5hYfR3sa",
+        "TUa7BcRjT3eT7kPyNWPvHQkz4qF9v68D7A",
+        "TUcNB6c22JmcwXbbbuv9HVPeVqv5HSiTwQ",
+        "TUcjuVB6RFvsMgE352Kdc3VHvFvteti97B",
+        "TUfq9hfP7qUDMoJbzkjG4GPtNxhZewqk8Z",
+        "TUoixKFaWVsHxGWgnYyMzpkrT22YqU7VvH",
+        "TUyo1Kfnnjr2iMQdZxLWPX1U8Xiy1Wz5z5",
+        "TV62LkiP1GiNdFCJEdY3xf6GdNLCCi6mfu",
+        "TV6cvFEMcfxGsWqgxpBrXZ35MkhdtdhT3G",
+        "TVJ4B5R8c8dS65NtUXpZPMGUpCRq8BQUrC",
+        "TVUS1CVQnnzoJG8PBWkcWyf7DkLrS8yh5Z",
+        "TVXHp8bMrpRd5HGy3w1yu9f87qwRrMHFp8",
+        "TVXP7Aj5KFUPKMQUrsU6F3wUsyiLiUaUje",
+        "TVgJTK9qPg7wGTyeTG2MYF8aKMEx883xYU",
+        "TVttWTHTCU9kULP51m9BaHpmCW8H1BJJNQ",
+        "TW9mABkenngQyJBqce5khR9fNCBF5gsBFQ",
+        "TWAfC6htS1FyFv1r3aKENuD8DQGMzBbP8L",
+        "TWBqpQLDPCrXgRW1X9yFqR8NFfjyFSq5k4",
+        "TWdqVcA3NyrNv71NgbMwKv3C5XMxj4XjSp",
+        "TWoRwYzsifrD79DHDpTHC8fq787MvH9Qro",
+        "TWumrtaEaPCv8Bs9mXqKkhY5sZVd78QAdS",
+        "TWxoDF6qvjMUeTYRimaiARGsJTUnjrzZn3",
+        "TX1zyMrYZNbtQx7yPZp4adZV5NbToGNrkS",
+        "TXHb3BkGgYmygyS14MJKX8kTcFGT7dXN4r",
+        "TXR1nhqAek4c5Dq9EfjQLarcBWR9Jp6N7m",
+        "TXgm2Pej4dHzh6oAJvaxAVFDevgGJqfSKr",
+        "TXoVNrqm11FFVKcF1vEND64gibVkr1HwAR",
+        "TXw4d7BseHBn6sneMUzm4nEdfPVjuJGEH9",
+        "TYAiWf2KhXrGuWxmCPaJgC6zNYwFuKtioi",
+        "TYVveapkRkm5RHcDNPU9QnPk8N5RdsS4iY",
+        "TYvR9x3Dqx39s9rooaSAHwVwF8psBrcFBV"
+      ],
+      "aliases": [
+        "Islamic State's Khorasan Province",
+        "ISIS Wilayat Khorasan",
+        "ISIL's South Asia Branch",
+        "South Asian Chapter of ISIL",
+        "The Islamic State of Iraq and ash-Sham - Khorasan Province",
+        "The Islamic State of Iraq and Syria - Khorasan",
+        "Islamic State of Iraq and Levant in Khorasan Province",
+        "Islamic State Khurasan",
+        "ISISK",
+        "ISIS-K",
+        "IS-Khorasan"
+      ],
+      "chains": [
+        "monero",
+        "tron"
+      ],
+      "comments": [],
+      "entity_designation_date": "2015-09-29",
+      "entity_id": "18647",
+      "entity_name": "ISIL Khorasan",
+      "party_type": "Entity",
+      "programs": [
+        "FTO",
+        "SDGT"
+      ],
+      "related_entities": [
+        {
+          "direction": "incoming",
+          "entity_id": "21392",
+          "entity_name": "Muhammad Hayat Ullah Ghulam",
+          "former": false,
+          "relation_type": "Providing support to"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "27127",
+          "entity_name": "Ameen Mohamad",
+          "former": false,
+          "relation_type": "Providing support to"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "27967",
+          "entity_name": "Nejaat Social Welfare Organization",
+          "former": false,
+          "relation_type": "Providing support to"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "27969",
+          "entity_name": "Wakil Rohullah",
+          "former": false,
+          "relation_type": "Providing support to"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "33958",
+          "entity_name": "Khalozai Ismatullah",
+          "former": false,
+          "relation_type": "Providing support to"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "44445",
+          "entity_name": "Shafiu Ali",
+          "former": false,
+          "relation_type": "Providing support to"
+        }
+      ]
+    },
+    {
+      "address_count": 53,
+      "addresses": [
+        "TA3941uFAvmVibSkQ6fMJXxmaSNovX86mz",
+        "TA39q3p75XRSWYAEaSF7dANtyksoa3sLge",
+        "TBATDh41qMQ1yeVYecneEvhpfayYmkAQWS",
+        "TBWRDpQsW1ZVPGGaBAwVLNb7iqmVBuM1nj",
+        "TBYRhsZR7Mdn9ezpGVLwZiNVnGm8wZGLAD",
+        "TBZefVsyQpzzxc2WSCLbZBECvxVdzGqdtC",
+        "TBwghbQMsBC5xcUxE7ZpYXhfDMXZAfiFv6",
+        "TC5UNu3LGrjjVCuLNDdVgjm4oL5cQAyFRZ",
+        "TCA7AfTSuDmgYk2VaezfPuZF4Z4X8wxwcQ",
+        "TDNKsLvsY2iSznyghddXz7ZDRc4X3191Z8",
+        "TE3mCcPULjPUE7ykX7RArDPAhyahoy3d2j",
+        "TF4J8Gp7zbS8NA3HLuxsLdx7Ebzr6weCGn",
+        "TFdHux43bs21qRsygv5WQWfgtbQeT6nXey",
+        "TFrH3dcpnR3tADrAcfyJwiK4brsgf3B7PG",
+        "TFurWgnyNMq9bhLrLoT9FGnrLfAL2BtR5R",
+        "TGDaYNWFXi9HJ7NacfETF15vhUH7eRhKzt",
+        "TGKgLatirRpTugS6wgCUKerjLbzWKXAVqx",
+        "TGMFaAXH15oaW8MpcNHLid6NbMKWaaNPdC",
+        "TGRZZsD8gxahF5oE6C7K8LLRHqQzoPa5bX",
+        "TGdpkwNVFjw2DnbHBCFKLvCygPVPz9w4iM",
+        "TGpNzk9noyvCCdnFPuSg5cqptPs16LjXZq",
+        "THEQTsqPhRDDfgcfBW5npH5Lr9PZhpthrf",
+        "THHb5iMAbZgQYY19h6uY66y5xt6e11gcZC",
+        "THUqqeevBQS3EYordDJKwp8DLFknesnfCD",
+        "THob8vRrpDybXeqZDj8ukQhMjJVJ5nCbTW",
+        "TJ812KESWjzJZGEWBPFCu74Js5zQS7jN5A",
+        "TJBg9SxwiUUoqJGk18vK9avxkuV8GrKMK7",
+        "TLRMHPjLGXsVpD9RVzSfat6zDiVDrd4b4w",
+        "TMECKT19hfumcK3KqQKbhxkn1ohyeR58xu",
+        "TMgnRWb9xFMtktny9Lzty21QYLLQD93ft6",
+        "TMiSGhXXVsvJzqwGbwAsGiFxWg2eALZoM5",
+        "TPF9UQhqpV18BPWg5xo6MeB3h8t4iEg9gP",
+        "TPPR7e8hGC57dexrE2jy1f94wtuGyVP6Dp",
+        "TPcUZYthDfxNsHQnZZGBM1BDNBeNSjfPZE",
+        "TPo3JyryRcQ3uhBWexeYhtkpMitsUwY4uB",
+        "TQKQ4ntejdYYJpuYkFz8oCSDoXW6RKRDdY",
+        "TQthYM5nLqwAEr6DScC8tRtw29ncEB53mK",
+        "TR18rEj7gWjKBJLYrowyfnvjWLTTsXGngK",
+        "TRkGqvaobVp4XDNmSceRo5hDcJYDTFmYjd",
+        "TTUqoT6EAmiM1xLvwVwxhjvjaoEUGtKDdZ",
+        "TTct1DezYvriNWU7Wi3mygLoskkaw61mra",
+        "TTzMs5AR66jr9mQMkWfCHVwd3AiLLYPepQ",
+        "TUKsuPVb8kgJVFp5x528KC5HisUVdzxami",
+        "TVDsEFm19zLV8HeXdt6G75rLroxnp6uqpV",
+        "TVu2SiQrWSnfwk8quAeDxfiaLy6FHzYkMA",
+        "TVyiDQ25H6Rx6PcNV1WyjGasGSa8ehj1Uv",
+        "TW3RgbhYkFEFnmRJ9mE9b83T9XYSMkjwuD",
+        "TWwv8FQiES3yHGig7y3zJWYuPaZfSV3vmY",
+        "TXFUYHVJMDyKikutvCG6qNgTUS5pxtZhHs",
+        "TXc4kRiMEcdXRxWpSKkD5qKaARExN4uxPq",
+        "TYD6a4PAAfAgegEdDf9oZUnW4DFmS8jeFT",
+        "TYK29mbyvVxLaLUKdFSTRADMwoxaVbVZQg",
+        "TYxwUhoLPF7AgfG9GaXFEp8CQi8K8KG1m3"
+      ],
+      "aliases": [
+        "FIRST CREDIT BANK",
+        "KYONGYONG CREDIT BANK"
+      ],
+      "chains": [
+        "tron"
+      ],
+      "comments": [],
+      "entity_designation_date": "2017-09-26",
+      "entity_id": "22985",
+      "entity_name": "CHEIL CREDIT BANK",
+      "party_type": "Entity",
+      "programs": [
+        "DPRK4"
+      ],
+      "related_entities": []
+    },
+    {
+      "address_count": 15,
+      "addresses": [
+        "0x1CAb8177ACe78b1B6B1c393371F4f2dCAE40CbEB",
+        "0x252a8bd2319d8a555b872990601221b3a2053bce",
+        "0x6B0736Fed0634e15E19CC57fBA19cd179c13AbCA",
+        "0x6Fac4D18c912343BF86fa7049364Dd4E424Ab9C0",
+        "0x7F03679B56d8772530EFA516b58Bb83d4829E881",
+        "0x8ac5381FCD9e7395D14e02986c344aADA84B4bC6",
+        "0x9697749A9e8D6C119D8EEb0d6268a1b99C40684c",
+        "0x9DD7fA4B4950154F7e75BdD8A77266B99b94Ec08",
+        "0xA40cFBFc8534FFC84E20a7d8bBC3729B26a35F6f",
+        "0xF45Ecc3a59C7911181C659cE9115854c6175Be91",
+        "0xb5A69Da691670F62510793F79a9B36c7db1A7b7c",
+        "0xd81414ABc631C6CADAe1C6198b0c2b15a9B4fDe5",
+        "12aNKp2iDKuhEde2YfPdd4DFGenRUTKupL",
+        "TAbbVaBKgH4VBLXgWqACuwoKF4cH1HinQh",
+        "TEsxMcVocweTM82Mdmc5diKC6qyCWqSpPv"
+      ],
+      "aliases": [
+        "Skote Vahshat"
+      ],
+      "chains": [
+        "bitcoin",
+        "ethereum",
+        "tron"
+      ],
+      "comments": [],
+      "entity_designation_date": "2018-03-23",
+      "entity_id": "24003",
+      "entity_name": "MESRI Behzad",
+      "party_type": "Individual",
+      "programs": [
+        "CYBER2",
+        "HRIT-IR"
+      ],
+      "related_entities": [
+        {
+          "direction": "outgoing",
+          "entity_id": "26390",
+          "entity_name": "Net Peygard Samavat Company",
+          "former": false,
+          "relation_type": "Acting for or on behalf of"
+        }
+      ]
+    },
+    {
+      "address_count": 6,
+      "addresses": [
+        "12QtD5BFwRsdNsAZY76UVE1xyCGNTojH9h",
+        "13f59kUM5FU8MfTG7DCEugYarDhSD7XCoC",
+        "1EpMiZkQVekM5ij12nMiEwttFPcDK9XhX6",
+        "1JREJdZupiFhE7ZzQPtASuMCvvpXC7wRsC",
+        "1Kuf2Rd8mDyAViwBozGTNYnvWL8uYFrkVo",
+        "1P3ZfGFLezzYGg9k5SVzQmnjyh7nrUmF2y"
+      ],
+      "aliases": [
+        "ZHOU William",
+        "YAN Steven"
+      ],
+      "chains": [
+        "bitcoin"
+      ],
+      "comments": [],
+      "entity_designation_date": "2019-08-21",
+      "entity_id": "25308",
+      "entity_name": "YAN Xiaobing",
+      "party_type": "Individual",
+      "programs": [
+        "SDNTK"
+      ],
+      "related_entities": []
+    },
+    {
+      "address_count": 1,
+      "addresses": [
+        "149w62rY42aZBox8fGcmqNsXUzSStKeq8C"
+      ],
+      "aliases": [
+        "Mastercartaria",
+        "Iranvisacart"
+      ],
+      "chains": [
+        "bitcoin"
+      ],
+      "comments": [],
+      "entity_designation_date": "2018-11-28",
+      "entity_id": "26137",
+      "entity_name": "Khorashadizadeh Ali",
+      "party_type": "Individual",
+      "programs": [
+        "CYBER2"
+      ],
+      "related_entities": []
+    },
+    {
+      "address_count": 1,
+      "addresses": [
+        "1AjZPMsnmpdK2Rv9KQNfMurTXinscVro9V"
+      ],
+      "aliases": [
+        "GHORBANIAN Mohammad",
+        "Ensaniyat",
+        "Ensaniyat_Exchanger",
+        "EnExchanger"
+      ],
+      "chains": [
+        "bitcoin"
+      ],
+      "comments": [],
+      "entity_designation_date": "2018-11-28",
+      "entity_id": "26138",
+      "entity_name": "GHORBANIYAN Mohammad",
+      "party_type": "Individual",
+      "programs": [
+        "CYBER2"
+      ],
+      "related_entities": []
+    },
+    {
+      "address_count": 2,
+      "addresses": [
+        "17ezuJoT3XBbdcwFZbkTnrXbup11F4uhiy",
+        "1DH2xDH7TngrDU6LXciprKCBKNcPA1xX8A"
+      ],
+      "aliases": [
+        "Jin Gordon",
+        "Deng Gao",
+        "Zheng Gordon"
+      ],
+      "chains": [
+        "bitcoin"
+      ],
+      "comments": [],
+      "entity_designation_date": "2019-08-21",
+      "entity_id": "26236",
+      "entity_name": "Zheng Fujing",
+      "party_type": "Individual",
+      "programs": [
+        "SDNTK"
+      ],
+      "related_entities": []
+    },
+    {
+      "address_count": 4,
+      "addresses": [
+        "18uKfaUjgG52rVeXEi3wxnveww7zZuECtE",
+        "33Kja69SQVc8kozpoP7Qw6HFtGxHkiWzTz",
+        "3MkUNScqf21EcfWq6T4x2MFgBeSTqhB5t6",
+        "LaizKtS5DUhPuP1nTQcc83MS7HwK6vk85z"
+      ],
+      "aliases": [],
+      "chains": [
+        "bitcoin",
+        "litecoin"
+      ],
+      "comments": [],
+      "entity_designation_date": "2019-08-21",
+      "entity_id": "26323",
+      "entity_name": "Zheng Guanghua",
+      "party_type": "Individual",
+      "programs": [
+        "SDNTK"
+      ],
+      "related_entities": []
+    },
+    {
+      "address_count": 8,
+      "addresses": [
+        "0x08723392Ed15743cc38513C4925f5e6be5c17243",
+        "0x098B716B8Aaf21512996dC57EB0615e2383E2f96",
+        "0x35fB6f6DB4fb05e6A4cE86f2C93691425626d4b1",
+        "0x3Cffd56B47B7b41c56258D9C7731ABaDc360E073",
+        "0x3e37627dEAA754090fBFbb8bd226c1CE66D255e9",
+        "0x53b6936513e738f44FB50d2b9476730C0Ab3Bfc1",
+        "0xF7B31119c2682c88d88D455dBb9d5932c65Cf1bE",
+        "0xa0e1c89Ef1a489c9C7dE96311eD5Ce5D32c20E4B"
+      ],
+      "aliases": [
+        "Hidden Cobra",
+        "Office 91",
+        "Guardians of Peace",
+        "The New Romantic Cyber Army Team",
+        "WhoIs Hacking Team",
+        "Red Dot",
+        "TEMP.Hermit",
+        "Group 77",
+        "Zinc",
+        "APT-C-26",
+        "Appleworm"
+      ],
+      "chains": [
+        "ethereum"
+      ],
+      "comments": [],
+      "entity_designation_date": "2019-09-13",
+      "entity_id": "27307",
+      "entity_name": "Lazarus Group",
+      "party_type": "Entity",
+      "programs": [
+        "DPRK3"
+      ],
+      "related_entities": [
+        {
+          "direction": "incoming",
+          "entity_id": "28263",
+          "entity_name": "Tian Yinyin",
+          "former": false,
+          "relation_type": "Providing support to"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "28264",
+          "entity_name": "Li Jiadong",
+          "former": false,
+          "relation_type": "Providing support to"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "42496",
+          "entity_name": "Wu Huihui",
+          "former": false,
+          "relation_type": "Providing support to"
+        }
+      ]
+    },
+    {
+      "address_count": 8,
+      "addresses": [
+        "134r8iHv69xdT6p5qVKTsHrcUEuBVZAYak",
+        "14kqryJUxM3a7aEi117KX9hoLUw592WsMR",
+        "15YK647qtoZQDzNrvY6HJL6QwXduLHfT28",
+        "1AXUTu9y3H8w4wYx4BjyFWgRhZKDhmcMrn",
+        "1F2Gdug9ib9NQMhKMGGJczzMk5SuENoqrp",
+        "1Hn9ErTCPRP6j5UDBeuXPGuq5RtRjFJxJQ",
+        "1PfwHNxUnkpfkK9MKjMqzR3Xq3KCtq9u17",
+        "3F2sZ4jbhvDKQdGbHYPC6ZxFXEau2m5Lqj"
+      ],
+      "aliases": [
+        "tianyinyin0404",
+        "snowsjohn"
+      ],
+      "chains": [
+        "bitcoin"
+      ],
+      "comments": [],
+      "entity_designation_date": "2020-03-02",
+      "entity_id": "28263",
+      "entity_name": "Tian Yinyin",
+      "party_type": "Individual",
+      "programs": [
+        "CYBER2",
+        "DPRK3"
+      ],
+      "related_entities": [
+        {
+          "direction": "outgoing",
+          "entity_id": "27307",
+          "entity_name": "Lazarus Group",
+          "former": false,
+          "relation_type": "Providing support to"
+        }
+      ]
+    },
+    {
+      "address_count": 12,
+      "addresses": [
+        "17UVSMegvrzfobKC82dHXpZLtLcqzW9stF",
+        "1EfMVkxQQuZfBdocpJu6RUsCJvenQWbQyE",
+        "39eboeqYNFe2VoLC3mUGx4dh6GNhLB3D2q",
+        "39fhoB2DohisGBbHvvfmkdPdShT75CNHdX",
+        "3E6rY4dSCDW6y2bzJNwrjvTtdmMQjB6yeh",
+        "3EeR8FbcPbkcGj77D6ttneJxmsr3Nu7KGV",
+        "3HQRveQzPifZorZLDXHernc5zjoZax8U9f",
+        "3JXKQ81JzBqVbB8VHdV9Jtd7auWokkdPgY",
+        "3KHfXU24Bt3YD5Ef4J7uNp2buCuhrxfGen",
+        "3LbDu1rUXHNyiz4i8eb3KwkSSBMf7C583D",
+        "3MN8nYo1tt5hLxMwMbxDkXWd7Xu522hb9P",
+        "3N6WeZ6i34taX8Ditser6LKWBcXmt2XXL4"
+      ],
+      "aliases": [
+        "blackjack1987",
+        "khaleesi"
+      ],
+      "chains": [
+        "bitcoin"
+      ],
+      "comments": [],
+      "entity_designation_date": "2020-03-02",
+      "entity_id": "28264",
+      "entity_name": "Li Jiadong",
+      "party_type": "Individual",
+      "programs": [
+        "CYBER2",
+        "DPRK3"
+      ],
+      "related_entities": [
+        {
+          "direction": "outgoing",
+          "entity_id": "27307",
+          "entity_name": "Lazarus Group",
+          "former": false,
+          "relation_type": "Providing support to"
+        }
+      ]
+    },
+    {
+      "address_count": 3,
+      "addresses": [
+        "0x7F367cC41522cE07553e823bf3be79A889DEbe1B",
+        "1Kys8fqDen8NGFUJ6AFcXfFW5qquuTH4eh",
+        "1Q9UAQbcDezmyouFrzt94t4dSMxgsUfW1X"
+      ],
+      "aliases": [
+        "cronuswar",
+        "Sergey Kireev Valerievich"
+      ],
+      "chains": [
+        "bitcoin",
+        "ethereum"
+      ],
+      "comments": [],
+      "entity_designation_date": "2020-09-16",
+      "entity_id": "29584",
+      "entity_name": "Potekhin Danil",
+      "party_type": "Individual",
+      "programs": [
+        "CYBER2"
+      ],
+      "related_entities": []
+    },
+    {
+      "address_count": 8,
+      "addresses": [
+        "0xd882cfc20f52f2599d84b8e8d58c7fb62cfe344b",
+        "1DDA93oZPn7wte2eR1ABwcFoxUFxkKMwCf",
+        "1Q6saNmqKkyFB9mFR68Ck8F7Dp7dTopF2W",
+        "5be5543ff73456ab9f2d207887e2af87322c651ea1a873c5b25b7ffae456c320",
+        "GPwg61XoHqQPNmAucFACuQ5H9sGCDv9TpS",
+        "LNwgtMxcKUQ51dw7bQL1yPQjBVZh6QEqsd",
+        "XnPFsRWTaSgiVauosEwQ6dEitGYXgwznz2",
+        "t1g7wowvQ8gn2v8jrU1biyJ26sieNqNsBJy"
+      ],
+      "aliases": [
+        "Karasavidi Dmitriy"
+      ],
+      "chains": [
+        "bitcoin",
+        "bitcoin_gold",
+        "dash",
+        "ethereum",
+        "ethereum_classic",
+        "litecoin",
+        "monero",
+        "zcash"
+      ],
+      "comments": [],
+      "entity_designation_date": "2020-09-16",
+      "entity_id": "29585",
+      "entity_name": "KARASAVIDI Dmitrii",
+      "party_type": "Individual",
+      "programs": [
+        "CYBER2"
+      ],
+      "related_entities": []
+    },
+    {
+      "address_count": 6,
+      "addresses": [
+        "0x901bb9583b24d97e995513c6778dc6888ab6870e",
+        "0xa7e5d5a720f06526557c513402f2e6b5fa20b008",
+        "12udabs2TkX7NXCSj6KpqXfakjE52ZPLhz",
+        "1DT3tenf14cxz9WFNxmYrXFbB6TFiVWA9U",
+        "Leo3j36nn1JcsUQruytQhFUdCdCH5YHMR3",
+        "Xs3vzQmNvAxRa3Xo8XzQqUb3BMgb9EogF4"
+      ],
+      "aliases": [],
+      "chains": [
+        "bitcoin",
+        "dash",
+        "ethereum",
+        "litecoin"
+      ],
+      "comments": [],
+      "entity_designation_date": "2020-09-10",
+      "entity_id": "29702",
+      "entity_name": "Lifshits Artem Mikhaylovich",
+      "party_type": "Individual",
+      "programs": [
+        "ELECTION-EO13848",
+        "CYBER2"
+      ],
+      "related_entities": []
+    },
+    {
+      "address_count": 17,
+      "addresses": [
+        "0x8576acc5c05d6ce88f4e49bf65bdf0c62f91353c",
+        "12sjrrhoFEsedNRhtgwvvRqjFTh8fZTDX9",
+        "13YBQr2Cp1YY3xqq2qngaPb7ca1o4ugeq6",
+        "15Pt4NwZaUmMUwS2bQbyyncc7mzgWShtv8",
+        "18Qj1THHuETfYhuRDZycXJbWwDMGw73Poa",
+        "1AeSq93WDNdLoEJ92sex7T8xQZoYYm8BtS",
+        "1AoxtfiBQ22DvbhqAN9Ctb8sULMRhrdwTr",
+        "1DYFJ6CuBvrxyoQSuBzVsNcetY9tvdsrag",
+        "1DbShx4r8i2XesthoDBf5EkYWz5dsKEusV",
+        "1FRyL9gmFGbzfYDAB4iY9836DJe3KSnjP9",
+        "1Fz29BQp82pE3vXXcsZoMNQ3KSHfMzfMe3",
+        "1KgudqxMfYaGzqAA7MS4DcsqejtMteqhix",
+        "1MnbhWe5wr7Ut45ReyQsm96PwnM9jD7KaH",
+        "1PhqQpaGCrqSxQ6QDXcv14QCd1U98Zp34E",
+        "LWnbjLYUfqeokfbWM4FcU7uk2FP2DSxuWS",
+        "LaYUy1DGfVSuSF5KbPhbLrm8kRotqiwUJn",
+        "t1WSKwCDL1QYRRUrCCknEs5tDLhtGVYu9KM"
+      ],
+      "aliases": [],
+      "chains": [
+        "bitcoin",
+        "bitcoin_sv",
+        "ethereum",
+        "litecoin",
+        "zcash"
+      ],
+      "comments": [],
+      "entity_designation_date": "2020-09-10",
+      "entity_id": "29703",
+      "entity_name": "Andreyev Anton Nikolaeyvich",
+      "party_type": "Individual",
+      "programs": [
+        "CYBER2",
+        "ELECTION-EO13848"
+      ],
+      "related_entities": []
+    },
+    {
+      "address_count": 19,
+      "addresses": [
+        "0x1da5821544e25c636c1417ba96ade4cf6d2f9b5a",
+        "0x72a5843cc08275C8171E582972Aa4fDa8C397B2A",
+        "0x7Db418b5D567A4e0E8c59Ad71BE1FcE48f3E6107",
+        "0x7F19720A857F834887FC9A7bC0a0fBe7Fc7f8102",
+        "16PhXY3hNNMTo8kpuJx2emh713KbWpkqci",
+        "182NGZbPJXwg2WDrhrPpR7tpiGQkNPF844",
+        "18Ke1QWE9nQfXuhJijHggZuPJ5ZYxapoBK",
+        "18M8bJWMzWHDBMxoLqjHHAffdRy4SrzkfB",
+        "19D8PHBjZH29uS1uPZ4m3sVyqqfF8UFG9o",
+        "1DtGgdCi9VPKz2Bpq8GQhUQEPnQ5HwaT9n",
+        "1EYitrwBYNWuTBcjZFbEUdqHppe2raLpaF",
+        "1G9CKRHA3mx22DoT1QyNYrh85VSQ19Y1em",
+        "1GqChmWqGtsaLrGbHfgdrV5Nkvahtjjuxr",
+        "1NE2NiGhhbkFPSEyNWwj7hKGhGDedBtSrQ",
+        "1NayLEVF3bEEbDtdF2Cwso1VdEtvVNh2qX",
+        "1QJUiNsNfji6mR1FjAwf6Eg9NxxHPoxpWL",
+        "LQAhYwwK5AR1JQiQPr7vu8Pu4b6qcxxvNB",
+        "LeKvNdNEzgQkzVVnRdV3fAu2DSF1nLsNw6",
+        "LgwmgYnraU2uBWHVFUDgAmFCPYj5Yw8C9L"
+      ],
+      "aliases": [
+        "Forwarderz"
+      ],
+      "chains": [
+        "bitcoin",
+        "bitcoin_cash",
+        "ethereum",
+        "litecoin"
+      ],
+      "comments": [
+        "No associated forks.",
+        "This address is also associated with BCH and BSV forks.",
+        "This address is also associated with two forks: BCH and BSV.",
+        "This address is associated with two forks: BCG and BSV.",
+        "This address is also associated with BCH and BSV.",
+        "This address is associated with only one fork: BCH.",
+        "This address is only active on the BCH blockchain.",
+        "No tokens associated.",
+        "ETH +1 token (PAX)",
+        "No tokens.",
+        "ETH +2 tokens (EBK, SLV)"
+      ],
+      "entity_designation_date": "2021-04-15",
+      "entity_id": "30518",
+      "entity_name": "Secondeye Solution",
+      "party_type": "Entity",
+      "programs": [
+        "CYBER2",
+        "ELECTION-EO13848"
+      ],
+      "related_entities": [
+        {
+          "direction": "outgoing",
+          "entity_id": "23943",
+          "entity_name": "Internet Research Agency LLC",
+          "former": false,
+          "relation_type": "Providing support to"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "30519",
+          "entity_name": "RAZA Mohsin",
+          "former": false,
+          "relation_type": "Providing support to"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "30520",
+          "entity_name": "RAZA Mujtaba Ali",
+          "former": false,
+          "relation_type": "Providing support to"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "30525",
+          "entity_name": "AHMED Shahzad",
+          "former": false,
+          "relation_type": "Providing support to"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "30550",
+          "entity_name": "RAZA Syed Ali",
+          "former": false,
+          "relation_type": "Providing support to"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "30551",
+          "entity_name": "Hayat Muhammad Khizar",
+          "former": false,
+          "relation_type": "Providing support to"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "30552",
+          "entity_name": "Hasnain Syed Johar",
+          "former": false,
+          "relation_type": "Providing support to"
+        }
+      ]
+    },
+    {
+      "address_count": 4,
+      "addresses": [
+        "1BiUFjzH6wsT73U3tfy4aXHCQsYQHzjk5h",
+        "1KSAbh5trMCTZwhiNsuUQvfTtSSTT8zqRk",
+        "DFFJhnQNZf8rf67tYnesPu7MuGUpYtzv7Z",
+        "LeKvNdNEzgQkzVVnRdV3fAu2DSF1nLsNw6"
+      ],
+      "aliases": [
+        "RAZA Mujtaba",
+        "Lilani Mujtaba Ali"
+      ],
+      "chains": [
+        "bitcoin",
+        "litecoin",
+        "verge"
+      ],
+      "comments": [
+        "No forks."
+      ],
+      "entity_designation_date": "2021-04-15",
+      "entity_id": "30520",
+      "entity_name": "RAZA Mujtaba Ali",
+      "party_type": "Individual",
+      "programs": [
+        "CYBER2",
+        "ELECTION-EO13848"
+      ],
+      "related_entities": [
+        {
+          "direction": "outgoing",
+          "entity_id": "30518",
+          "entity_name": "Secondeye Solution",
+          "former": false,
+          "relation_type": "Providing support to"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "30521",
+          "entity_name": "The Oxytech",
+          "former": false,
+          "relation_type": "Providing support to"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "30522",
+          "entity_name": "LIKE WISE",
+          "former": false,
+          "relation_type": "Providing support to"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "30523",
+          "entity_name": "Fresh Air Farm House",
+          "former": false,
+          "relation_type": "Providing support to"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "30524",
+          "entity_name": "MKSOFTTECH",
+          "former": false,
+          "relation_type": "Providing support to"
+        }
+      ]
+    },
+    {
+      "address_count": 2,
+      "addresses": [
+        "XyARKoupuArYtToA2S6yMdnoquDCDaBsaT",
+        "t1MMXtBrSp1XG38Lx9cePcNUCJj5vdWfUWL"
+      ],
+      "aliases": [
+        "AFRIC"
+      ],
+      "chains": [
+        "dash",
+        "zcash"
+      ],
+      "comments": [],
+      "entity_designation_date": "2021-04-15",
+      "entity_id": "31164",
+      "entity_name": "Association for Free Research and International Cooperation",
+      "party_type": "Entity",
+      "programs": [
+        "CYBER2",
+        "ELECTION-EO13848",
+        "UKRAINE-EO13661"
+      ],
+      "related_entities": [
+        {
+          "direction": "outgoing",
+          "entity_id": "21171",
+          "entity_name": "Prigozhin Yevgeniy Viktorovich",
+          "former": false,
+          "relation_type": "Acting for or on behalf of"
+        }
+      ]
+    },
+    {
+      "address_count": 10,
+      "addresses": [
+        "0x3cbded43efdaf0fc77b9c55f6fc9988fcc9b757d",
+        "0x9f4cda013e354b8fc285bf4b9a60460cee7f7ea9",
+        "3Gbs4rjcVUtQd8p3CiFUCxPLZwRqurezRZ",
+        "49HqitRzdnhYjgTEAhgGpCfsjdTeMbUTU6cyR4JV1R7k2Eej9rGT8JpFiYDa4tZM6RZiFrHmMzgSrhHEqpDYKBe5B2ufNsL",
+        "884Bz8UH63aYsjVdkfWfScRYWZGGNbjFL7pztqvWNSrtYT4reFSwyvkCj9KEGUtheHhhMUj87ciTBFyzoesrMJ4L1FvSoxL",
+        "bc1qv7k70u2zynvem59u88ctdlaw7hc735d8xep9rq",
+        "bc1qw4cxpe6sxa5dg6sdwxjph959cw6yztrzl4r54s",
+        "qpf2cphc5dkuclkqur7lhj2yuqq9pk3hmukle77vhq",
+        "qq3vlashthktqpeppuv7trmw070e3mydgq63zq348v",
+        "qzjv8hrdvz6edu4gkzpnd4w6jc7zf296g5e9kkq4lx"
+      ],
+      "aliases": [
+        "South Front",
+        "SouthFront: Analysis & Intelligence"
+      ],
+      "chains": [
+        "bitcoin",
+        "bitcoin_cash",
+        "ethereum",
+        "monero"
+      ],
+      "comments": [],
+      "entity_designation_date": "2021-04-15",
+      "entity_id": "31212",
+      "entity_name": "SOUTHFRONT",
+      "party_type": "Entity",
+      "programs": [
+        "CYBER2",
+        "ELECTION-EO13848",
+        "NPWMD"
+      ],
+      "related_entities": [
+        {
+          "direction": "outgoing",
+          "entity_id": "21344",
+          "entity_name": "FEDERAL SECURITY SERVICE",
+          "former": false,
+          "relation_type": "Owned or Controlled By"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "34836",
+          "entity_name": "Mamakova Aelita Leonidovna",
+          "former": false,
+          "relation_type": "Providing support to"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "35130",
+          "entity_name": "Gafner Denis Yakovlevich",
+          "former": false,
+          "relation_type": "Providing support to"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "35131",
+          "entity_name": "Chuguleva Aleyona Anatolyevna",
+          "former": false,
+          "relation_type": "Providing support to"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "35133",
+          "entity_name": "Kalabayeva Valeriya",
+          "former": false,
+          "relation_type": "Providing support to"
+        }
+      ]
+    },
+    {
+      "address_count": 5,
+      "addresses": [
+        "TFFvv7NAWmbcVfA7QN81mMvUC25TWj1WJx",
+        "THh5woR8qfmDsNknQ3agPYzQSiRtMnKsTh",
+        "TLNRT524dzL5FF1nJHDhYEMFpeWjLjRbz1",
+        "TTAHMdqoom4f2VTWniroPWQHcTRZ4caoH4",
+        "TV5ZTpKDszLTF6XcMnPongS33pwBgF91by"
+      ],
+      "aliases": [
+        "Ahmad Abu",
+        "al Gamal Saeed Ahmed Mohammed",
+        "Rami Abu-Ahmad",
+        "Hisham",
+        "Abu-'Ali",
+        "Caihong",
+        "SA'IDI Ahmad",
+        "SAEIDI Ahmad",
+        "Khrpi"
+      ],
+      "chains": [
+        "tron"
+      ],
+      "comments": [],
+      "entity_designation_date": "2021-06-10",
+      "entity_id": "32171",
+      "entity_name": "Al-Jamal Sa'id Ahmad Muhammad",
+      "party_type": "Individual",
+      "programs": [
+        "IFSR",
+        "SDGT"
+      ],
+      "related_entities": [
+        {
+          "direction": "outgoing",
+          "entity_id": "10465",
+          "entity_name": "ISLAMIC REVOLUTIONARY GUARD CORPS (IRGC)-QODS FORCE",
+          "former": false,
+          "relation_type": "Providing support to"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "32151",
+          "entity_name": "Mahamud Abdi Nasir Ali",
+          "former": false,
+          "relation_type": "Providing support to"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "32173",
+          "entity_name": "Triple Success",
+          "former": false,
+          "relation_type": "Owned or Controlled By"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "32174",
+          "entity_name": "Muhammad Jami' 'Ali",
+          "former": false,
+          "relation_type": "Providing support to"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "32175",
+          "entity_name": "As'ad Hani 'Abd-al-Majid Muhammad",
+          "former": false,
+          "relation_type": "Providing support to"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "32177",
+          "entity_name": "Al-Rawi Talib 'Ali Husayn Al-Ahmad",
+          "former": false,
+          "relation_type": "Providing support to"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "32178",
+          "entity_name": "Mallah Abdul Jalil",
+          "former": false,
+          "relation_type": "Providing support to"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "32179",
+          "entity_name": "Swaid and Sons for Exchange Co.",
+          "former": false,
+          "relation_type": "Providing support to"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "34952",
+          "entity_name": "AlAlamiyah Express Company for Exchange and Remittance",
+          "former": false,
+          "relation_type": "Providing support to"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "34953",
+          "entity_name": "Al Hadha Exchange Co.",
+          "former": false,
+          "relation_type": "Providing support to"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "34956",
+          "entity_name": "Stavridis Konstantinos",
+          "former": false,
+          "relation_type": "Providing support to"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "34983",
+          "entity_name": "Garanti Ihracat Ithalat Kuyumculuk Dis Ticaret Limited Sirketi",
+          "former": false,
+          "relation_type": "Providing support to"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "34984",
+          "entity_name": "Moaz Abdulla Dael for Import and Export",
+          "former": false,
+          "relation_type": "Providing support to"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "34985",
+          "entity_name": "Ahmed Abdo Abdullah Dael",
+          "former": false,
+          "relation_type": "Providing support to"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "46857",
+          "entity_name": "DAVOS EXCHANGE AND REMITTANCES COMPANY KHALED AL ATHARI AND PARTNER GENERAL PARTNERSHIP",
+          "former": false,
+          "relation_type": "Providing support to"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "46858",
+          "entity_name": "Alodhari Khaled Yahya Rageh",
+          "former": false,
+          "relation_type": "Providing support to"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "46868",
+          "entity_name": "DURI Ahmet",
+          "former": false,
+          "relation_type": "Providing support to"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "46869",
+          "entity_name": "PIRLANT ISTANBUL KUYUMCULUK TICARET LIMITED SIRKETI",
+          "former": false,
+          "relation_type": "Providing support to"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "46870",
+          "entity_name": "Janat Al Anhar General Trading LLC",
+          "former": false,
+          "relation_type": "Providing support to"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "46871",
+          "entity_name": "DENIZ Fadi",
+          "former": false,
+          "relation_type": "Providing support to"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "46879",
+          "entity_name": "Hudroj Bilal",
+          "former": false,
+          "relation_type": "Providing support to"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "47068",
+          "entity_name": "Nabco Money Exchange and Remittance Co.",
+          "former": false,
+          "relation_type": "Providing support to"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "47088",
+          "entity_name": "Al Rawda Exchange and Money Transfers Company",
+          "former": false,
+          "relation_type": "Providing support to"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "47188",
+          "entity_name": "Cielo Maritime Ltd",
+          "former": false,
+          "relation_type": "Providing support to"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "47189",
+          "entity_name": "GLOBAL TECH MARINE SERVICES INC",
+          "former": false,
+          "relation_type": "Providing support to"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "47660",
+          "entity_name": "VISHNU INC.",
+          "former": false,
+          "relation_type": "Providing support to"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "47706",
+          "entity_name": "Cap Tees Shipping Co., Limited",
+          "former": false,
+          "relation_type": "Providing support to"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "48182",
+          "entity_name": "Reneez Shipping Limited",
+          "former": false,
+          "relation_type": "Providing support to"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "48199",
+          "entity_name": "HONGKONG UNITOP GROUP LTD",
+          "former": false,
+          "relation_type": "Providing support to"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "48280",
+          "entity_name": "KNH Shipping Private Limited",
+          "former": false,
+          "relation_type": "Providing support to"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "48297",
+          "entity_name": "Hassaleh International Company",
+          "former": false,
+          "relation_type": "Providing support to"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "48312",
+          "entity_name": "QUOC VIET MARINE TRANSPORT JSC",
+          "former": false,
+          "relation_type": "Providing support to"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "49036",
+          "entity_name": "Shark International Shipping L.L.C",
+          "former": false,
+          "relation_type": "Providing support to"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "49060",
+          "entity_name": "Pandey Vivek Ashok",
+          "former": false,
+          "relation_type": "Providing support to"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "49061",
+          "entity_name": "Rayyan Shipping (OPC) Private Limited",
+          "former": false,
+          "relation_type": "Providing support to"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "49073",
+          "entity_name": "AL-JAMAL 'Abdallah Najib Ahmad",
+          "former": false,
+          "relation_type": "Providing support to"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "49624",
+          "entity_name": "STELLAR WAVE MARINE L.L.C",
+          "former": false,
+          "relation_type": "Providing support to"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "49626",
+          "entity_name": "SALYGA Vyacheslav",
+          "former": false,
+          "relation_type": "Providing support to"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "49836",
+          "entity_name": "Zhuang Liang",
+          "former": false,
+          "relation_type": "Providing support to"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "49837",
+          "entity_name": "Fornacis Energy Trading Co. L.L.C",
+          "former": false,
+          "relation_type": "Providing support to"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "49838",
+          "entity_name": "Bin Ahmad Mohammad Roslan",
+          "former": false,
+          "relation_type": "Providing support to"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "49839",
+          "entity_name": "Barco Ship Management Inc",
+          "former": false,
+          "relation_type": "Providing support to"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "49843",
+          "entity_name": "Ascent General Insurance Company",
+          "former": false,
+          "relation_type": "Providing support to"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "49844",
+          "entity_name": "Sea Knot Shipping Inc.",
+          "former": false,
+          "relation_type": "Providing support to"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "50085",
+          "entity_name": "Arafat Shipping Company",
+          "former": false,
+          "relation_type": "Providing support to"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "50096",
+          "entity_name": "TRANSMARINE NAVIGATION M SDN. BHD.",
+          "former": false,
+          "relation_type": "Providing support to"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "50097",
+          "entity_name": "K F D GENERAL TRADING L.L.C",
+          "former": false,
+          "relation_type": "Providing support to"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "50100",
+          "entity_name": "DP SHIPPING LIMITED",
+          "former": false,
+          "relation_type": "Providing support to"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "50102",
+          "entity_name": "KDS SHIPPING LIMITED",
+          "former": false,
+          "relation_type": "Providing support to"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "50111",
+          "entity_name": "ONX Trading FZE",
+          "former": false,
+          "relation_type": "Providing support to"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "50155",
+          "entity_name": "Khot Arif Ibrahim",
+          "former": false,
+          "relation_type": "Providing support to"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "51301",
+          "entity_name": "Motionavigations Limited",
+          "former": false,
+          "relation_type": "Providing support to"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "51302",
+          "entity_name": "Indo Gulf Ship Management LLC",
+          "former": false,
+          "relation_type": "Providing support to"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "51305",
+          "entity_name": "Durrani Wahid Ullah",
+          "former": false,
+          "relation_type": "Providing support to"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "51306",
+          "entity_name": "Barkhordar Ali",
+          "former": false,
+          "relation_type": "Providing support to"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "51307",
+          "entity_name": "Changtai Shipping Limited",
+          "former": false,
+          "relation_type": "Providing support to"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "52304",
+          "entity_name": "Mohammed Ali Al Thawr Exchange",
+          "former": false,
+          "relation_type": "Providing support to"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "52305",
+          "entity_name": "MERKUR ENERGY PORT SERVICES SDN BHD",
+          "former": false,
+          "relation_type": "Providing support to"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "52307",
+          "entity_name": "Al Hazmi Exchange Khaled Al Hazmi And Brother Company General Partnership",
+          "former": false,
+          "relation_type": "Providing support to"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "52311",
+          "entity_name": "BLU SHIPPING M SDN. BHD.",
+          "former": false,
+          "relation_type": "Providing support to"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "52316",
+          "entity_name": "TEFCAS MARINE SDN. BHD.",
+          "former": false,
+          "relation_type": "Providing support to"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "53330",
+          "entity_name": "AM Asia M6 Ltd",
+          "former": false,
+          "relation_type": "Providing support to"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "53336",
+          "entity_name": "GHAIRAT Hushang",
+          "former": false,
+          "relation_type": "Providing support to"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "53337",
+          "entity_name": "GHAIRAT Sohrab",
+          "former": false,
+          "relation_type": "Providing support to"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "53413",
+          "entity_name": "Vidanov Vyacheslav Vladimirovich",
+          "former": false,
+          "relation_type": "Providing support to"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "53414",
+          "entity_name": "Belyakov Yuri Vladimirovich",
+          "former": false,
+          "relation_type": "Providing support to"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "53419",
+          "entity_name": "Jafari Hassan",
+          "former": false,
+          "relation_type": "Providing support to"
+        }
+      ]
+    },
+    {
+      "address_count": 1,
+      "addresses": [
+        "1JPfVv5cWRLx1js9NWxg46dG2CGbeRz4th"
+      ],
+      "aliases": [
+        "HBATUN"
+      ],
+      "chains": [
+        "bitcoin"
+      ],
+      "comments": [],
+      "entity_designation_date": "2021-12-15",
+      "entity_id": "32313",
+      "entity_name": "HEBEI ATUN TRADING CO., LTD.",
+      "party_type": "Entity",
+      "programs": [
+        "ILLICIT-DRUGS-EO14059"
+      ],
+      "related_entities": []
+    },
+    {
+      "address_count": 19,
+      "addresses": [
+        "0x19aa5fe80d33a56d56c78e82ea5e50e5d80b4dff",
+        "0x2f389ce8bd8ff92de3402ffce4691d17fc4f6535",
+        "0x308ed4b7b49797e1a98d3818bff6fe5385410370",
+        "0xe7aa314c77f4233c18c6cc84384a9247c0cf367b",
+        "1295rkVyNfFpqZpXvKGhDqwhP1jZcNNDMV",
+        "12HQDsicffSBaYdJ6BhnE22sfjTESmmzKx",
+        "13mnk8SvDGqsQTHbiGiHBXqtaQCUKfcsnP",
+        "16iWn2J1McqjToYLHSsAyS6En3QA8YQ91H",
+        "1B64QRxfaa35MVkf7sDjuGUYAP5izQt7Qi",
+        "1CF46Rfbp97absrs7zb7dFfZS6qBXUm9EP",
+        "1Df883c96LVauVsx9FEgnsourD8DELwCUQ",
+        "1ECeZBxCVJ8Wm2JSN3Cyc6rge2gnvD3W5K",
+        "1Edue8XZCWNoDBNZgnQkCCivDyr9GEo4x6",
+        "1J9oGoAiHeRfeMZeUnJ9W7RpV55CdKtgYE",
+        "1KUUJPkyDhamZXgpsyXqNGc3x1QPXtdhgz",
+        "1L4ncif9hh9TnUveqWq77HfWWt6CJWtrnb",
+        "1LiNmTUPSJEd92ZgVJjAV3RT9BzUjvUCkx",
+        "1LrxsRd7zNuxPJcL5rttnoeJFy1y4AffYY",
+        "bc1qdt3gml5z5n50y5hm04u2yjdphefkm0fl2zdj68"
+      ],
+      "aliases": [
+        "Successful Exchange"
+      ],
+      "chains": [
+        "bitcoin",
+        "ethereum"
+      ],
+      "comments": [],
+      "entity_designation_date": "2021-09-21",
+      "entity_id": "33151",
+      "entity_name": "SUEX OTC, S.R.O.",
+      "party_type": "Entity",
+      "programs": [
+        "CYBER2"
+      ],
+      "related_entities": []
+    },
+    {
+      "address_count": 29,
+      "addresses": [
+        "0x48549a34ae37b12f6a30566245176994e17c6b4a",
+        "0x5512d943ed1f7c8a43f3435c85f7ab68b30121b0",
+        "0x67d40EE1A85bf4a4Bb7Ffae16De985e8427B6b45",
+        "0x6f1ca141a28907f78ebaa64fb83a9088b02a8352",
+        "0xc455f7fd3e0e12afd51fba5c106909934d8a0e4a",
+        "32VgTk8kGvBsqkHhkvtNooGdtqZm46jTVo",
+        "32wdqwX3zCEX3DhAVEcKwXCEGdzgBnx1R9",
+        "33xWfziVZesgo83U5izdNCBVTnrtBpSwK7",
+        "347QFbejDBdMZFTxpmn6evvvqyXiqZTCd7",
+        "34kWCKF2wCbe6uinit2uL4ND6d8yxsuxKM",
+        "36YGN5dGzqrxMomTHdkT6cYVMnWBw8S7hD",
+        "39KQvziHwUe2vddbpfC5WkQEV72qbQhxuh",
+        "3E7YbpXuhh3CWFks1jmvWoV8y5DvsfzE6n",
+        "3H3rh85qPaGLy2w6618yZNaH7i8asHv46B",
+        "3K7PMJyMNVnxqsfpmK9r9nJDtzDw9wNwNV",
+        "3LtcaPbCj87CwJHnRX3vh7c2y9RZQqeSy8",
+        "3M7CGBPUJwXXSroWuZ6H5jiprdKCyf7V5M",
+        "3MTrJTFhYK9v1C6pjHtuweZSopfZa4b1wb",
+        "3MzLtBQ4Lz9J6w4Qu55TktgxFKZwxYWrP6",
+        "3N9YcPBDky9UsMx1RTk33tL4jDkZfSnsPk",
+        "3NPognMSbzyA2JYW2fpkVKWyBMi2XTq2Zt",
+        "3NRJ8aXdUiZdHaiFX9ePX3DhGHzcEi14Fq",
+        "3Qw9Fn19gCnga9LfHfpM99aGzuqxBNjR2i",
+        "bc1q4rzdtlt0uslyw86cp29sctl6ct29g9a95cuup7pn5md9ddj7xgmqpp5m73",
+        "bc1q86tl9255vg5wldamfymaaz36uqxzm30gs7fhkljvzdlt9t38s3lqgdwdfq",
+        "bc1q90zrdysy4flyacw7hsury3ajs9yzwtwp6guqpypx94w0d3p58hysvz6pde",
+        "bc1qe95l438kzjcvnsm3kn8n5augf9gpctdlhsq7f7hpnkyvlr7rc7cqupapf7",
+        "bc1qw7vfgv3r5vnehafl0y95sclg3uqsj87wxs9ad628yjjcq33cwessr6ndyw",
+        "rnXyVQzgxZe7TR1EPzTkGj2jxH4LMJYh66"
+      ],
+      "aliases": [],
+      "chains": [
+        "bitcoin",
+        "ethereum",
+        "ripple"
+      ],
+      "comments": [],
+      "entity_designation_date": "2021-11-08",
+      "entity_id": "33854",
+      "entity_name": "CHATEX",
+      "party_type": "Entity",
+      "programs": [
+        "CYBER2"
+      ],
+      "related_entities": []
+    },
+    {
+      "address_count": 7,
+      "addresses": [
+        "0xfec8a60023265364d066a1212fde3930f6ae8da7",
+        "158treVZBGMBThoaympxccPdZPtqUfYrT9",
+        "31p6woV4e55HUfC2aGynFhzQnGoJFW26cD",
+        "389Sft4nJFkPGhbagk9FN4jXncA9piYTuU",
+        "39Te8MbphSgs7npDJPj2hbNzhke61NTcnB",
+        "3AjyprBY5yhijiCjUC5NUJutGbwhd3AQdE",
+        "3DNsaQnaUz7wkQny1ZDSmtz6QfbEShxoDD"
+      ],
+      "aliases": [
+        "Polianin Evegnii Igorevich",
+        "Polyanin Evgeniy",
+        "Polyanin Evgeniy Igorevich",
+        "Polyanin Evgenii Igorevich"
+      ],
+      "chains": [
+        "bitcoin",
+        "ethereum"
+      ],
+      "comments": [],
+      "entity_designation_date": "2021-11-08",
+      "entity_id": "33858",
+      "entity_name": "Polyanin Yevgeniy Igorevich",
+      "party_type": "Individual",
+      "programs": [
+        "CYBER2"
+      ],
+      "related_entities": []
+    },
+    {
+      "address_count": 4,
+      "addresses": [
+        "35QpLWYkvD3ALhjbge5bK2kd7HfHYcDMu3",
+        "372Wk9NLrMkJzKgqJdatWJy4bYRfxFjgat",
+        "3BsyZ7qRFSi3NsaoV1Ff724qAgrEpjVUHm",
+        "3NQ1aa9ceirMJ1JvRq3eXefvXj1L639fzX"
+      ],
+      "aliases": [],
+      "chains": [
+        "bitcoin"
+      ],
+      "comments": [],
+      "entity_designation_date": "2021-11-08",
+      "entity_id": "33859",
+      "entity_name": "Vasinskyi Yaroslav",
+      "party_type": "Individual",
+      "programs": [
+        "CYBER2"
+      ],
+      "related_entities": []
+    },
+    {
+      "address_count": 12,
+      "addresses": [
+        "0x57EC89A0C056163A0314e413320f9B3ABe761259",
+        "0x7CEd75026204aC29C34bEA98905D4C949F27361e",
+        "0x7FF9cFad3877F21d41Da833E2F775dB0569eE3D9",
+        "0x8Dce2aAC0dE82bdCAf6b4373B79f94331b8e4995",
+        "0xD8500C631dC32FA18645B7436344a99E4825e10e",
+        "0xb338962B92CD818D6aef0A32a9ECD01212a71f33",
+        "0xf4377edA661e04B6DDA78969796Ed31658D602D4",
+        "3E6ZCKRrsdPc35chA9Eftp1h3DLW18NFNV",
+        "3Lpoy53K625zVeE47ZasiG5jGkAxJ27kh1",
+        "TFwjPScaJRCbSWVAywE1S1WgaUgSnyYUbD",
+        "TJkBr9TZ1xBeJoF7RNWqyEMbYqVJ6fXXHR",
+        "TNDjh6WGLYyWmkh8vfu42bXVHUqFNQ3rDq"
+      ],
+      "aliases": [
+        "Garantex"
+      ],
+      "chains": [
+        "bitcoin",
+        "ethereum",
+        "tron"
+      ],
+      "comments": [],
+      "entity_designation_date": "2022-04-05",
+      "entity_id": "36025",
+      "entity_name": "GARANTEX EUROPE OU",
+      "party_type": "Entity",
+      "programs": [
+        "CYBER4",
+        "RUSSIA-EO14024"
+      ],
+      "related_entities": [
+        {
+          "direction": "incoming",
+          "entity_id": "53076",
+          "entity_name": "Mira Serda Aleksandr Khoseluisovich",
+          "former": false,
+          "relation_type": "Acting for or on behalf of"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "53077",
+          "entity_name": "Karavatsky Pavel",
+          "former": false,
+          "relation_type": "Acting for or on behalf of"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "53078",
+          "entity_name": "Mendeleev Sergey",
+          "former": false,
+          "relation_type": "Acting for or on behalf of"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "54628",
+          "entity_name": "A7 Limited Liability Company",
+          "former": false,
+          "relation_type": "Providing support to"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "55045",
+          "entity_name": "Grinex",
+          "former": false,
+          "relation_type": "Acting for or on behalf of"
+        }
+      ]
+    },
+    {
+      "address_count": 117,
+      "addresses": [
+        "123WBUDmSJv4GctdVEz6Qq6z8nXSKrJ4KX",
+        "12VrYZgS1nmf9KHHped24xBb1aLLRpV2cT",
+        "13LQJQ1oJ9K7PsqsGfjNhoVv6UeU6hgzQz",
+        "13hfsQm6oCaDZehfYBSMFiJVAi1jsL6sQd",
+        "148LKmyZT3FGE4x1GjsFN6RsAwcjzk5iuE",
+        "14gM1HuLVDELNHaFU22qpabjtiWek4HhV1",
+        "16EKTes8ahD8xvwisqjc2xSNLiG3fDHatW",
+        "16SPDQFFzgsoNSPiFFTfS8Dw8LLXqia4oc",
+        "16ZSAEfYpPCj3D94fsNt2okYj9Ue8mxy6T",
+        "16p2UWTZwXRyK5bTHNVjdDyy1D3EQGsZf2",
+        "175BUqf8JCU1uoG1iTRKTacDa4uvJDUCw2",
+        "17V7THwHMiDJmDwZK4unhE5HgKFJKx7VCe",
+        "17mhyeBX617ABZ1ffThhUTJkHUcMvCkfd5",
+        "18cFGAdYcvNHkuhXLBE7izQKCyUW8TzCJE",
+        "19FQzHibWDhSP8pKmJS3uagFYoisXtehzw",
+        "19pPbUDvoSBZafkUCYkD2Z9AkuqqV6sWm7",
+        "1A3iYY4c3dkgNYGewzYzr7EsqfBuWXibGo",
+        "1ANpca7g93BwptUJg1zV116v49zn9gjDi3",
+        "1B11Ezqg3AXjFhMdRq5UpPDpNyriYNVtkn",
+        "1B3u21itzjgKtm7QsNQNCBpSkwzzeDHqrW",
+        "1BCWMwpR4M1nYUuuYe2bmzrNuwGoF9ZAbA",
+        "1BvJRBRp9ZZ6zLyuZaZsV7g3xP6JokdZQW",
+        "1CG1aSCxUnbmv9G34ofxTQoHtuVnMLJtQV",
+        "1CNbhgxGRZvsWnEHotfXge7k2E1UPzBDC7",
+        "1CddRqw7oSPrT4tt5oXKyx2LiHJDPszy7y",
+        "1D1ej7zQzywWBDNXKNYpmH7Hso2U9koDG4",
+        "1D3GuaS9eqKw8dWj9JFQtNufdRtysjSLxZ",
+        "1DGsY4ww3BJnWXTsnmTgWa6UWdoRXgA1pX",
+        "1DKGRGJXGNLAtTeFb9SNPNHtrkZ87q7qKi",
+        "1Dpddb1TMjvmNQeYDqgyd1ww6cmwPJRdSk",
+        "1E9uUnLbyfToazo95vmM3ysYnzgkrL7GeC",
+        "1EtMuBPQnPCa3cecerdSH1SzydxnhbTmw",
+        "1EuUMPBCZtSd5pVVFEqmRqUSfU1qy6ASuL",
+        "1EvhBad5wCZYhBoAsGaciV6AvmZ1osLpeJ",
+        "1F7UL41qYm6TvnExZzPHBCyeENvX3XDEMS",
+        "1FFS6pX1TCKTNy668Mbk2Lyoem1qB48kYX",
+        "1G64TFMFVJTjhJXra6x74BBhsfSyiWaFtT",
+        "1GYuu9d5HPikafbys3k5Q3DRJq6debGsoB",
+        "1GcKLUUXodTQcLcPD7VLMgvCc4hs5Q775",
+        "1Ge8JodC2HiBiEuT7D3MoH6Fak6XrcT9Kf",
+        "1GkLN7DbA9mAtHNzQWNPANcdWbefaz4Gzm",
+        "1GnFTy5F9qi5MfaRZfgdg2jkyT5xtAHvd8",
+        "1H8sDTTgJPBKw83EBZDLhXvetCbxZUMMZM",
+        "1HH8eiuaTMucTNyvGCUmAvmCZCtdMi8SqK",
+        "1Hhe61Bwxs8Hd2WxzWY9FQyZicBiZGeSNW",
+        "1HuYfoEwsfHgZiRhbhJrCd5ST3iksa8KEx",
+        "1J9wJH2bamZVxscXAvoDH4jvtGKb7sYFDm",
+        "1K2fmE9hfhbRNSZoBvCBWZAvsS5idTUxBG",
+        "1KkaKujnqwJf7Cbm7JKAZGF3X9d4685m8n",
+        "1LKE3XA9bf5JFqtGtCHzWj5QGxKGwMfXZw",
+        "1Licqjca74n8pmNaoARXLLqcTUTHFpxbXH",
+        "1MQBDeRWsiJBf7K1VGjJ7PWEL6GJXMfmLg",
+        "1MbtT2ZsTtLp7EKZUV9r74cTyqvsMtTP2M",
+        "1MtsQsw6n2jvJCWhpCw7jifTfD9Q3rBBVg",
+        "1NbGwQwt4uEhg2srAKppLf8QaF6fbp3PZG",
+        "1NvJm3jfZxENNyqws5BKQvhkLxg9chLJdo",
+        "1PJp8diNa89cVHpiT1VPu7EQ8LxYM5HX6v",
+        "1PWRKxkR5AU7Tc9zPqjdhtu1eGW1QZzs4y",
+        "1PXxwPVtYxZiCRp9LKq7aKMDFrhAQztvUE",
+        "1PYtgFS2t6i57WdDvbRa7kPcsagGMBxzfg",
+        "1Pu1nAW7kCoSMThMs8QcpM8JxuByQDZgH",
+        "1Q4tJjH2aBr3AJrzxqa4Z3jPpf5SDgF4jK",
+        "1QHxyuLGRMHfbNPJikV4Dwhfx45HWfUMWB",
+        "1Sf6e4xQv8muMZqYPTdRFf3e5o5eWcg9F",
+        "32pCmCWEjwhkLwh5BgLNAeBQFp5Gi1hv81",
+        "331TS6DyASY7iU5CRA8UryBnkPS78fP2B1",
+        "33fWcMdmsB2Ey4CEbVWbjGFkuevBSyP9nG",
+        "34WWXwFKAsXL9zYxbeNPaPV6vDamkjQLUo",
+        "34dxZvijpBM1YkPybczbQ7DuGuKAnULdfS",
+        "35KAdTa2vqnJzitF2xiUzZn1Gmcas2Y465",
+        "35LScRJ8hzDvvWh9t9UA8bHGnGNVz3YEfa",
+        "35SwVFxosV3AsvnrBfzdXarqavRbvDyyxv",
+        "35aTjkBh4yeTypJsi9nuTdoMKHTsawKVgX",
+        "35eanEz5iYg2eYaxCtMrR4SCoypFqrBWUH",
+        "35qwVtMEohWDdBWRiCSR7azoP5cbY8SG1Q",
+        "361AkMKNNWYwZRsCE8pPNmoh5aQf4V7g4p",
+        "36yS87PLuW7sErLg1TY26WzaVarTim7AcC",
+        "37dDBCexFPraKW4jGSqkE3NyG52YeZQbJx",
+        "3AFcE2mbSSndcpYFgHoExSmjUc26ef2gQh",
+        "3AYU365Tcjef7j9pdKF9Xe8rWpEpsH196t",
+        "3AjiWiUdKB5mcGUSS9mBeoHCeYJw3Zo8r6",
+        "3BCN3WgMRJwULTz1vsEQ7NZrBjwaUBf5Ca",
+        "3BQACtiMXYB9JpUMpkEWt9m8BzswpGHq4X",
+        "3BWP6ZQAhc4j5wR1b95zJAthJEFvhdees7",
+        "3CCmt5LjQ5yKkaFY1DWC2SbERVEtWRnSRD",
+        "3Czhm6xqn8odwz6jgTcjRrUjog28v6aVS8",
+        "3DLGfN7hgsWXXSp9euXcnmWXLpFQuswW2t",
+        "3ES6pqCueDPCnC4hCqhhYuey6gyiRJZw6E",
+        "3GAUBtrTtWp1D9yeXgr3wMg8B599QHa5m5",
+        "3GXdtA6kbb4M5aqzZm5qqxcFDFRMW8LqdJ",
+        "3GuQjr7kkrR5EjpanMgyAuxuLgrjEUwe21",
+        "3HJN4jRa4mdfkey9JR9jUhr86yPwL86A3C",
+        "3HRExd8GKFskZC5inmVcpiyy9UWG7FVa6o",
+        "3HSZc4BLnQBznjSq7JvXgqNCZUUs3M9fZz",
+        "3JhPsVV3KnL9dBYGSZALS9EbrLr97R865a",
+        "3JuSgFrwnrNfuhvR4GpWAPmeJVot4xrEae",
+        "3K26aMKmnrv97Pj6YiFcqiXk2LxeHfhnG3",
+        "3K4rjdh8A5yi6LWvft2rbmyZvqEbPSSSX4",
+        "3KGQ3hX6eFYtBjTBFSdvdkzHmwZyYWLRQh",
+        "3Kp8Qc5z7yevDeoQxhS5RSSKnEi5x7AQ43",
+        "3KvBX3jo69Qn8jHy44M33RYoeYcf8DdRBD",
+        "3MP7yBGSW2gkXVRE8S84T2j4KVgPh3rEzv",
+        "3P6PzdfETr4275Gn3veLkCyDxA1jV8fHKm",
+        "3PDmRwotTkRAFRLGTUrucCERp2JdM1q4ar",
+        "3PiCnZrBvGfWAKQ9hr4cCpfaDjy64yNSpE",
+        "3QVyoH4u3qT88uChAeJVhfB3r6maZt431y",
+        "3QWUdP5taP4GrRuueVDud1eWetb7hc3wDH",
+        "3QnWE5GVfQu3wVav91RuFkqip4Ti4NWqAY",
+        "bc1q202ajnhxgg9d9jjczmg0g4usp6haqldyy2eakl",
+        "bc1q237mvl0heyw0r38wd3xz8h5mar96rrwpams8pp",
+        "bc1qj6j6p0jdefl6pvdzx3kx8245yy5mz6q4luhzes",
+        "bc1qqf8kcc9m57xjqcvsvuf989nnl48ve6d2s24cx3",
+        "bc1qs9u6j78e3utj08mwvqkkmqm9de5xk3g4yh8qtq",
+        "bc1qsmqpalp3gtgkltag4x3ygevmhh9y2hzk73t2ug",
+        "bc1qsmv6lkrw65l30yazdqpdjjtwzpvk9f8gfh0cy7",
+        "bc1quyc6j8ca84q9gjej5jjd2n8hra0vfu0j60fefs57p6e5rerkq07q0l5u3w",
+        "bc1qvlzfn6kmezv44d8kw0p5jsmxe6wchv3zc7gsxs"
+      ],
+      "aliases": [
+        "Hydra",
+        "Hydra Marketplace"
+      ],
+      "chains": [
+        "bitcoin"
+      ],
+      "comments": [],
+      "entity_designation_date": "2022-04-05",
+      "entity_id": "36216",
+      "entity_name": "Hydra Market",
+      "party_type": "Entity",
+      "programs": [
+        "CYBER2"
+      ],
+      "related_entities": []
+    },
+    {
+      "address_count": 45,
+      "addresses": [
+        "15PggTG7YhJKiE6B16vkKzA1YDTZipXEX4",
+        "31t4nEpcwyQJT1VuXdAoQZTT5givRDPsNP",
+        "32DaxSzUhLBHY2WGSWQYiBSHnRsfQZrrRp",
+        "32PsiT8itBrEF84ebdaF82yBUEcz5Wc6uY",
+        "32fbAZMTaQxNd2fAue1PgsiPgWfcsHBQQt",
+        "33KKjn4exdBJQkTtdWxqpdVsWxrw3LareG",
+        "34ETiHfQWEYFCCaXmEeQWVmhFH5vz2JMvd",
+        "34kEYgpijvCmjvahRXXQEnBH76UGJVx2wg",
+        "34pFGsSYbWEritXncW9unZtQQE9dKSvKku",
+        "35hh9dg3wSvUJz9vFk1FsezLE5Fx3Hudk2",
+        "36XqYWGvUQwBrYLRVuegN4pJJJSPWL1WEu",
+        "37g6WgqedzZx6nx51tYgssNG8Hnknyj5nL",
+        "38LjCapRrJEW7w2zwbyS15P9D9UGPjWS44",
+        "38ncxqt932N9CcfNfYuHGZgCyR85hDkWBW",
+        "39AALn7eTjdPzLb99hHhD6F7J8QWB3R2Rd",
+        "3ANWhUnHujdwbw2jEuGSRH6bvFsD9BqEy9",
+        "3B4G1M8eF3cThbeMwhEWkKzczw9QoNTGak",
+        "3BazbaTP8ELJUEfPBV9z5HXEdgBziV9p7W",
+        "3DCCgmyKozcZkFBzYb1A2x8abZCpAUTPPk",
+        "3EPqGUw2q89pwPZ1UF8FJspE2AyojSTjdu",
+        "3EUjqe9UpmyXCFd6jeu69hoTzndMRfxw9M",
+        "3F6bbvS1krsc1qR8FsbTDfYQyvkMm3QvmR",
+        "3FBgeJdhiBe22UoSpp51Vd8dPHVa2A4wZX",
+        "3GMfGEDYMTq9G8dEHet1zLtUFJwYwSNa3Y",
+        "3GSXNXzyCDoQ1Rhsc7F1jjjFe7DGcHHdcM",
+        "3GYbbYkvqvjF5oYhaKCgQYCvcVE1JENk6J",
+        "3HQDRyzwm82MFmLWtmyikDM9JQEtVT6vAp",
+        "3HupEUfKmMhvhXqf8TMoPAyqDcRC1kpe65",
+        "3J19qffPT6mxQUcV6k5yVURGZtdhpdGr4y",
+        "3JHMz3mTna1gVCZSPp8NgRFiY7phkv5mA8",
+        "3JLyyLbwciWAC6re87D7mRknXakR4YbnUd",
+        "3JUwAS7seL3fh5hxWh9fu3HCiEzjuQLTfg",
+        "3K35dyL85fR9ht7UgzPfd1gLRRXQtNTqE3",
+        "3LDbNuDkKmLae5r3a5icPA5CQg2Y8F7ogW",
+        "3LhnVMcBq4gsR7aDaRr9XmUo17CuYBV4FN",
+        "3MD3riFB6U8PykypF6qkvSj8R2SGdUDPn3",
+        "3MTRvM5QrYZHKo8gh5qKcrPK3RLjxcDCZE",
+        "3MvQ4gThF4mmuo49p4dBNchcmFHBRZnYfx",
+        "3N3YSDvp4cbhEgNGabQxTN39kEzJmwG8Ah",
+        "3NDzzVxiLBUs1WPvVGRfCYDTAD2Ua2PvW4",
+        "3PyzSbFj3hbQQjTzDzyLSgvFVDjB7yw4Cj",
+        "3Q5dGfLKkWqWSwYtbMUyc8xGjN5LrRviK4",
+        "3QAdoc1rDCt8dii1GVPJXvvK6CEJLzCRZw",
+        "3QEjBiPzw6WZUL4MYMmMU6DY1Y25aVbpQu",
+        "3QJyT8nThEQakbfqgX86YjCK1Sp9hfNCUW"
+      ],
+      "aliases": [
+        "@madeamaze_bot",
+        "blenderio",
+        "@Blenderio_Russian",
+        "@Blenderio_English"
+      ],
+      "chains": [
+        "bitcoin"
+      ],
+      "comments": [],
+      "entity_designation_date": "2022-05-06",
+      "entity_id": "37070",
+      "entity_name": "Blender.io",
+      "party_type": "Entity",
+      "programs": [
+        "CYBER2"
+      ],
+      "related_entities": []
+    },
+    {
+      "address_count": 3,
+      "addresses": [
+        "1H939dom7i4WDLCKyGbXUp3fs9CSTNRzgL",
+        "bc1q3y5v2khlyvemcz042wl98dzflywr8ghglqws6s",
+        "bc1qx3e2axj3wsfn0ndtvlwmkghmmgm4583nqg8ngk"
+      ],
+      "aliases": [
+        "Khatibi Ahmad"
+      ],
+      "chains": [
+        "bitcoin"
+      ],
+      "comments": [],
+      "entity_designation_date": "2022-09-14",
+      "entity_id": "38419",
+      "entity_name": "Khatibi Aghada Ahmad",
+      "party_type": "Individual",
+      "programs": [
+        "CYBER2",
+        "IFSR",
+        "IRGC"
+      ],
+      "related_entities": [
+        {
+          "direction": "incoming",
+          "entity_id": "37957",
+          "entity_name": "Afkar System Yazd Company",
+          "former": false,
+          "relation_type": "Owned or Controlled By"
+        }
+      ]
+    },
+    {
+      "address_count": 4,
+      "addresses": [
+        "1H939dom7i4WDLCKyGbXUp3fs9CSTNRzgL",
+        "bc1q9lvynkfpaw330uhqmunzdz6gmafsvapv7y3zty",
+        "bc1qpaly5nm7pfka9v92d6qvl4fc2l9xzee8a6ys3s",
+        "bc1qsxf77cvwcd6jv6j8d8j3uhh4g0xqw4meswmwuc"
+      ],
+      "aliases": [
+        "Nickaein Ravari Amir Hossein",
+        "Nika'in Amir Hosein"
+      ],
+      "chains": [
+        "bitcoin"
+      ],
+      "comments": [],
+      "entity_designation_date": "2022-09-14",
+      "entity_id": "38420",
+      "entity_name": "Nikaeen Ravari Amir Hossein",
+      "party_type": "Individual",
+      "programs": [
+        "CYBER2",
+        "IFSR",
+        "IRGC"
+      ],
+      "related_entities": []
+    },
+    {
+      "address_count": 5,
+      "addresses": [
+        "0x3AD9dB589d201A710Ed237c829c7860Ba86510Fc",
+        "0xc2a3829F459B3Edd87791c74cD45402BA0a20Be3",
+        "TX5GV4DyfxNB3rPkzZJhmqZ1efVmL4rEqG",
+        "bc1q2lpgjntr348pfvxhfy33ehmdzy3gmx8w4052z6",
+        "bc1ql7dlyh8xz6tpqk92vztrhqh88dmjvcwrmsemrm"
+      ],
+      "aliases": [
+        "Rusich sabotage and assault reconnaissance group",
+        "Sabotage and Assault Reconnaissance Group Rusich",
+        "Rusich Task Force",
+        "Military-Patriotic Club Rusich",
+        "DShRG Rusich"
+      ],
+      "chains": [
+        "bitcoin",
+        "ethereum",
+        "tron"
+      ],
+      "comments": [],
+      "entity_designation_date": "2022-09-15",
+      "entity_id": "38665",
+      "entity_name": "Task Force Rusich",
+      "party_type": "Entity",
+      "programs": [
+        "RUSSIA-EO14024"
+      ],
+      "related_entities": [
+        {
+          "direction": "incoming",
+          "entity_id": "38666",
+          "entity_name": "Milchakov Alexey Yurevich",
+          "former": false,
+          "relation_type": "Leader or official of"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "38667",
+          "entity_name": "Petrovskiy Yan Igorevich",
+          "former": false,
+          "relation_type": "Leader or official of"
+        }
+      ]
+    },
+    {
+      "address_count": 26,
+      "addresses": [
+        "0x04DBA1194ee10112fE6C3207C0687DEf0e78baCf",
+        "0x08b2eFdcdB8822EfE5ad0Eae55517cf5DC544251",
+        "0x0Ee5067b06776A89CcC7dC8Ee369984AD7Db5e06",
+        "0x502371699497d08D5339c870851898D6D72521Dd",
+        "0x5A14E72060c11313E38738009254a90968F58f51",
+        "0x83E5bC4Ffa856BB84Bb88581f5Dd62A433A25e0D",
+        "0xEFE301d259F525cA1ba74A7977b80D5b060B3ccA",
+        "129zKFLoVad9JtxSmDKeJoLCsjhGR7b3vr",
+        "12YyR9EpvHxBjjKjTWqfKqeyoWnvcraxpW",
+        "13RH4JaFhaCxDGPyYE9emjp2aDxdX18uBA",
+        "15UdZbmGPa2LatD3abtGpphgkHLFWftV4R",
+        "16tByCYzxuWiN8kF9FrK9jJy6eQYLVkQ1i",
+        "1DJoEMvp95yJYWyxAZy8DDBzuvjnrTVrsN",
+        "1DbvK8P6imBuLcwh2Vruis4xsUb8YAwJQF",
+        "1FE2cuvkq8n5VGwj5hi8YYQxskwJpovPyV",
+        "1G6DuwDKNHiUWqks2Lgu44cesu7ffFbLK7",
+        "1G9A8WRjGXdnYY4TNEVRrcaHsMtana4ncF",
+        "1Js6goCey2NaqPQptiLANLQGuk4d6mowjP",
+        "1KctQENEX5QkQMpnMC3Zh9yRAzkMBLpPcr",
+        "1N6XqSf3ULpNjko9LrJmHudRoLitjwkETN",
+        "1NpHuti9NSM9fVTXLkvSDU4AnhqGQ5N53d",
+        "386wa1UM6nA798AWNh64jdrejZyedeXgUN",
+        "3AQSmMk5n3c6TKEg9B2WyzYAPm33gJJAA4",
+        "3HqA7i3ttECLvgqvq69HNxxUP5BL7Z5YgA",
+        "bc1qwa6zu6qhl6wqnlxp642vcf89nptsassle25ulf",
+        "qpusmp64rajses77x95g9ah825mtyyv74smwwkxhx3"
+      ],
+      "aliases": [
+        "Peijnenburg Aam",
+        "Peijnenburg Alex Adrianus Martin"
+      ],
+      "chains": [
+        "bitcoin",
+        "bitcoin_cash",
+        "ethereum"
+      ],
+      "comments": [],
+      "entity_designation_date": "2022-11-09",
+      "entity_id": "39585",
+      "entity_name": "Peijnenburg Alex Adrianus Martinus",
+      "party_type": "Individual",
+      "programs": [
+        "ILLICIT-DRUGS-EO14059"
+      ],
+      "related_entities": [
+        {
+          "direction": "incoming",
+          "entity_id": "39584",
+          "entity_name": "ORGANIC DISTRICT B.V.",
+          "former": false,
+          "relation_type": "Owned or Controlled By"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "39589",
+          "entity_name": "GREEN DISTRICT B.V.",
+          "former": false,
+          "relation_type": "Owned or Controlled By"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "39591",
+          "entity_name": "A.A.M. PEIJNENBURG HOLDING B.V.",
+          "former": false,
+          "relation_type": "Owned or Controlled By"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "39592",
+          "entity_name": "BEST SPORT COMPANY B.V",
+          "former": false,
+          "relation_type": "Owned or Controlled By"
+        }
+      ]
+    },
+    {
+      "address_count": 40,
+      "addresses": [
+        "0x1967d8af5bd86a497fb3dd7899a020e47560daaf",
+        "0xd0975b32cea532eadddfc9c60481976e39db3472",
+        "12NpCkhddSNiDkD9rRYUCHsTT9ReMNiJjG",
+        "12mNKr2YP4M3CEQvCvVqZsvxuCG47LHMu1",
+        "13ViCDZyJxxv5cZzpDDsE7aDQ3Y552zpAH",
+        "15uqdxqNXQwVf5H7yZPz4TmEGeSccCwdor",
+        "15yqWQ4sqr7jzCwDtZ3U1KaCa8WMEy7Mm2",
+        "194xmrZA53UBsZau2PnJLdmVVW9m5feeS",
+        "19GrL5jnUkGmHXVcraB1Etv5rXCANeLWpq",
+        "1C7RpJNE19HgefzWVCSaUqRTHAwGAFkbYV",
+        "1F317n2eJEMaEMGiwCqtd5XCU3wF7jzPEW",
+        "1FjubFHV4mpYjBmvjsEhZssyiiA4TNmnm2",
+        "1Hpj6qm9i7nMF3VkKfBFtjhEDpEjxHWvgv",
+        "1J6cgUVEZRKyJhpXJgHWX7YmzkdnHRaLhF",
+        "1Juv2Ks3jJFUes8jEGxwgt6T6csBRQmmRw",
+        "1LAh7PQwpd1uGiLHae5C5Xz9QXse3y2phq",
+        "1LBQd4ZxtQYYsDWrCzK4uMxHBJVxmyzs3M",
+        "1LQV6yUBcfTjAWvFu3XPhdTgjqihss7i1z",
+        "1LpYKb3SXZPve9hsH2QEJZFX279wJVGowi",
+        "1LuDiMd95Df4i2bcvrfw47t2GKpLLXAQMZ",
+        "1MiQRekg4BatJ12qbiSGnNakLLd8xbLMCG",
+        "1r6S9vpUZPS5rb6gSdwV2bvSFcN3uSq4q",
+        "31nadacWrgPeAQxKRMabhn3fPhnhi3hjKa",
+        "32jgFkZsTEjMFaBvxJnYvJEeTNKTmq5b32",
+        "343w3Xh64q5UpgpvAPqmsUzxrknde8PQHb",
+        "35vypiSvQsxRiT3YZzGRGVaduUSx67ysZb",
+        "361NP7YcBPQ4KkLT3Y2QZeDEV4M3yi65Ar",
+        "39NG2LcGRHXxSr1irpEVnJMw4ydL231sEn",
+        "3A1HH3PseYMkh2nSrBb4kkVt3815kUNVVC",
+        "3B3vmabBbeDRnVrjvvq3hm85zVB4v5bWFC",
+        "3EL5vcYeu1cnivLtR7tnAX3bBirr9ATNAL",
+        "3H4qaWi5DS6FMwyZrG9xRRud3Qc5dUVn2U",
+        "3HWjh69cVQvcPeLWVCyVmXEq72nyDSj5zP",
+        "3He6EyDaCUgmdr4GXqhxbeTQukaGLCByU2",
+        "3Jpf9B5P8cvEKSSGp9cES3Upbms8VRnXUb",
+        "3LLUnf3ezw6mCbQ2zCZmGu5rZULzkhxQi7",
+        "3PUmTuVAW3LkKg53FZ7F97VDBitW4ugwnM",
+        "3QrukkUiBrn23rFUKUgasNd1wYWNk7WdSV",
+        "qqyuc9s700plhzr6awzru7g5z2d2p906uyrm6ht0r0",
+        "qz9f2vz3033sg5vc5mf7m7xshmj0jugy4ummf05jk8"
+      ],
+      "aliases": [],
+      "chains": [
+        "bitcoin",
+        "bitcoin_cash",
+        "ethereum"
+      ],
+      "comments": [],
+      "entity_designation_date": "2022-11-09",
+      "entity_id": "39593",
+      "entity_name": "Grimm Matthew Simon",
+      "party_type": "Individual",
+      "programs": [
+        "ILLICIT-DRUGS-EO14059"
+      ],
+      "related_entities": [
+        {
+          "direction": "incoming",
+          "entity_id": "39594",
+          "entity_name": "NATURAL GIFTS B.V.",
+          "former": false,
+          "relation_type": "Owned or Controlled By"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "39595",
+          "entity_name": "ERJM LIMITED",
+          "former": false,
+          "relation_type": "Owned or Controlled By"
+        }
+      ]
+    },
+    {
+      "address_count": 2,
+      "addresses": [
+        "0x39D908dac893CBCB53Cc86e0ECc369aA4DeF1A29",
+        "bc1qfg4gfg0y6t6xjnpmlhuwx5k0wlw6nmfzxn2psc"
+      ],
+      "aliases": [
+        "Zimenkov Natan Igorevich",
+        "Zimenkov Jonathan"
+      ],
+      "chains": [
+        "bitcoin",
+        "ethereum"
+      ],
+      "comments": [],
+      "entity_designation_date": "2023-02-01",
+      "entity_id": "40488",
+      "entity_name": "Zimenkov Jonatan",
+      "party_type": "Individual",
+      "programs": [
+        "RUSSIA-EO14024"
+      ],
+      "related_entities": [
+        {
+          "direction": "outgoing",
+          "entity_id": "18782",
+          "entity_name": "ROSOBORONEKSPORT OAO",
+          "former": false,
+          "relation_type": "Providing support to"
+        },
+        {
+          "direction": "outgoing",
+          "entity_id": "40456",
+          "entity_name": "Zimenkov Igor Vladimirovich",
+          "former": false,
+          "relation_type": "Providing support to"
+        }
+      ]
+    },
+    {
+      "address_count": 1,
+      "addresses": [
+        "3PKiHs4GY4rFg8dpppNVPXGPqMX6K2cBML"
+      ],
+      "aliases": [],
+      "chains": [
+        "bitcoin"
+      ],
+      "comments": [],
+      "entity_designation_date": "2023-04-14",
+      "entity_id": "41297",
+      "entity_name": "Wang Hongfei",
+      "party_type": "Individual",
+      "programs": [
+        "ILLICIT-DRUGS-EO14059"
+      ],
+      "related_entities": [
+        {
+          "direction": "outgoing",
+          "entity_id": "41298",
+          "entity_name": "Yao Huatao",
+          "former": false,
+          "relation_type": "Providing support to"
+        },
+        {
+          "direction": "outgoing",
+          "entity_id": "41299",
+          "entity_name": "WUHAN SHUOKANG BIOLOGICAL TECHNOLOGY CO., LTD",
+          "former": false,
+          "relation_type": "Providing support to"
+        }
+      ]
+    },
+    {
+      "address_count": 17,
+      "addresses": [
+        "125W5ek3DT6Zqy5S2iPt4FHQdNMCbZA3FU",
+        "12YCfVAEzkEZXBYhUTyJJaRkgMXiFxJgcu",
+        "12jVCWW1ZhTLA5yVnroEJswqKwsfiZKsax",
+        "12w6v1qAaBc4W8h8C2Cu5SKFaKDSv3erUW",
+        "14rjAD8ZP5xaL571cMRE98qgxxbg1S8mAN",
+        "15kZobLkD6HZgEECtz4oS2Vz21XHTnNfSg",
+        "15qyVrZvvVGvB7GWiAZ82TNcZ6QWMKu3kx",
+        "16ti2EXaae5izfkUZ1Zc59HMcsdnHpP5QJ",
+        "18aqbRhHupgvC9K8qEqD78phmTQQWs7B5d",
+        "18yWCu6agTxYqAerMxiz9sgHrK3ViezzGa",
+        "1986rYHckYbJpGQJy6ornuMyD2N5MTqwDt",
+        "1CPJak9ZyddbawMGJPyEhCiJLXXb4sYv8N",
+        "1DJoVLgn1foJHHngduRPJvRbwpaFEKxvxd",
+        "1J378PbmTKn2sEw6NBrSWVfjZLBZW3DZem",
+        "1Kc6egXevyLEaeTxLFA1Zyw7GuhCN8jQtt",
+        "1MkCnCa9agS5t6V1B15bzusBgYECB4LfWp",
+        "1NuBZQXJPyYQGfoBib8wWBDpZmbtkJa5Ba"
+      ],
+      "aliases": [
+        "Wakemeupupup",
+        "fast4release"
+      ],
+      "chains": [
+        "bitcoin"
+      ],
+      "comments": [],
+      "entity_designation_date": "2023-04-24",
+      "entity_id": "42496",
+      "entity_name": "Wu Huihui",
+      "party_type": "Individual",
+      "programs": [
+        "DPRK3"
+      ],
+      "related_entities": [
+        {
+          "direction": "outgoing",
+          "entity_id": "27307",
+          "entity_name": "Lazarus Group",
+          "former": false,
+          "relation_type": "Providing support to"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "42497",
+          "entity_name": "Cheng Hung Man",
+          "former": false,
+          "relation_type": "Providing support to"
+        }
+      ]
+    },
+    {
+      "address_count": 12,
+      "addresses": [
+        "0x4f47bc496083c727c5fbe3ce9cdf2b0f6496270c",
+        "0x747AFB5c7A7fc34B547cD0FDEbf9b91759C5a52b",
+        "0x76EA76CA4Eb727f18956aB93445a94c5280412B9",
+        "0xFb3eFf152ea55D1BfA04Dbdd509A80fD7b72cdEB",
+        "0xFda1Ec4A6178d4916b001a065422D31EBE5F62FF",
+        "0xd04E33461FEA8302c5E1e13895b60cEe8AEfda7F",
+        "TGXE9dGWawjfd3xqFSho1h1bRbRv9wUGrF",
+        "TK17wfSPp32RWrnzZPrGpv7TxdNFvvvE2s",
+        "TNTFhgFoKH4srBMiWbfrVFqP2AThSmdwf1",
+        "TPDLpXxPcaSsupEZ3yrVksmNkYP5SLeKxu",
+        "TXhf9nU9bjo1j9z5qEesHdr6gtdndfnA4T",
+        "TYeQD2VddTZ9NkFkAnT9DD8cUGetGUQZB2"
+      ],
+      "aliases": [
+        "Sim Hyo'n-so'p"
+      ],
+      "chains": [
+        "arbitrum",
+        "bsc",
+        "ethereum",
+        "tron"
+      ],
+      "comments": [],
+      "entity_designation_date": "2023-04-24",
+      "entity_id": "42498",
+      "entity_name": "Sim Hyon Sop",
+      "party_type": "Individual",
+      "programs": [
+        "NPWMD"
+      ],
+      "related_entities": [
+        {
+          "direction": "outgoing",
+          "entity_id": "11581",
+          "entity_name": "KOREA KWANGSON BANKING CORP",
+          "former": false,
+          "relation_type": "Acting for or on behalf of"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "52173",
+          "entity_name": "Lu Huaying",
+          "former": false,
+          "relation_type": "Acting for or on behalf of"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "52174",
+          "entity_name": "Zhang Jian",
+          "former": false,
+          "relation_type": "Acting for or on behalf of"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "52175",
+          "entity_name": "Green Alpine Trading, LLC",
+          "former": false,
+          "relation_type": "Providing support to"
+        }
+      ]
+    },
+    {
+      "address_count": 1,
+      "addresses": [
+        "0x38735f03b30FbC022DdD06ABED01F0Ca823C6a94"
+      ],
+      "aliases": [],
+      "chains": [
+        "ethereum"
+      ],
+      "comments": [],
+      "entity_designation_date": "2023-05-19",
+      "entity_id": "43085",
+      "entity_name": "Hanafin John Desmond",
+      "party_type": "Individual",
+      "programs": [
+        "RUSSIA-EO14024"
+      ],
+      "related_entities": [
+        {
+          "direction": "outgoing",
+          "entity_id": "43083",
+          "entity_name": "Huriya Private FZE LLE",
+          "former": false,
+          "relation_type": "Leader or official of"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "43086",
+          "entity_name": "Huriya Private Cyprus LTD",
+          "former": false,
+          "relation_type": "Owned or Controlled By"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "44982",
+          "entity_name": "Pawlowska Hanafin Katarzyna Ewa",
+          "former": false,
+          "relation_type": "Family member of"
+        }
+      ]
+    },
+    {
+      "address_count": 4,
+      "addresses": [
+        "0x97b1043abd9e6fc31681635166d430a458d14f9c",
+        "0xb6f5ec1a0a9cd1526536d3f0426c429529471f40",
+        "1D6gG9iKEhPitTcWRJiniuj1jYM2hNeAfJ",
+        "1FCNgfZWpYMeYhy9t18AAkTBu8AsdoAc1Z"
+      ],
+      "aliases": [
+        "Kim Sangman"
+      ],
+      "chains": [
+        "bitcoin",
+        "ethereum"
+      ],
+      "comments": [],
+      "entity_designation_date": "2023-05-23",
+      "entity_id": "43377",
+      "entity_name": "Kim Sang Man",
+      "party_type": "Individual",
+      "programs": [
+        "DPRK4"
+      ],
+      "related_entities": []
+    },
+    {
+      "address_count": 49,
+      "addresses": [
+        "0xe1d865c3d669dcc8c57c8d023140cb204e672ee4",
+        "1NaRX1GZgtZ7E8iXo8YUdTtnb8rAK5QFJa",
+        "LNf2JDiuunBz7GMDKFYHN4rq5meXWxiwfb",
+        "TBHTJqAy4DhHhmT3dNceJYNRz4SdLofLre",
+        "bc1q05aktddf9ce4p7hh3stgsf253m4vweu7nkhtmw",
+        "bc1q2jys00x2rgdkm3xnewuucqacytu0a7echupu8y",
+        "bc1q2q8uxjznmurg363dvd98xjg54mrr7z6mw9t825",
+        "bc1q362njxy39gnwrvj7zytn84ax39fwnhvk7n2999",
+        "bc1q3ael5my37nklgnqcrkwmnndfx9qdnp67j0739c",
+        "bc1q49ax787wv0mnn8wjgp3sx772qz7eun822rkv5k",
+        "bc1q4namcagg5wljs0u20z6h2sqgsq4q5lts8rt2rr",
+        "bc1q5zd0cwzd09k9r8xfk68sn5ytqp8f5aae80yfsm",
+        "bc1q68uswkjvu7nj7mhrvfzkx7cm6u5s9puvpm5dc2",
+        "bc1q6w463k7mhsgguwgqtcratm4vm42rncwhvvkeck",
+        "bc1q7hhdygx05kyfyzjku2u7lywvx5pgyng6a0nefp",
+        "bc1q7xfqqw9htr88t7vafg80p4qrlpjfyaps452x5g",
+        "bc1q8pw85s83mdx2f3rfu64mmfd9wexqu2y856arwp",
+        "bc1q8q7z3kt37z6jalv5ujung5lem6pzlk9r3kt66k",
+        "bc1q9ua9ypl4dhj0zut5kzasj5c2kxclhh8v2k9djd",
+        "bc1q9ws2gcq7uumm4mk3l9xezwve7w5tmcs5js5cup",
+        "bc1qa2xr7dmz5lztplp9yfp7k382nf4ma8gwrl7zgg",
+        "bc1qakycg2zp8hydg95lc9cheumpa9yfpdeyrqqh5f",
+        "bc1qau9pmgc8l6rxpdwwap3fd6zprh5yp9mpe9jl0h",
+        "bc1qavwamr74qlzj8txy6jaxqnpym9062h090x6kz4",
+        "bc1qdpazd6smrkq5hmw6lupq98za2fqtgmq3azv3av",
+        "bc1qe8wclszdtshkjk7gph57crc72vpp9rylujgwa5",
+        "bc1qe9lz50jq0a5pmtry0h3ekng3kjdg09vejg7355",
+        "bc1qedvcgh32dud85yt7fu6s7qavthlh38gtwa7rhx",
+        "bc1qgffxa65gr579tsz55n87pal2a777ygzg69d2yz",
+        "bc1qh33xtpjqhgysq5xlmjzkm28uewj08885n95drr",
+        "bc1qh3lw22uqwrywr8lpun20q2ma528a4yqmgf3uqp",
+        "bc1qhvzl5w99m458nm7sc6hwf5qfhxndw28sgtatk8",
+        "bc1ql526s72gycmvq7hek6j3tuwwmcpv4rgs0auxu7",
+        "bc1ql7rnd70aejdxt3f9fzdlfazjlc9hvdmut8ad8s",
+        "bc1qlfpg2xn39u580cmwq6rymt8jdhcmj8520jhgh0",
+        "bc1qllmlvy5u038yvwywu803p53g8udcm8w7k4qxu9",
+        "bc1qnykkrlk67f9kdqvzyw2ndu3xmef5z2e52886yl",
+        "bc1qrc2gchg2fmxua5u7twu4luv5p9twmny4jjmg9x",
+        "bc1qrskwdw9unhlkt87ltcqq2d5pn9s6w2f35gz3z6",
+        "bc1qtdupwe722vcc5e0vh94cgwfs0ep4gzwyfsf75q",
+        "bc1qte9ret332gwrk6e7vqc87d807npzvdj5savg4h",
+        "bc1qtrrfhr0f3ufsrjxfv8a7p3yuqj0spe4cm6vaws",
+        "bc1qtsl3ufenrv3zgrgm9z8xarcx22x8mfztuartyn",
+        "bc1qtywfzxx6snut2mdrum8dyr5nnd5qhqd29wmvqt",
+        "bc1qu5vngdtcx8nc9d68pq8nv7pzcjrswsy87s66gk",
+        "bc1qup656lpfqfckhl580kwf62thmn5azmj2pal0sz",
+        "bc1qv4krhj2qmpd9qz9xj9nhvj99fq8s9xsw05d485",
+        "bc1qw8evftpgc8wsmkemd8yl5fg2husza5z802xaym",
+        "bc1qwz0l2ceddckwdy5rh6zyrm3x4ha6gn5f2da5zg"
+      ],
+      "aliases": [
+        "Wan Jack",
+        "Wang Jack",
+        "Wong Jack",
+        "Trafficcash",
+        "Trafficcarb",
+        "Wilson William"
+      ],
+      "chains": [
+        "bitcoin",
+        "ethereum",
+        "litecoin",
+        "tron"
+      ],
+      "comments": [],
+      "entity_designation_date": "2024-05-28",
+      "entity_id": "43421",
+      "entity_name": "Wang Yunhe",
+      "party_type": "Individual",
+      "programs": [
+        "CYBER2"
+      ],
+      "related_entities": []
+    },
+    {
+      "address_count": 1,
+      "addresses": [
+        "0x9c2bc757b66f24d60f016b6237f8cdd414a879fa"
+      ],
+      "aliases": [
+        "Kastor"
+      ],
+      "chains": [
+        "ethereum"
+      ],
+      "comments": [],
+      "entity_designation_date": "2023-09-26",
+      "entity_id": "44029",
+      "entity_name": "Jimenez Castro Mario Alberto",
+      "party_type": "Individual",
+      "programs": [
+        "ILLICIT-DRUGS-EO14059"
+      ],
+      "related_entities": []
+    },
+    {
+      "address_count": 2,
+      "addresses": [
+        "1JHdQHkBZiim1cb4hyUh2PbzEbbg6z2TrF",
+        "bc1qq7p0es3dv5hcynjjf40f2xjjr6qp5py47d2f6n847vduuq9gvnyq7y9ecd"
+      ],
+      "aliases": [
+        "Sinbad.io"
+      ],
+      "chains": [
+        "bitcoin"
+      ],
+      "comments": [],
+      "entity_designation_date": "2023-11-29",
+      "entity_id": "44437",
+      "entity_name": "Sinbad",
+      "party_type": "Entity",
+      "programs": [
+        "CYBER2",
+        "DPRK3"
+      ],
+      "related_entities": []
+    },
+    {
+      "address_count": 1,
+      "addresses": [
+        "TVacWx7F5wgMgn49L5frDf9KLgdYy8nPHL"
+      ],
+      "aliases": [],
+      "chains": [
+        "tron"
+      ],
+      "comments": [],
+      "entity_designation_date": "2023-07-31",
+      "entity_id": "44445",
+      "entity_name": "Shafiu Ali",
+      "party_type": "Individual",
+      "programs": [
+        "SDGT"
+      ],
+      "related_entities": [
+        {
+          "direction": "outgoing",
+          "entity_id": "18647",
+          "entity_name": "ISIL Khorasan",
+          "former": false,
+          "relation_type": "Providing support to"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "44451",
+          "entity_name": "Panda Maldives Pvt Ltd",
+          "former": false,
+          "relation_type": "Owned or Controlled By"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "44456",
+          "entity_name": "Al Athmaar",
+          "former": false,
+          "relation_type": "Owned or Controlled By"
+        }
+      ]
+    },
+    {
+      "address_count": 8,
+      "addresses": [
+        "0x43fa21d92141BA9db43052492E0DeEE5aa5f0A93",
+        "0x5a7a51bfb49f190e5a6060a5bc6052ac14a3b59f",
+        "0x5f48c2a71b2cc96e3f0ccae4e39318ff0dc375b2",
+        "0x6be0ae71e6c41f2f9d0d1a3b8d0f75e6f6a0b46e",
+        "0x797d7ae72ebddcdea2a346c1834e04d1f8df102b",
+        "0x931546D9e66836AbF687d2bc64B30407bAc8C568",
+        "0xdcbEfFBECcE100cCE9E4b153C4e15cB885643193",
+        "0xed6e0a7e4ac94d976eebfb82ccf777a3c6bad921"
+      ],
+      "aliases": [
+        "Roma",
+        "Poma"
+      ],
+      "chains": [
+        "ethereum"
+      ],
+      "comments": [],
+      "entity_designation_date": "2023-08-23",
+      "entity_id": "44718",
+      "entity_name": "Semenov Roman",
+      "party_type": "Individual",
+      "programs": [
+        "DPRK3"
+      ],
+      "related_entities": []
+    },
+    {
+      "address_count": 3,
+      "addresses": [
+        "1Ljk8RNNabkZ9bfDYQBn98XfFozJhTjqcZ",
+        "3685sEusmTwZBiKJ4cgV73EAhpVD1nbgbe",
+        "39p8qWp1bkBNhi4vPpFTetKPtH7goqNDZf"
+      ],
+      "aliases": [
+        "Zhdanova Yekaterina"
+      ],
+      "chains": [
+        "bitcoin"
+      ],
+      "comments": [],
+      "entity_designation_date": "2023-11-03",
+      "entity_id": "45188",
+      "entity_name": "Zhdanova Ekaterina Valeryevna",
+      "party_type": "Individual",
+      "programs": [
+        "RUSSIA-EO14024"
+      ],
+      "related_entities": []
+    },
+    {
+      "address_count": 2,
+      "addresses": [
+        "TEFph7dZoUN5233cGEzF6XFwRpjPF8fQDS",
+        "TMGLqRQ4twjW8wJhVH1mQR7nUThpGHUsN3"
+      ],
+      "aliases": [
+        "Gambachidze Ilya Andreievitch"
+      ],
+      "chains": [
+        "tron"
+      ],
+      "comments": [],
+      "entity_designation_date": "2024-03-20",
+      "entity_id": "45213",
+      "entity_name": "Gambashidze Ilya Andreevich",
+      "party_type": "Individual",
+      "programs": [
+        "RUSSIA-EO14024"
+      ],
+      "related_entities": [
+        {
+          "direction": "outgoing",
+          "entity_id": "45230",
+          "entity_name": "Social Design Agency",
+          "former": false,
+          "relation_type": "Leader or official of"
+        }
+      ]
+    },
+    {
+      "address_count": 3,
+      "addresses": [
+        "0x530a64c0ce595026a4a556b703644228179e2d57",
+        "3B7S6zrgxQVQUHTU8wstM23tB9afE7ojuX",
+        "TEAqwfMhXLaomXhZ8KeMhx3njGmQEDnsUR"
+      ],
+      "aliases": [
+        "Shen Mike"
+      ],
+      "chains": [
+        "bitcoin",
+        "ethereum",
+        "tron"
+      ],
+      "comments": [],
+      "entity_designation_date": "2023-10-03",
+      "entity_id": "45312",
+      "entity_name": "Shen Xingbiao",
+      "party_type": "Individual",
+      "programs": [
+        "ILLICIT-DRUGS-EO14059"
+      ],
+      "related_entities": []
+    },
+    {
+      "address_count": 2,
+      "addresses": [
+        "0x983a81ca6FB1e441266D2FbcB7D8E530AC2E05A2",
+        "bc1qardcxz845jw83vgfvcmewhuxa0ag9gchjwmcfd"
+      ],
+      "aliases": [],
+      "chains": [
+        "bitcoin",
+        "ethereum"
+      ],
+      "comments": [],
+      "entity_designation_date": "2023-10-03",
+      "entity_id": "45314",
+      "entity_name": "Valerian Labs, Inc.",
+      "party_type": "Entity",
+      "programs": [
+        "ILLICIT-DRUGS-EO14059"
+      ],
+      "related_entities": []
+    },
+    {
+      "address_count": 2,
+      "addresses": [
+        "3NNcbBcMZokPB2JC2dxYuZrpgcetvyGeJn",
+        "TMStbg5fgb4uTV7fK1gEYF9hKAzP3siPsG"
+      ],
+      "aliases": [],
+      "chains": [
+        "bitcoin",
+        "tron"
+      ],
+      "comments": [],
+      "entity_designation_date": "2023-10-03",
+      "entity_id": "45349",
+      "entity_name": "Wang Jiantong",
+      "party_type": "Individual",
+      "programs": [
+        "ILLICIT-DRUGS-EO14059"
+      ],
+      "related_entities": []
+    },
+    {
+      "address_count": 3,
+      "addresses": [
+        "38TftW1heYPqvKbiAhT4ttNBqkUPpooXad",
+        "TTKnV2S1295UrPr7N67Tp9ykNL7xX2Z4Uj",
+        "bc1qkfqh5p2qsakseg5gnwen6zh5xf3elmku2xaup29mw3l0wnncy3es880dss"
+      ],
+      "aliases": [],
+      "chains": [
+        "bitcoin",
+        "tron"
+      ],
+      "comments": [],
+      "entity_designation_date": "2023-10-03",
+      "entity_id": "45350",
+      "entity_name": "Xia Fengbing",
+      "party_type": "Individual",
+      "programs": [
+        "ILLICIT-DRUGS-EO14059"
+      ],
+      "related_entities": []
+    },
+    {
+      "address_count": 3,
+      "addresses": [
+        "0x961c5be54a2ffc17cf4cb021d863c42dacd47fc1",
+        "3NU9zkD8CCVGVmYnNNSN7PbU9sSFQBm5UV",
+        "TRBACioxdrdsYEZHvJWiUDZcMdBPpEe5Ub"
+      ],
+      "aliases": [],
+      "chains": [
+        "bitcoin",
+        "ethereum",
+        "tron"
+      ],
+      "comments": [],
+      "entity_designation_date": "2023-10-03",
+      "entity_id": "45391",
+      "entity_name": "Zhang Wei",
+      "party_type": "Individual",
+      "programs": [
+        "ILLICIT-DRUGS-EO14059"
+      ],
+      "related_entities": [
+        {
+          "direction": "outgoing",
+          "entity_id": "45381",
+          "entity_name": "Hebei Crovell Biotech Co., LTD.",
+          "former": false,
+          "relation_type": "Leader or official of"
+        }
+      ]
+    },
+    {
+      "address_count": 4,
+      "addresses": [
+        "0xfac583c0cf07ea434052c49115a4682172ab6b4f",
+        "1MLPqwaFFUBZePTjpR3nxRoK19Cv9mPCc7",
+        "3HePkztPU6UsdENxnyQHFrdZA6eVKeMtvz",
+        "TUCsTq7TofTCJRRoHk6RvhMoS2mJLm5Yzq"
+      ],
+      "aliases": [],
+      "chains": [
+        "bitcoin",
+        "ethereum"
+      ],
+      "comments": [],
+      "entity_designation_date": "2023-10-03",
+      "entity_id": "45404",
+      "entity_name": "Wang Mingming",
+      "party_type": "Individual",
+      "programs": [
+        "ILLICIT-DRUGS-EO14059"
+      ],
+      "related_entities": [
+        {
+          "direction": "outgoing",
+          "entity_id": "45380",
+          "entity_name": "Hebei Guanlang Biotechnology Co., LTD.",
+          "former": false,
+          "relation_type": "Leader or official of"
+        }
+      ]
+    },
+    {
+      "address_count": 1,
+      "addresses": [
+        "19D1iGzDr7FyAdiy3ZZdxMd6ttHj1kj6WW"
+      ],
+      "aliases": [
+        "Buy Cash"
+      ],
+      "chains": [
+        "bitcoin"
+      ],
+      "comments": [],
+      "entity_designation_date": "2023-10-18",
+      "entity_id": "45678",
+      "entity_name": "Buy Cash Money and Money Transfer Company",
+      "party_type": "Entity",
+      "programs": [
+        "SDGT"
+      ],
+      "related_entities": [
+        {
+          "direction": "incoming",
+          "entity_id": "45680",
+          "entity_name": "Alaqad Ahmed M. M.",
+          "former": false,
+          "relation_type": "Providing support to"
+        },
+        {
+          "direction": "outgoing",
+          "entity_id": "4695",
+          "entity_name": "HAMAS",
+          "former": false,
+          "relation_type": "Providing support to"
+        }
+      ]
+    },
+    {
+      "address_count": 8,
+      "addresses": [
+        "0x175d44451403Edf28469dF03A9280c1197ADb92c",
+        "0x21B8d56BDA776bbE68655A16895afd96F5534feD",
+        "0xE950DC316b836e4EeFb8308bf32Bf7C72a1358FF",
+        "3Q8H2ZWMtc4R1M3mkmhnTjCoYKTeCFigDP",
+        "TGJVc32ig2u8tQsYMLE7KXHT5NDQroaVNU",
+        "TH96tFMn8KGiYSLiwcV3E2UiaJc8jmcbz3",
+        "TTgcTTNbNuFdbrhvbjMZVrdU5KALyzDaPw",
+        "TXEsK1sEsKjZ1xtHitnyAAoqw3WLdYdRNW"
+      ],
+      "aliases": [
+        "gnnanow",
+        "gazaalan",
+        "gazaalannet"
+      ],
+      "chains": [
+        "bitcoin",
+        "ethereum",
+        "tron"
+      ],
+      "comments": [],
+      "entity_designation_date": "2024-03-27",
+      "entity_id": "47635",
+      "entity_name": "Gaza Now",
+      "party_type": "Entity",
+      "programs": [
+        "SDGT"
+      ],
+      "related_entities": [
+        {
+          "direction": "outgoing",
+          "entity_id": "4695",
+          "entity_name": "HAMAS",
+          "former": false,
+          "relation_type": "Providing support to"
+        },
+        {
+          "direction": "outgoing",
+          "entity_id": "48184",
+          "entity_name": "Ayash Mustafa",
+          "former": false,
+          "relation_type": "Owned or Controlled By"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "48184",
+          "entity_name": "Ayash Mustafa",
+          "former": false,
+          "relation_type": "Owns, controls, or operates"
+        }
+      ]
+    },
+    {
+      "address_count": 8,
+      "addresses": [
+        "TC4VsFHJdZ66BdwobZxkudVZBVmQZgCP65",
+        "TDprk9jeYPVm6khkBp1u7fwuyJcEJFrPWD",
+        "TDwN1Eq62bqvVhfGAjdRRJjE46jsi5KNMV",
+        "TGUPpmW2bAnMCLe5ih2CFisfCHk4gTFDsx",
+        "TM6Kix9wH8cYQ4rLpFifsQ4ddH3rPX3f8p",
+        "TQ5mpZPbQMSq2s1vSM3RJgiB1AsTsiTpFZ",
+        "TVn4q7L4fKEPbygi7UHq1CKfZxtbeuMV5q",
+        "TXEaKf4rT3rMoD3Vuqnuhwr6vLq6BL5t33"
+      ],
+      "aliases": [
+        "Ansar Allah",
+        "Ansarullah",
+        "Partisans of God",
+        "Supporters of God",
+        "Houthi group"
+      ],
+      "chains": [
+        "tron"
+      ],
+      "comments": [],
+      "entity_designation_date": "2024-02-16",
+      "entity_id": "47664",
+      "entity_name": "Ansarallah",
+      "party_type": "Entity",
+      "programs": [
+        "SDGT",
+        "FTO"
+      ],
+      "related_entities": [
+        {
+          "direction": "incoming",
+          "entity_id": "49358",
+          "entity_name": "Al-Wazir Ali Abd-Al-Wahhab Muhammad",
+          "former": false,
+          "relation_type": "Acting for or on behalf of"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "49359",
+          "entity_name": "International Smart Digital Interface Limited Liability Company",
+          "former": false,
+          "relation_type": "Providing support to"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "49365",
+          "entity_name": "Guangzhou Tasneem Trading Company Limited",
+          "former": false,
+          "relation_type": "Providing support to"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "49369",
+          "entity_name": "Ningbo Beilun Saige Machine Co., Ltd.",
+          "former": false,
+          "relation_type": "Providing support to"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "49371",
+          "entity_name": "Dongguan Yuze Machining Tools Company Limited",
+          "former": false,
+          "relation_type": "Providing support to"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "49924",
+          "entity_name": "Shenzhen Rion Technology Co., Ltd.",
+          "former": false,
+          "relation_type": "Providing support to"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "50079",
+          "entity_name": "al-Kinai Maher Yahya Muhammad Mutahar",
+          "former": false,
+          "relation_type": "Providing support to"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "50080",
+          "entity_name": "Yemen Telecommunication Asset Company for Information Technology",
+          "former": false,
+          "relation_type": "Providing support to"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "50081",
+          "entity_name": "Al-Shahari United Corporation Ltd",
+          "former": false,
+          "relation_type": "Providing support to"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "50621",
+          "entity_name": "Al-Kuhlani Hasan Ahmad Hasan Muhammad",
+          "former": false,
+          "relation_type": "Acting for or on behalf of"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "50623",
+          "entity_name": "Shenzhen Boyu Imports and Exports Co., Ltd.",
+          "former": false,
+          "relation_type": "Providing support to"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "50624",
+          "entity_name": "Shenzhen Jinghon Electronics Limited",
+          "former": false,
+          "relation_type": "Providing support to"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "52294",
+          "entity_name": "Safwan al-Dubai Company of Shipping and Trade",
+          "former": false,
+          "relation_type": "Providing support to"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "52297",
+          "entity_name": "Abd-al-Wadud Wail Muhammad Said",
+          "former": false,
+          "relation_type": "Acting for or on behalf of"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "52298",
+          "entity_name": "Hajj Umar Ahmad Umar Ahmad",
+          "former": false,
+          "relation_type": "Acting for or on behalf of"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "52302",
+          "entity_name": "Al-Madani Hashem Ismail Ali Ahmed",
+          "former": false,
+          "relation_type": "Acting for or on behalf of"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "52308",
+          "entity_name": "Al-Hadi Ahmad Muhammad Muhammad Hasan",
+          "former": false,
+          "relation_type": "Providing support to"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "52750",
+          "entity_name": "Yemen Kuwait Bank for Trade and Investment Y.S.C",
+          "former": false,
+          "relation_type": "Providing support to"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "52912",
+          "entity_name": "Abdulsalam Mohammad",
+          "former": false,
+          "relation_type": "Acting for or on behalf of"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "52913",
+          "entity_name": "Al-Mashat Mahdi Mohammed Hussein",
+          "former": false,
+          "relation_type": "Acting for or on behalf of"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "52914",
+          "entity_name": "Al-Houthi Mohamed Ali",
+          "former": false,
+          "relation_type": "Acting for or on behalf of"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "52915",
+          "entity_name": "Al-Hadi Ali Muhammad Muhsin Salih",
+          "former": false,
+          "relation_type": "Acting for or on behalf of"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "52916",
+          "entity_name": "Alagri Abdulmalek Abdullah Mohammed E",
+          "former": false,
+          "relation_type": "Acting for or on behalf of"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "52917",
+          "entity_name": "Gaber Khaled Hussein Saleh",
+          "former": false,
+          "relation_type": "Acting for or on behalf of"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "52918",
+          "entity_name": "Almarwani Eshaq Abdulmalek Abdullah",
+          "former": false,
+          "relation_type": "Acting for or on behalf of"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "52919",
+          "entity_name": "Al-Jabri Abdulwali Abdoh Hasan",
+          "former": false,
+          "relation_type": "Acting for or on behalf of"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "53974",
+          "entity_name": "International Bank of Yemen Y.S.C.",
+          "former": false,
+          "relation_type": "Providing support to"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "54018",
+          "entity_name": "Great Success Shipping Co",
+          "former": false,
+          "relation_type": "Providing support to"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "54032",
+          "entity_name": "Zaas Shipping & Trading Co",
+          "former": false,
+          "relation_type": "Providing support to"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "54041",
+          "entity_name": "Bagsak Shipping Inc",
+          "former": false,
+          "relation_type": "Providing support to"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "54476",
+          "entity_name": "Black Diamond Petroleum Derivatives",
+          "former": false,
+          "relation_type": "Providing support to"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "54477",
+          "entity_name": "Star Plus Yemen Trading Limited",
+          "former": false,
+          "relation_type": "Providing support to"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "54478",
+          "entity_name": "Tamco Establishment For Oil Derivatives",
+          "former": false,
+          "relation_type": "Providing support to"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "54479",
+          "entity_name": "Royal Plus Shipping Services and Commercial Agencies",
+          "former": false,
+          "relation_type": "Providing support to"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "54480",
+          "entity_name": "Yahya Al-Usaili Company for Import Limited",
+          "former": false,
+          "relation_type": "Providing support to"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "54481",
+          "entity_name": "Gasoline Aman Company for Oil Derivatives Imports",
+          "former": false,
+          "relation_type": "Providing support to"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "54482",
+          "entity_name": "Azzahra Establishment for Commerce and Agencies",
+          "former": false,
+          "relation_type": "Providing support to"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "54483",
+          "entity_name": "Abbot Trading Co., Ltd.",
+          "former": false,
+          "relation_type": "Providing support to"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "54484",
+          "entity_name": "Yemen Elaph Petroleum Derivatives Import",
+          "former": false,
+          "relation_type": "Providing support to"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "54486",
+          "entity_name": "Al-Washli Zaid",
+          "former": false,
+          "relation_type": "Acting for or on behalf of"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "54487",
+          "entity_name": "Daghsan Daghsan Ahmed",
+          "former": false,
+          "relation_type": "Providing support to"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "54488",
+          "entity_name": "Talea Ali Ahmed Daghsan",
+          "former": false,
+          "relation_type": "Providing support to"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "54489",
+          "entity_name": "Hubei Chica Industrial Co., Ltd.",
+          "former": false,
+          "relation_type": "Providing support to"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "54490",
+          "entity_name": "Shenzhen Shengnan Trading Co., Ltd.",
+          "former": false,
+          "relation_type": "Providing support to"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "54491",
+          "entity_name": "Shanxi Shutong Import and Export Trade Co. Ltd.",
+          "former": false,
+          "relation_type": "Providing support to"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "54494",
+          "entity_name": "Guangzhou Nahari Trading Co., Ltd.",
+          "former": false,
+          "relation_type": "Providing support to"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "54496",
+          "entity_name": "Al-Hammadi Trading, Shipping, and Clearance Co., Ltd.",
+          "former": false,
+          "relation_type": "Providing support to"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "54497",
+          "entity_name": "Yiwu Wan Shun Trading Company Limited",
+          "former": false,
+          "relation_type": "Providing support to"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "54498",
+          "entity_name": "Irtiqa for Development and Qualification Technical Institute",
+          "former": false,
+          "relation_type": "Providing support to"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "54499",
+          "entity_name": "Guangzhou Yakai International Freight Forwarding Co., Ltd.",
+          "former": false,
+          "relation_type": "Providing support to"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "54500",
+          "entity_name": "Al-Hammadi Nasr Hussein",
+          "former": false,
+          "relation_type": "Providing support to"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "54501",
+          "entity_name": "Al-Nahari Hisham Abdulwasea Hael Mohammed",
+          "former": false,
+          "relation_type": "Providing support to"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "54509",
+          "entity_name": "Best Way Tanker Corp",
+          "former": false,
+          "relation_type": "Providing support to"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "54510",
+          "entity_name": "Ocean Voyage LLC",
+          "former": false,
+          "relation_type": "Providing support to"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "54543",
+          "entity_name": "Atlantis M. Shipping Co",
+          "former": false,
+          "relation_type": "Providing support to"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "54642",
+          "entity_name": "Al-Sunaydar Muhammad",
+          "former": false,
+          "relation_type": "Providing support to"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "54643",
+          "entity_name": "Al-Saida Stone for Trading and Agencies",
+          "former": false,
+          "relation_type": "Providing support to"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "54644",
+          "entity_name": "Al Wazir Yahya Mohammed Mohammed",
+          "former": false,
+          "relation_type": "Providing support to"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "54645",
+          "entity_name": "Amran Cement Factory",
+          "former": false,
+          "relation_type": "Providing support to"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "54646",
+          "entity_name": "Arkan Mars Petroleum DMCC",
+          "former": false,
+          "relation_type": "Providing support to"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "54730",
+          "entity_name": "Arkan Mars Petroleum Company for Oil Products Imports",
+          "former": false,
+          "relation_type": "Providing support to"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "54731",
+          "entity_name": "Arkan Mars Petroleum FZE",
+          "former": false,
+          "relation_type": "Providing support to"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "55189",
+          "entity_name": "Al Sharafi Zaid Ali Yahya",
+          "former": false,
+          "relation_type": "Providing support to"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "55190",
+          "entity_name": "Al Faqih Saddam Ahmad Mohammad",
+          "former": false,
+          "relation_type": "Providing support to"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "55191",
+          "entity_name": "Sam Oil Company for Trade and Oil Services LTD",
+          "former": false,
+          "relation_type": "Providing support to"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "55194",
+          "entity_name": "Azal Company",
+          "former": false,
+          "relation_type": "Providing support to"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "55195",
+          "entity_name": "Al Faqih International Trade, Import, and Oil Services Limited",
+          "former": false,
+          "relation_type": "Providing support to"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "55196",
+          "entity_name": "Royal Plus Petroleum Derivatives Import",
+          "former": false,
+          "relation_type": "Providing support to"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "55282",
+          "entity_name": "Dubaysh Salih",
+          "former": false,
+          "relation_type": "Acting for or on behalf of"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "55289",
+          "entity_name": "General Holding Corporation for Real Estate Development and Investment",
+          "former": false,
+          "relation_type": "Owned or Controlled By"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "55292",
+          "entity_name": "Al-Shaer Abdullah Mesfer Saleh",
+          "former": false,
+          "relation_type": "Acting for or on behalf of"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "55293",
+          "entity_name": "Al-Suwaidi Ibrahim Mohsen",
+          "former": false,
+          "relation_type": "Acting for or on behalf of"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "55303",
+          "entity_name": "Khalil Khaled Muhammad",
+          "former": false,
+          "relation_type": "Acting for or on behalf of"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "55304",
+          "entity_name": "Yemen Armored Comprehensive Security Services and Exhibitions Organization Company Ltd",
+          "former": false,
+          "relation_type": "Owned or Controlled By"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "55342",
+          "entity_name": "Kamaran Industry and Investment Company",
+          "former": false,
+          "relation_type": "Owned or Controlled By"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "55343",
+          "entity_name": "Al-Dawla Mohammed Ahmed",
+          "former": false,
+          "relation_type": "Acting for or on behalf of"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "55382",
+          "entity_name": "TYBA SHIP MANAGEMENT DMCC",
+          "former": false,
+          "relation_type": "Providing support to"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "55383",
+          "entity_name": "MT TEVEL INCORPORATED",
+          "former": false,
+          "relation_type": "Providing support to"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "55384",
+          "entity_name": "STAR MM INC.",
+          "former": false,
+          "relation_type": "Providing support to"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "56690",
+          "entity_name": "Wadi Kabir Co. for Logistics Services",
+          "former": false,
+          "relation_type": "Providing support to"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "56691",
+          "entity_name": "Rabya For Trading FZC",
+          "former": false,
+          "relation_type": "Providing support to"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "56692",
+          "entity_name": "Al-Ridhwan Exchange and Transfer Company",
+          "former": false,
+          "relation_type": "Providing support to"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "56693",
+          "entity_name": "Barash Aviation and Cargo Company Limited",
+          "former": false,
+          "relation_type": "Providing support to"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "56694",
+          "entity_name": "Sama Airline",
+          "former": false,
+          "relation_type": "Providing support to"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "56696",
+          "entity_name": "Al Muayyad Adil Mutahhar Abdallah",
+          "former": false,
+          "relation_type": "Acting for or on behalf of"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "56698",
+          "entity_name": "Al Sharafi Oil Companies Services",
+          "former": false,
+          "relation_type": "Providing support to"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "56699",
+          "entity_name": "Al-Sharafi Zayd 'Ali Ahmed",
+          "former": false,
+          "relation_type": "Providing support to"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "56700",
+          "entity_name": "Adeema Oil FZC",
+          "former": false,
+          "relation_type": "Providing support to"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "56701",
+          "entity_name": "Baidhani Waleed Fathi Salam",
+          "former": false,
+          "relation_type": "Providing support to"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "56703",
+          "entity_name": "New Ocean Trading FZE",
+          "former": false,
+          "relation_type": "Providing support to"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "56710",
+          "entity_name": "Albarraq Shipping Co",
+          "former": false,
+          "relation_type": "Providing support to"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "56712",
+          "entity_name": "Ismail Ahmad",
+          "former": false,
+          "relation_type": "Providing support to"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "56714",
+          "entity_name": "Adriss Ahmad",
+          "former": false,
+          "relation_type": "Providing support to"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "56716",
+          "entity_name": "Bseis Ahmad",
+          "former": false,
+          "relation_type": "Providing support to"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "56717",
+          "entity_name": "Singh Ranveer",
+          "former": false,
+          "relation_type": "Providing support to"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "56719",
+          "entity_name": "Pshenichnyy Alexander Yurovich",
+          "former": false,
+          "relation_type": "Providing support to"
+        }
+      ]
+    },
+    {
+      "address_count": 1,
+      "addresses": [
+        "18gaXypKj9M23S2zT9qZfL9iPbLFM372Q5"
+      ],
+      "aliases": [],
+      "chains": [
+        "bitcoin"
+      ],
+      "comments": [],
+      "entity_designation_date": "2024-02-20",
+      "entity_id": "47680",
+      "entity_name": "Sungatov Artur Ravilevich",
+      "party_type": "Individual",
+      "programs": [
+        "CYBER2"
+      ],
+      "related_entities": []
+    },
+    {
+      "address_count": 9,
+      "addresses": [
+        "0xf3701f445b6bdafedbca97d1e477357839e4120d",
+        "15cRqR3TXS1JehBGWERuxFE8NhWZzfoeeU",
+        "1A7SKE2dQtezLktCY8peLsdAtkqxV9r1dC",
+        "32pTjxTNi7snk8sodrgfmdKao3DEn1nVJM",
+        "bc1q5jqgm7nvrhaw2rh2vk0dk8e4gg5g373g0vz07r",
+        "bc1q8ew45w2agdffrnwp6adt2gqrc9n4mkev9ns29c",
+        "bc1qagp0gy58v8hqvw4p2wsphcxg067rrppp45hexr",
+        "bc1qn6segn8km4nfdp9vueu6msfjsaxaqgun9h60n9",
+        "bc1qx9upga7f09tsetqf78wa3qrmcjar58mkwz6ng6"
+      ],
+      "aliases": [
+        "Kondratyev Ivan",
+        "Kondratev Ivan",
+        "Bassterlord",
+        "Fisheye",
+        "Editor",
+        "@AL3xL7",
+        "jackrock#3337",
+        "@bassterlord 0170742922",
+        "@sinner911",
+        "@sinner6546",
+        "@bassterlord",
+        "sin998a",
+        "investorlife1"
+      ],
+      "chains": [
+        "bitcoin",
+        "ethereum"
+      ],
+      "comments": [],
+      "entity_designation_date": "2024-02-20",
+      "entity_id": "47682",
+      "entity_name": "Kondratiev Ivan Gennadievich",
+      "party_type": "Individual",
+      "programs": [
+        "CYBER2"
+      ],
+      "related_entities": []
+    },
+    {
+      "address_count": 1,
+      "addresses": [
+        "TWBAPzpPiZarfVsY2BLXeaLhNHurn4wkWG"
+      ],
+      "aliases": [
+        "ALLOU Tawfik",
+        "AL-LAW Tawfiq"
+      ],
+      "chains": [
+        "tron"
+      ],
+      "comments": [],
+      "entity_designation_date": "2024-03-26",
+      "entity_id": "48302",
+      "entity_name": "AL-LAW Tawfiq Muhammad Sa'id",
+      "party_type": "Individual",
+      "programs": [
+        "SDGT"
+      ],
+      "related_entities": [
+        {
+          "direction": "outgoing",
+          "entity_id": "4697",
+          "entity_name": "HIZBALLAH",
+          "former": false,
+          "relation_type": "Providing support to"
+        }
+      ]
+    },
+    {
+      "address_count": 3,
+      "addresses": [
+        "0x19F8f2B0915Daa12a3f5C9CF01dF9E24D53794F7",
+        "13fhnkmpBBWXUQucJd6efWvXdEj78DKavk",
+        "TFdTr9C3BqQrzKBXqSxJfAZFTh8UwBAfSg"
+      ],
+      "aliases": [],
+      "chains": [
+        "bitcoin",
+        "ethereum",
+        "tron"
+      ],
+      "comments": [],
+      "entity_designation_date": "2024-05-01",
+      "entity_id": "48432",
+      "entity_name": "OKO DESIGN BUREAU",
+      "party_type": "Entity",
+      "programs": [
+        "RUSSIA-EO14024"
+      ],
+      "related_entities": []
+    },
+    {
+      "address_count": 1,
+      "addresses": [
+        "bc1qvhnfknw852ephxyc5hm4q520zmvf9maphetc9z"
+      ],
+      "aliases": [
+        "Khoroshev Dmitriy Yurevich",
+        "Yurievich Dmitry",
+        "Khoroshev Dmitrii Yuryevich",
+        "LockBitSupp"
+      ],
+      "chains": [
+        "bitcoin"
+      ],
+      "comments": [],
+      "entity_designation_date": "2024-05-07",
+      "entity_id": "48603",
+      "entity_name": "Khoroshev Dmitry Yuryevich",
+      "party_type": "Individual",
+      "programs": [
+        "CYBER2"
+      ],
+      "related_entities": []
+    },
+    {
+      "address_count": 1,
+      "addresses": [
+        "TLM3zA3EWycoDX4ZX4gKze7sgfbdkntTum"
+      ],
+      "aliases": [
+        "Konstruktorskoe Byuro Vostok",
+        "KB VOSTOK OOO",
+        "KB VOSTOK",
+        "VOSTOK DESIGN BUREAU"
+      ],
+      "chains": [
+        "tron"
+      ],
+      "comments": [],
+      "entity_designation_date": "2024-08-23",
+      "entity_id": "50110",
+      "entity_name": "OBSHCHESTVO S OGRANICHENNOI OTVETSTVENNOSTYU KONSTRUKTORSKOE BYURO VOSTOK",
+      "party_type": "Entity",
+      "programs": [
+        "RUSSIA-EO14024"
+      ],
+      "related_entities": []
+    },
+    {
+      "address_count": 4,
+      "addresses": [
+        "0x0931cA4D13BB4ba75D9B7132AB690265D749a5E7",
+        "13JtX4h7G5ZuNK5mFudKGq9DHLvvMFuNuz",
+        "M8yFL6SFC6TreATegTyuSYkDfDRbisdpT3",
+        "TTUDyVhhpCC1xJoPmWzdjLAzeoPwbSABdr"
+      ],
+      "aliases": [
+        "International Payment Service Provider LLC"
+      ],
+      "chains": [
+        "bitcoin",
+        "ethereum",
+        "litecoin",
+        "tron"
+      ],
+      "comments": [],
+      "entity_designation_date": "2024-09-26",
+      "entity_id": "50641",
+      "entity_name": "Cryptex",
+      "party_type": "Entity",
+      "programs": [
+        "CYBER2",
+        "RUSSIA-EO14024"
+      ],
+      "related_entities": []
+    },
+    {
+      "address_count": 1,
+      "addresses": [
+        "3NEcQKZ8RwL2eDNhmMPpZ4td9vPsQh9JwM"
+      ],
+      "aliases": [],
+      "chains": [
+        "bitcoin"
+      ],
+      "comments": [],
+      "entity_designation_date": "2025-09-03",
+      "entity_id": "50867",
+      "entity_name": "Huang Xiaojun",
+      "party_type": "Individual",
+      "programs": [
+        "ILLICIT-DRUGS-EO14059"
+      ],
+      "related_entities": []
+    },
+    {
+      "address_count": 1,
+      "addresses": [
+        "0x1999ef52700c34de7ec2b68a28aafb37db0c5ade"
+      ],
+      "aliases": [
+        "Magomedov Murat"
+      ],
+      "chains": [
+        "ethereum"
+      ],
+      "comments": [],
+      "entity_designation_date": "2024-12-04",
+      "entity_id": "52071",
+      "entity_name": "Magomedov Khadzhi Murat Dalgatovich",
+      "party_type": "Individual",
+      "programs": [
+        "RUSSIA-EO14024"
+      ],
+      "related_entities": []
+    },
+    {
+      "address_count": 1,
+      "addresses": [
+        "TDdbRFoBTEmE3qiR69Y6rKRSG1hoF65QaE"
+      ],
+      "aliases": [
+        "Elle",
+        "Chirkinyan Yelena Norayrovna"
+      ],
+      "chains": [
+        "tron"
+      ],
+      "comments": [],
+      "entity_designation_date": "2024-12-04",
+      "entity_id": "52074",
+      "entity_name": "Chirkinyan Elena",
+      "party_type": "Individual",
+      "programs": [
+        "RUSSIA-EO14024"
+      ],
+      "related_entities": [
+        {
+          "direction": "incoming",
+          "entity_id": "52078",
+          "entity_name": "TGR DWC-LLC",
+          "former": false,
+          "relation_type": "Owned or Controlled By"
+        }
+      ]
+    },
+    {
+      "address_count": 3,
+      "addresses": [
+        "1Gekw8ACSs37oXcc5XQHvoux3iKoVFtpF4",
+        "1M5N4sJ1NHb4fviLVZA5MZLKhLZqU4CPZz",
+        "bc1q4yzd2rjmshm8ucrwy6dzj5rna20j0zlf8hf8vz"
+      ],
+      "aliases": [],
+      "chains": [
+        "bitcoin"
+      ],
+      "comments": [],
+      "entity_designation_date": "2025-02-11",
+      "entity_id": "52830",
+      "entity_name": "Zservers",
+      "party_type": "Entity",
+      "programs": [
+        "CYBER3"
+      ],
+      "related_entities": [
+        {
+          "direction": "incoming",
+          "entity_id": "52832",
+          "entity_name": "Mishin Alexander Igorevich",
+          "former": false,
+          "relation_type": "Acting for or on behalf of"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "52833",
+          "entity_name": "Bolshakov Aleksandr Sergeyevich",
+          "former": false,
+          "relation_type": "Acting for or on behalf of"
+        }
+      ]
+    },
+    {
+      "address_count": 1,
+      "addresses": [
+        "3FfRvC3kSo2SxiQe5e7SSuNdegwgq8iusL"
+      ],
+      "aliases": [
+        "Mishin Aleksandr Igorvich",
+        "Pippin James",
+        "Klichko Ivan P",
+        "Triplex560",
+        "Alex560560",
+        "james1789",
+        "sasha-brn"
+      ],
+      "chains": [
+        "bitcoin"
+      ],
+      "comments": [],
+      "entity_designation_date": "2025-02-11",
+      "entity_id": "52832",
+      "entity_name": "Mishin Alexander Igorevich",
+      "party_type": "Individual",
+      "programs": [
+        "CYBER3"
+      ],
+      "related_entities": [
+        {
+          "direction": "outgoing",
+          "entity_id": "52830",
+          "entity_name": "Zservers",
+          "former": false,
+          "relation_type": "Acting for or on behalf of"
+        }
+      ]
+    },
+    {
+      "address_count": 49,
+      "addresses": [
+        "37KHumAdzFcg1fXMv36UGg91MHPqhJUv19",
+        "3EQoMXw6Xi8zNzY8tLfJbkWjV5EXsQP4Es",
+        "3FgaJMgxCfU3qqQ3Yiqv3Xw8rmLDDkByeo",
+        "3GBGnqDqdiskCmfq2Rchk1LcBoSo4P3DZQ",
+        "84AwzjeFWXNEuhj8LWinXo93AqYr6wS8ZcnaBCoGhrL7EtvBMBovdhiUSV9xLhjrPA8t64hYSaMc8bHtWXoV9129EHUjU62",
+        "86ze8c9oUftDSTxzFBhfSJYpjvw6GYkqjeEaggy3hBVL1ou2tk79DfSj5YiZ3wjDHp541tizcQ8bVCxCtVHQncuc3asa8wz",
+        "87XWTP9tBECHXCwbyMK1KENoy4GeXkRviNzmhNc5Pvo5ExZ1QXjtRRyFeXPuHf7fNiS7KzBZNJeGweJhMbFB647171y66id",
+        "88wRZuGMuC5YQvXpKpeLFHQeZWW28XtGyZCizkqeypTaRcjzNNKVrCg7PpoEeWaj5A7wwbh5M2X9ycXrfUkbeptACsG4bVn",
+        "8ANG5NBnApL94YAKRfCSaS7g2fjEi1DWVcFNTn3wQ5HpfsgtnusgxaXE24bbhXukTgF8esRnMsWaReRiqNbSBSbmRE5Nm5M",
+        "bc1q2c3vwu7wxq308lsun24rjlsh6ff0x8whx55v4q",
+        "bc1q3q2lz3cmt4u2f49ugxz5q34xrs0m2z4w2gmkp5",
+        "bc1q3tan207evu5skk2wj80ycyw242g0kdnn3hs3x0",
+        "bc1q45cxufu7x6s5v9adzm9t38k80gwawse75xffwe",
+        "bc1q4qjvgw475a39d8cpcyv5keq39jlmlrq870sn30",
+        "bc1q4sqmmyv63g6ma5cmswzap3d8k995h0str69v3t",
+        "bc1q6rzzf4erht8v7kgh5mfnwcrvzxchxt5glpsuls",
+        "bc1q6yz2q723helcd7rz7xltw5nu77vn649zczklc3",
+        "bc1q7d46dvuv56kn4mm0jz3yep6xj74kxcpydt5te4",
+        "bc1q7qsruzjsed9sy6taqz2m5rvljsmleg2xl7dz5r",
+        "bc1q8p5r6wdx7leuekulnlglapy2wlwxgukpe76mys",
+        "bc1q97eg4k2juepa3smpac4pnfjsnyws696c290cxq",
+        "bc1qa4jp7udkn2ycecz8289jfs3vpnqdwf4483d3qe",
+        "bc1qcjh0phl2yy3rxcztfthz9psuvk8trv2qe06p0k",
+        "bc1qcp6fr7gtyukympl6unr7uv78h3vprycwj455zx",
+        "bc1qdd2mumk4rxnygxyn5qhrq6pah6yjmnl3s9mef5",
+        "bc1qdzgee6h4zjwvn8lyzjxgd467zxnshelqkudh7z",
+        "bc1qec85gd576z0phflq2jm8jxlh22tckqj3yru7xs",
+        "bc1qetqqlgvlnzdh4eshz9q6twlpdtmvy5rfkn3lza",
+        "bc1qfpdycqpkl5hvxg4feuk3nhde5h8t2zd89svsg9",
+        "bc1qhe6zy9x6ar42zkec3lhkms5m7hh3svtc88qhf6",
+        "bc1qhsp4kffl5pmsae43st9jufagu6uy7lsa6mslla",
+        "bc1qj2ffj6pepc80sfqpx2k2pd3q278q72dpqv2ens",
+        "bc1qjwr3rgww7a8ut7a4x8jqh3vswcue3xvp6dm7qe",
+        "bc1qlhh94040d8nxkstf4l7720q72f2vntxxl96m4d",
+        "bc1qmwznjzlhrj3fney3elxkwdpwa72u7eq0ge76dt",
+        "bc1qmzmx8res2fgzd2wttyvf2ajqqqtcnxxrgkqc2t",
+        "bc1qptrvdk8uv8shd734tyhyzatrvmlq9l0v6r0dc2",
+        "bc1qr2tgu4almsw9ajqfwz93qw0xc8w2g72xpyzqvn",
+        "bc1qr4fd3glpnthkefcylhnxk4gp47jsd0523ue7qj",
+        "bc1qtnr3t28ltzgsuvr9j6ruqaat6fz773mm8wr02l",
+        "bc1qtrh9z4ls2s2mflyhc5y0mtxt0y30n87c97z4qp",
+        "bc1qu3e9sq8cem759umc3pywlsly3rr2qvjlxfnn9l",
+        "bc1qvxlwpgcw260sc97a0u6dm0cjxv027clhd67fvx",
+        "bc1qwtswqzvaxl6lyw3keqqzwt8z937psta3wg9sjy",
+        "bc1qwyye7frjufeth0pecvaf3hz67lakt028dezv3p",
+        "bc1qxp3sxw4q2rw3u9pd2k7udhp4eagc77jqcezv4q",
+        "bc1qyqvyupkpl6tm60zdecef925y220ssjuagpxsm0",
+        "bc1qzcg8y0utezp7zkp2cmqppd3x80l4gpqzew25wy",
+        "bc1qzqqdvukupr0qr5uckn2zjn40mkflnxu8fuuqdp"
+      ],
+      "aliases": [
+        "Parsa Behrouz",
+        "Paeinshahri Behrouz"
+      ],
+      "chains": [
+        "bitcoin",
+        "monero"
+      ],
+      "comments": [],
+      "entity_designation_date": "2025-03-04",
+      "entity_id": "53033",
+      "entity_name": "Parsarad Behrouz",
+      "party_type": "Individual",
+      "programs": [
+        "ILLICIT-DRUGS-EO14059"
+      ],
+      "related_entities": []
+    },
+    {
+      "address_count": 2,
+      "addresses": [
+        "0xd5ED34b52AC4ab84d8FA8A231a3218bbF01Ed510",
+        "TNmRfnSUXZoWWzxcDDbf95eGQYXt1mJDt8"
+      ],
+      "aliases": [
+        "Funnull",
+        "Fang Neng CDN",
+        "Funnull LLC",
+        "Funnull Inc",
+        "Funnull CDN"
+      ],
+      "chains": [
+        "ethereum",
+        "tron"
+      ],
+      "comments": [],
+      "entity_designation_date": "2025-05-29",
+      "entity_id": "53953",
+      "entity_name": "Funnull Technology Inc",
+      "party_type": "Entity",
+      "programs": [
+        "CYBER3"
+      ],
+      "related_entities": [
+        {
+          "direction": "incoming",
+          "entity_id": "53954",
+          "entity_name": "Liu Lizhi",
+          "former": false,
+          "relation_type": "Acting for or on behalf of"
+        }
+      ]
+    },
+    {
+      "address_count": 1,
+      "addresses": [
+        "18dLDAWi8LmrHbEq3QzDJb9SLxCf4uimXB"
+      ],
+      "aliases": [
+        "Yalishanda",
+        "podzemniy1",
+        "Ohyeahhellno"
+      ],
+      "chains": [
+        "bitcoin"
+      ],
+      "comments": [],
+      "entity_designation_date": "2025-11-19",
+      "entity_id": "53994",
+      "entity_name": "Volosovik Aleksandr Aleksandrovich",
+      "party_type": "Individual",
+      "programs": [
+        "CAATSA - RUSSIA",
+        "CYBER4"
+      ],
+      "related_entities": []
+    },
+    {
+      "address_count": 1,
+      "addresses": [
+        "TU4tDFRvcKhAZ1jdihojmBWZqvJhQCnJ4F"
+      ],
+      "aliases": [],
+      "chains": [
+        "tron"
+      ],
+      "comments": [],
+      "entity_designation_date": "2025-07-01",
+      "entity_id": "54566",
+      "entity_name": "Aeza Group LLC",
+      "party_type": "Entity",
+      "programs": [
+        "CYBER4",
+        "CAATSA - RUSSIA"
+      ],
+      "related_entities": [
+        {
+          "direction": "incoming",
+          "entity_id": "54562",
+          "entity_name": "Penzev Arsenii Aleksandrovich",
+          "former": false,
+          "relation_type": "Leader or official of"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "54563",
+          "entity_name": "Bozoyan Yurii Meruzhanovich",
+          "former": false,
+          "relation_type": "Leader or official of"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "54564",
+          "entity_name": "Knyazev Igor Anatolyevich",
+          "former": false,
+          "relation_type": "Leader or official of"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "54565",
+          "entity_name": "Gast Vladimir Vyacheslavovich",
+          "former": false,
+          "relation_type": "Leader or official of"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "54567",
+          "entity_name": "Aeza International, Ltd.",
+          "former": false,
+          "relation_type": "Owned or Controlled By"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "54568",
+          "entity_name": "Aeza Logistic LLC",
+          "former": false,
+          "relation_type": "Owned or Controlled By"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "54569",
+          "entity_name": "Cloud Solutions LLC",
+          "former": false,
+          "relation_type": "Owned or Controlled By"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "56267",
+          "entity_name": "Makarov Maksim Vladimirovich",
+          "former": false,
+          "relation_type": "Leader or official of"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "56397",
+          "entity_name": "Zakirov Ilya Vladislavovich",
+          "former": false,
+          "relation_type": "Providing support to"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "56399",
+          "entity_name": "Datavice MCHJ",
+          "former": false,
+          "relation_type": "Owned or Controlled By"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "56402",
+          "entity_name": "Smart Digital Ideas DOO",
+          "former": false,
+          "relation_type": "Providing support to"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "56404",
+          "entity_name": "Hypercore Ltd",
+          "former": false,
+          "relation_type": "Owned or Controlled By"
+        }
+      ]
+    },
+    {
+      "address_count": 7,
+      "addresses": [
+        "TAYhjpL8pPs8T84FSM329nffQpc6jD8GBM",
+        "TC8axQvzJEVR3NKN6mZnJtGy7537GEmh38",
+        "TEcuHDQthTmULe8fFLUccBPpjfXaTmJuuD",
+        "TGckaiamj5NzaYx6Qp6Zu7kahuHArzUo99",
+        "TL1k1U6SHohxBqb68kCodxHc9y2LXoDSep",
+        "TMuCgBejD5RsNANZdjGtaM3YyKGNgDoy7N",
+        "TNZxGWCwvsHr6JxQxzoeDXV597Yf7Zb7nV"
+      ],
+      "aliases": [
+        "Obshchestvo S Ogranichennoi Otvetstvennostyu Grineks"
+      ],
+      "chains": [
+        "tron"
+      ],
+      "comments": [],
+      "entity_designation_date": "2025-08-14",
+      "entity_id": "55045",
+      "entity_name": "Grinex",
+      "party_type": "Entity",
+      "programs": [
+        "CYBER4"
+      ],
+      "related_entities": [
+        {
+          "direction": "outgoing",
+          "entity_id": "36025",
+          "entity_name": "GARANTEX EUROPE OU",
+          "former": false,
+          "relation_type": "Acting for or on behalf of"
+        }
+      ]
+    },
+    {
+      "address_count": 2,
+      "addresses": [
+        "0x12de548F79a50D2bd05481C8515C1eF5183666a9",
+        "TCFD8N3vM5b4Gr5f1kkajQsodRVNyyAq1d"
+      ],
+      "aliases": [
+        "Obshchestvo S Ogranichennoi Otvetstvennostyu Old Vektor"
+      ],
+      "chains": [
+        "ethereum",
+        "tron"
+      ],
+      "comments": [],
+      "entity_designation_date": "2025-08-14",
+      "entity_id": "55046",
+      "entity_name": "Old Vector LLC",
+      "party_type": "Entity",
+      "programs": [
+        "CYBER4"
+      ],
+      "related_entities": [
+        {
+          "direction": "outgoing",
+          "entity_id": "54628",
+          "entity_name": "A7 Limited Liability Company",
+          "former": false,
+          "relation_type": "Providing support to"
+        }
+      ]
+    },
+    {
+      "address_count": 1,
+      "addresses": [
+        "1HmqvgSXUVES1jn4TQPzk9dxo1NE8wim2T"
+      ],
+      "aliases": [],
+      "chains": [
+        "bitcoin"
+      ],
+      "comments": [],
+      "entity_designation_date": "2025-08-27",
+      "entity_id": "55065",
+      "entity_name": "Andreyev Vitaliy Sergeyevich",
+      "party_type": "Individual",
+      "programs": [
+        "DPRK2"
+      ],
+      "related_entities": [
+        {
+          "direction": "outgoing",
+          "entity_id": "43379",
+          "entity_name": "Chinyong Information Technology Cooperation Company",
+          "former": false,
+          "relation_type": "Providing support to"
+        }
+      ]
+    },
+    {
+      "address_count": 1,
+      "addresses": [
+        "TDFtJtyLPgN3oWUoHh23oJox3T5V5nR11K"
+      ],
+      "aliases": [
+        "Sharma Rakesh",
+        "Acosta Jonathan"
+      ],
+      "chains": [
+        "tron"
+      ],
+      "comments": [],
+      "entity_designation_date": "2025-09-24",
+      "entity_id": "55447",
+      "entity_name": "Sayyed Sadiq Abbas Habib",
+      "party_type": "Individual",
+      "programs": [
+        "ILLICIT-DRUGS-EO14059"
+      ],
+      "related_entities": []
+    },
+    {
+      "address_count": 2,
+      "addresses": [
+        "0xdb2720ebad55399117ddb4c4a4afd9a4ccada8fe",
+        "TSxAAo67VTDgKT537EVXxdogkJtk9c6ojz"
+      ],
+      "aliases": [
+        "DERAKHSHAN Alireza Mohammad Javad"
+      ],
+      "chains": [
+        "ethereum",
+        "tron"
+      ],
+      "comments": [],
+      "entity_designation_date": "2025-09-16",
+      "entity_id": "55484",
+      "entity_name": "DERAKHSHAN Alireza",
+      "party_type": "Individual",
+      "programs": [
+        "IFSR",
+        "SDGT"
+      ],
+      "related_entities": [
+        {
+          "direction": "outgoing",
+          "entity_id": "10465",
+          "entity_name": "ISLAMIC REVOLUTIONARY GUARD CORPS (IRGC)-QODS FORCE",
+          "former": false,
+          "relation_type": "Providing support to"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "55449",
+          "entity_name": "EVEREST INVESTMENT L.L.C",
+          "former": false,
+          "relation_type": "Providing support to"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "55453",
+          "entity_name": "ALPA HONG KONG LIMITED",
+          "former": false,
+          "relation_type": "Owned or Controlled By"
+        }
+      ]
+    },
+    {
+      "address_count": 5,
+      "addresses": [
+        "0x532b77b33a040587e9fd1800088225f99b8b0e8a",
+        "0xe3d35f68383732649669aa990832e017340dbca5",
+        "TQ5H49Wz3K57zNHmuXVp6uLzFwitxviABs",
+        "TRakpsE1mZjCUMNPyozR4BW2ZtJsF7ZWFN",
+        "TYDUutYN4YLKUPeT7TG27Yyqw6kNVLq9QZ"
+      ],
+      "aliases": [],
+      "chains": [
+        "ethereum",
+        "tron"
+      ],
+      "comments": [],
+      "entity_designation_date": "2025-09-16",
+      "entity_id": "55502",
+      "entity_name": "ALIVAND Arash Estaki",
+      "party_type": "Individual",
+      "programs": [
+        "IFSR",
+        "SDGT"
+      ],
+      "related_entities": [
+        {
+          "direction": "outgoing",
+          "entity_id": "10465",
+          "entity_name": "ISLAMIC REVOLUTIONARY GUARD CORPS (IRGC)-QODS FORCE",
+          "former": false,
+          "relation_type": "Providing support to"
+        }
+      ]
+    },
+    {
+      "address_count": 29,
+      "addresses": [
+        "35irs2AU6pVgenYbWvMRz22avDBLC9XMkd",
+        "36ia8qAE1k1PKQePdXENCm1YKLXxZyVnnc",
+        "374RguZDMNW5Zh5ouW3KhKDcrerKusmsuk",
+        "386sPhHBbLidzPnoxUH74jiiYkHYtobefQ",
+        "39HJB4x6W5QuKFEuV1tfcfNveLRJTzcC12",
+        "3CuqLrZWn5oCe6DRScdRwiFv8txcahrsG3",
+        "3D44E2Z3PcLa868GeBNiP5E2GPTfVLULUJ",
+        "3EynPFpoGTPxU9m5bPaEDEUxUanzh7vgQP",
+        "3FoD1f6Tfnq3s8MYHgJqFPWv9cUrtUdBSv",
+        "3L1PSCgfPKJAfQCZcoKfbvWf1fBmWM1Bbs",
+        "3MKXKqPXf6VxTLkVSXuDKzaTiZZaz5AmiK",
+        "3MNWiGeoKAhtTrbJuUXpvSRYJSNvmyJSWE",
+        "bc1q2we5eqjj8je6lz9xwjattpc3pn4jejc5h0s70f",
+        "bc1q66y45cq78ke25kz7rpe94l84avt7zetglzeeqg",
+        "bc1q6qze6uj6jncgnva4eghxn3tr4pm2frh77ad3k9",
+        "bc1q7des766x6c0zkycz6dz6rfv066n3fcg4kggtrt",
+        "bc1q9kja7t2zxz0ze4lcgxf0l07pygpc69ws528lj9",
+        "bc1qcx8vxxrld2s7qvz64qp75s3508rkzaxj65l60q",
+        "bc1qea942uw640l7nvtf3vplv6jd6wvuy06c58cd4k",
+        "bc1qeaxuj8vamvnxqveleaqgmae33x904xuzj836p3",
+        "bc1qeth6n6ryxexvkx34wnx3nuynun4474h3j0gkhw",
+        "bc1qlwtksgusw8pp3k3a39mkmwvswujhhgn0ulp3uj",
+        "bc1qnq3pzsw3elkecrw8pqrz70r7zuse6cwyxa6dhc",
+        "bc1qnujzvts45qka3cr2eqqw8ur3q6g6s0ze2wlk5m",
+        "bc1qu4p4eynzu8vwwcv0yxq74gth00exjyech05uf0",
+        "bc1qu8mcqffx3jpdwnap88h85u5l5l0xq97438tz2x",
+        "bc1qw0pswznckx7s6tjmd2f5hrx4q6kc5nyrdxku50",
+        "bc1qw4fxztd5u3sl7vrcqwk2a8v5zh5dllvckx3tlt",
+        "bc1qw75cxmxz4e2v265mue9wmqgq2m0qdyr25l2ufl"
+      ],
+      "aliases": [],
+      "chains": [
+        "bitcoin"
+      ],
+      "comments": [],
+      "entity_designation_date": "2025-10-14",
+      "entity_id": "55505",
+      "entity_name": "Chen Zhi",
+      "party_type": "Individual",
+      "programs": [
+        "TCO"
+      ],
+      "related_entities": [
+        {
+          "direction": "outgoing",
+          "entity_id": "53054",
+          "entity_name": "Prince Group Transnational Criminal Organization",
+          "former": false,
+          "relation_type": "Acting for or on behalf of"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "54750",
+          "entity_name": "Prince Holding Group",
+          "former": false,
+          "relation_type": "Acting for or on behalf of"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "55464",
+          "entity_name": "Southern Heritage Limited",
+          "former": false,
+          "relation_type": "Owned or Controlled By"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "55465",
+          "entity_name": "Auspicious Tycoon Limited",
+          "former": false,
+          "relation_type": "Owned or Controlled By"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "55466",
+          "entity_name": "Delightful Thrive Limited",
+          "former": false,
+          "relation_type": "Owned or Controlled By"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "55467",
+          "entity_name": "Even Sincerity Limited",
+          "former": false,
+          "relation_type": "Owned or Controlled By"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "55468",
+          "entity_name": "Fulam Investment Limited",
+          "former": false,
+          "relation_type": "Owned or Controlled By"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "55469",
+          "entity_name": "Giant Victory Holdings Limited",
+          "former": false,
+          "relation_type": "Owned or Controlled By"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "55470",
+          "entity_name": "Golden Ascend International Limited",
+          "former": false,
+          "relation_type": "Owned or Controlled By"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "55471",
+          "entity_name": "Golden Ascend HK Limited",
+          "former": false,
+          "relation_type": "Owned or Controlled By"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "55472",
+          "entity_name": "Harmonic State Limited",
+          "former": false,
+          "relation_type": "Owned or Controlled By"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "55473",
+          "entity_name": "Jumbo High Limited",
+          "former": false,
+          "relation_type": "Owned or Controlled By"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "55474",
+          "entity_name": "Noble Title Limited",
+          "former": false,
+          "relation_type": "Owned or Controlled By"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "55475",
+          "entity_name": "Oriental Charm Holdings Investment Limited",
+          "former": false,
+          "relation_type": "Owned or Controlled By"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "55546",
+          "entity_name": "Pacific Charm Holdings Investment Limited",
+          "former": false,
+          "relation_type": "Owned or Controlled By"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "55547",
+          "entity_name": "PRINCE GLOBAL GROUP LIMITED",
+          "former": false,
+          "relation_type": "Owned or Controlled By"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "55548",
+          "entity_name": "Prince Group Holdings Limited",
+          "former": false,
+          "relation_type": "Owned or Controlled By"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "55552",
+          "entity_name": "Prince Global Holdings Limited",
+          "former": false,
+          "relation_type": "Owned or Controlled By"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "55554",
+          "entity_name": "Retain Prosper Limited",
+          "former": false,
+          "relation_type": "Owned or Controlled By"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "55555",
+          "entity_name": "Robust Harmony Limited",
+          "former": false,
+          "relation_type": "Owned or Controlled By"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "55557",
+          "entity_name": "Simply Advanced Limited",
+          "former": false,
+          "relation_type": "Owned or Controlled By"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "55558",
+          "entity_name": "Starry Bloom Limited",
+          "former": false,
+          "relation_type": "Owned or Controlled By"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "55559",
+          "entity_name": "Respectful Steed Limited",
+          "former": false,
+          "relation_type": "Owned or Controlled By"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "55563",
+          "entity_name": "PRINCE CULTURE AND MEDIA CO. LTD.",
+          "former": false,
+          "relation_type": "Owned or Controlled By"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "55564",
+          "entity_name": "PRINCE GROUP PLC.",
+          "former": false,
+          "relation_type": "Owned or Controlled By"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "55565",
+          "entity_name": "ALPHACONNECT INVESTMENTS PTE. LTD.",
+          "former": false,
+          "relation_type": "Owned or Controlled By"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "55566",
+          "entity_name": "ALPHACONNECT INVESTMENTS CO. LTD.",
+          "former": false,
+          "relation_type": "Owned or Controlled By"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "55567",
+          "entity_name": "ALPHACONNECT INVESTMENTS II PTE. LTD.",
+          "former": false,
+          "relation_type": "Owned or Controlled By"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "55568",
+          "entity_name": "BINARY PROPERTIES PTE. LTD.",
+          "former": false,
+          "relation_type": "Owned or Controlled By"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "55569",
+          "entity_name": "BINARY PROPERTIES CO. LTD.",
+          "former": false,
+          "relation_type": "Owned or Controlled By"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "55570",
+          "entity_name": "DREW PROPERTIES PTE. LTD.",
+          "former": false,
+          "relation_type": "Owned or Controlled By"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "55571",
+          "entity_name": "DREW PROPERTIES CO. LTD.",
+          "former": false,
+          "relation_type": "Owned or Controlled By"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "55572",
+          "entity_name": "DREW PROPERTIES II PTE. LTD.",
+          "former": false,
+          "relation_type": "Owned or Controlled By"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "55573",
+          "entity_name": "DREW PROPERTIES II CO. LTD.",
+          "former": false,
+          "relation_type": "Owned or Controlled By"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "55574",
+          "entity_name": "GREENBAY PROPERTIES PTE. LTD.",
+          "former": false,
+          "relation_type": "Owned or Controlled By"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "55575",
+          "entity_name": "GREENBAY PROPERTIES CO. LTD.",
+          "former": false,
+          "relation_type": "Owned or Controlled By"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "55576",
+          "entity_name": "HUNTSMAN INVESTMENTS CO. LTD.",
+          "former": false,
+          "relation_type": "Owned or Controlled By"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "55577",
+          "entity_name": "HUNTSMAN INVESTMENTS PTE. LTD.",
+          "former": false,
+          "relation_type": "Owned or Controlled By"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "55578",
+          "entity_name": "MAJESTY PROPERTIES PTE. LTD.",
+          "former": false,
+          "relation_type": "Owned or Controlled By"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "55579",
+          "entity_name": "MAJESTY PROPERTIES CO. LTD.",
+          "former": false,
+          "relation_type": "Owned or Controlled By"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "55582",
+          "entity_name": "ALPHACONNECT INVESTMENTS II CO. LTD.",
+          "former": false,
+          "relation_type": "Owned or Controlled By"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "55612",
+          "entity_name": "PRINCE HOLDING PLC.",
+          "former": false,
+          "relation_type": "Owned or Controlled By"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "55615",
+          "entity_name": "PRINCE SEASHORE NO. 1 CO. LTD.",
+          "former": false,
+          "relation_type": "Owned or Controlled By"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "55842",
+          "entity_name": "BELT ROAD CAPITAL INVESTMENT GROUP CO. LTD.",
+          "former": false,
+          "relation_type": "Owned or Controlled By"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "55843",
+          "entity_name": "PRINCE CLUB MANAGEMENT CAMBODIA CO. LTD.",
+          "former": false,
+          "relation_type": "Owned or Controlled By"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "55844",
+          "entity_name": "PRINCE KOH TA KIEV CO. LTD.",
+          "former": false,
+          "relation_type": "Owned or Controlled By"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "55845",
+          "entity_name": "PRINCE TIMES HOTEL MANAGEMENT CO. LTD.",
+          "former": false,
+          "relation_type": "Owned or Controlled By"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "55846",
+          "entity_name": "ZHI XIN INVESTMENT CO. LTD.",
+          "former": false,
+          "relation_type": "Owned or Controlled By"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "55847",
+          "entity_name": "PRINCE BUSINESS OPERATING MANAGEMENT CAMBODIA CO. LTD.",
+          "former": false,
+          "relation_type": "Owned or Controlled By"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "55848",
+          "entity_name": "PRINCE TIMES PLAZA CO. LTD.",
+          "former": false,
+          "relation_type": "Owned or Controlled By"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "55849",
+          "entity_name": "PRINCE SUPER MARKET CAMBODIA CO. LTD.",
+          "former": false,
+          "relation_type": "Owned or Controlled By"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "55850",
+          "entity_name": "PRINCE SMART GARDEN CO. LTD.",
+          "former": false,
+          "relation_type": "Owned or Controlled By"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "55851",
+          "entity_name": "XIN TIAN JIAN CAMBODIA REAL ESTATE DEVELOPMENT CO. LTD",
+          "former": false,
+          "relation_type": "Owned or Controlled By"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "55852",
+          "entity_name": "PRINCE YACHT CLUB CAMBODIA CO. LTD.",
+          "former": false,
+          "relation_type": "Owned or Controlled By"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "55853",
+          "entity_name": "PRINCE PLAZA INVESTMENT CO. LTD.",
+          "former": false,
+          "relation_type": "Owned or Controlled By"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "55854",
+          "entity_name": "PRINCE MARKETING PLANNING AGENCY CAMBODIA CO. LTD.",
+          "former": false,
+          "relation_type": "Owned or Controlled By"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "55855",
+          "entity_name": "PRINCE CULTURE AND TOURISM DEVELOPMENT CO. LTD.",
+          "former": false,
+          "relation_type": "Owned or Controlled By"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "55856",
+          "entity_name": "PRINCE HORTICULTURE DEVELOPMENT CO. LTD.",
+          "former": false,
+          "relation_type": "Owned or Controlled By"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "55857",
+          "entity_name": "PRINCE PROPERTY CAMBODIA MANAGEMENT CO. LTD.",
+          "former": false,
+          "relation_type": "Owned or Controlled By"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "55858",
+          "entity_name": "ZHI XU INVESTMENT CO. LTD.",
+          "former": false,
+          "relation_type": "Owned or Controlled By"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "55859",
+          "entity_name": "PRINCE VANGUARD DEVELOPMENT CO. LTD.",
+          "former": false,
+          "relation_type": "Owned or Controlled By"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "55860",
+          "entity_name": "ZHI XU KOH RATANAK HOTEL CO. LTD.",
+          "former": false,
+          "relation_type": "Owned or Controlled By"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "55861",
+          "entity_name": "AWESOME SOFTWARE TECHNOLOGIES CO. LTD.",
+          "former": false,
+          "relation_type": "Owned or Controlled By"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "55862",
+          "entity_name": "CANOPY SANDS DEVELOPMENT CO. LTD.",
+          "former": false,
+          "relation_type": "Owned or Controlled By"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "55863",
+          "entity_name": "AWESOME CONSTRUCTION DESIGN ENGINEERING CO. LTD.",
+          "former": false,
+          "relation_type": "Owned or Controlled By"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "55864",
+          "entity_name": "PRINCE HAPPINESS PLAZA CO. LTD.",
+          "former": false,
+          "relation_type": "Owned or Controlled By"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "55865",
+          "entity_name": "CK ID CO. LTD",
+          "former": false,
+          "relation_type": "Owned or Controlled By"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "55866",
+          "entity_name": "PRINCE REAL ESTATE DECORATION ENGINEERING CO. LTD.",
+          "former": false,
+          "relation_type": "Owned or Controlled By"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "55867",
+          "entity_name": "PRINCE HOSPITALITY MANAGEMENT CO. LTD.",
+          "former": false,
+          "relation_type": "Owned or Controlled By"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "55868",
+          "entity_name": "PRINCE TIAN XI WAN CO. LTD.",
+          "former": false,
+          "relation_type": "Owned or Controlled By"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "55869",
+          "entity_name": "PRINCE REAL ESTATE CAMBODIA GROUP CO. LTD.",
+          "former": false,
+          "relation_type": "Owned or Controlled By"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "55870",
+          "entity_name": "HIGH VIEW SKYLINE INVESTMENT CO. LTD.",
+          "former": false,
+          "relation_type": "Owned or Controlled By"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "55918",
+          "entity_name": "Star Merit Global Limited",
+          "former": false,
+          "relation_type": "Owned or Controlled By"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "55919",
+          "entity_name": "GEOTECH HOLDINGS LIMITED",
+          "former": false,
+          "relation_type": "Owned or Controlled By"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "55920",
+          "entity_name": "GEORESOURCES LIMITED",
+          "former": false,
+          "relation_type": "Owned or Controlled By"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "55921",
+          "entity_name": "GEOTECH ENGINEERING LIMITED",
+          "former": false,
+          "relation_type": "Owned or Controlled By"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "55922",
+          "entity_name": "CHEER CAPITAL LIMITED",
+          "former": false,
+          "relation_type": "Owned or Controlled By"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "55923",
+          "entity_name": "KHOON GROUP LIMITED",
+          "former": false,
+          "relation_type": "Owned or Controlled By"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "55924",
+          "entity_name": "NOVA LUXE GLOBAL LIMITED",
+          "former": false,
+          "relation_type": "Owned or Controlled By"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "55925",
+          "entity_name": "NOVA MANAGEMENT SERVICES LIMITED",
+          "former": false,
+          "relation_type": "Owned or Controlled By"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "55926",
+          "entity_name": "PRAISE MARBLE LIMITED",
+          "former": false,
+          "relation_type": "Owned or Controlled By"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "55927",
+          "entity_name": "RICHWAY CONSTRUCTION ENGINEERING LIMITED",
+          "former": false,
+          "relation_type": "Owned or Controlled By"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "55928",
+          "entity_name": "YAU WING CONSTRUCTION AND ENGINEERING LIMITED",
+          "former": false,
+          "relation_type": "Owned or Controlled By"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "55939",
+          "entity_name": "Prince Bank Plc.",
+          "former": false,
+          "relation_type": "Owned or Controlled By"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "55940",
+          "entity_name": "Grand Legend International Asset Management Group Co. Ltd.",
+          "former": false,
+          "relation_type": "Owned or Controlled By"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "55942",
+          "entity_name": "Sure Tycoon Limited",
+          "former": false,
+          "relation_type": "Owned or Controlled By"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "55944",
+          "entity_name": "Sword River Limited",
+          "former": false,
+          "relation_type": "Owned or Controlled By"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "55945",
+          "entity_name": "TOWARDS SUNSHINE LIMITED",
+          "former": false,
+          "relation_type": "Owned or Controlled By"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "55948",
+          "entity_name": "UNITED RICHES GLOBAL LIMITED",
+          "former": false,
+          "relation_type": "Owned or Controlled By"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "55976",
+          "entity_name": "Zhou Yun",
+          "former": false,
+          "relation_type": "Acting for or on behalf of"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "55978",
+          "entity_name": "Yeo Sin Huat Alan",
+          "former": false,
+          "relation_type": "Acting for or on behalf of"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "55981",
+          "entity_name": "DW CAPITAL HOLDINGS PTE. LTD.",
+          "former": false,
+          "relation_type": "Owned or Controlled By"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "55982",
+          "entity_name": "CAPITAL ZONE WAREHOUSING PTE. LTD.",
+          "former": false,
+          "relation_type": "Owned or Controlled By"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "55983",
+          "entity_name": "SKYLINE INVESTMENT MANAGEMENT PTE. LTD.",
+          "former": false,
+          "relation_type": "Owned or Controlled By"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "55985",
+          "entity_name": "LUMINOUS GLOW LIMITED",
+          "former": false,
+          "relation_type": "Owned or Controlled By"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "55996",
+          "entity_name": "TANG Nigel Wan Bao Nabil",
+          "former": false,
+          "relation_type": "Acting for or on behalf of"
+        }
+      ]
+    },
+    {
+      "address_count": 3,
+      "addresses": [
+        "TAoLw5yD5XUoHWeBZRSZ1ExK9HMv2CiPvP",
+        "TPJ1JNX98MJpHueBJeF5SVSg85z8mYg1P1",
+        "TVNyvx2astt2AB1Us67ENjfMZeEXZeiuu6"
+      ],
+      "aliases": [
+        "King James Conrad"
+      ],
+      "chains": [
+        "tron"
+      ],
+      "comments": [],
+      "entity_designation_date": "2025-11-19",
+      "entity_id": "56357",
+      "entity_name": "Wedding Ryan James",
+      "party_type": "Individual",
+      "programs": [
+        "ILLICIT-DRUGS-EO14059"
+      ],
+      "related_entities": [
+        {
+          "direction": "incoming",
+          "entity_id": "56358",
+          "entity_name": "Vazquez Edgar Aaron Alvarado",
+          "former": false,
+          "relation_type": "Providing support to"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "56359",
+          "entity_name": "Castillo Miryam Andrea Moreno",
+          "former": false,
+          "relation_type": "Providing support to"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "56360",
+          "entity_name": "Sokolovski Rolan",
+          "former": false,
+          "relation_type": "Providing support to"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "56361",
+          "entity_name": "Tiepolo Gianluca",
+          "former": false,
+          "relation_type": "Providing support to"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "56362",
+          "entity_name": "Paradkar Deepak Balwant",
+          "former": false,
+          "relation_type": "Providing support to"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "56363",
+          "entity_name": "Valoyes Carmen Yelinet Florez",
+          "former": false,
+          "relation_type": "Providing support to"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "56364",
+          "entity_name": "Acuna Daniela Alejandra Macias",
+          "former": false,
+          "relation_type": "Associate Of"
+        }
+      ]
+    },
+    {
+      "address_count": 8,
+      "addresses": [
+        "0x5d5b5dafecbf31bdb08bfd3edad4f2694372d0ef",
+        "0xc103b7dc095c904b92081eef0c1640081ec01c10",
+        "0xe1e4c5e5ed8f03ae61b581e2def126025f2b9401",
+        "1JPqJ8sxLBvdHBqMqSFBmUkoh2vAuCUNvs",
+        "37fKFZQGMqdBkjSUub1jCDWGgSHwv9VxfZ",
+        "42RLPACwZPx3vYYmxSueqsogfynBDqXK298EDsNoyoHi",
+        "TBcLqqqyZjNj1ptuXFgj5H768NhNU5nDyn",
+        "TCu5onCzXuqxjvVzdB2tR4FLuF66d4yRqf"
+      ],
+      "aliases": [],
+      "chains": [
+        "bitcoin",
+        "ethereum",
+        "solana",
+        "tron"
+      ],
+      "comments": [],
+      "entity_designation_date": "2025-11-19",
+      "entity_id": "56360",
+      "entity_name": "Sokolovski Rolan",
+      "party_type": "Individual",
+      "programs": [
+        "ILLICIT-DRUGS-EO14059"
+      ],
+      "related_entities": [
+        {
+          "direction": "outgoing",
+          "entity_id": "56357",
+          "entity_name": "Wedding Ryan James",
+          "former": false,
+          "relation_type": "Providing support to"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "56368",
+          "entity_name": "2351885 ONTARIO INC",
+          "former": false,
+          "relation_type": "Owned or Controlled By"
+        }
+      ]
+    },
+    {
+      "address_count": 7,
+      "addresses": [
+        "TASWbk6X1wiTku5TMmMQYqYFvshVEtfJy8",
+        "TCA9vmjsYw9MtPKEwRBtGhKFRfr4CLxJAv",
+        "TCzq6m2zxnQkrZrf8cqYcK6bbXQYAfWYKC",
+        "TGsNFrgWfbGN2gX25Wcf8oTejtxtQkvmEx",
+        "TLvuvpfBKdxddxSsJefeiGCe9eVY8HUroE",
+        "TNuA5CQ6LB4jTHoNrjEeQZJmcmhQuHMbQ7",
+        "TTS9o5KkpGgH8cK9LofLmMAPYb5zfQvSNa"
+      ],
+      "aliases": [],
+      "chains": [
+        "tron"
+      ],
+      "comments": [],
+      "entity_designation_date": "2026-01-30",
+      "entity_id": "56865",
+      "entity_name": "Zedcex Exchange Ltd",
+      "party_type": "Entity",
+      "programs": [
+        "IRAN-EO13902",
+        "SDGT",
+        "IFSR"
+      ],
+      "related_entities": [
+        {
+          "direction": "outgoing",
+          "entity_id": "10391",
+          "entity_name": "ISLAMIC REVOLUTIONARY GUARD CORPS",
+          "former": false,
+          "relation_type": "Providing support to"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "58177",
+          "entity_name": "Zedx DMCC",
+          "former": false,
+          "relation_type": "Acting for or on behalf of"
+        }
+      ]
+    },
+    {
+      "address_count": 2,
+      "addresses": [
+        "0x95584C303FCd48AF5c6B9873015f2AD0ca84EaE3",
+        "0xb637f84b66876ebf609c2a4208905f9ddac9d075"
+      ],
+      "aliases": [
+        "Yun So'ng-kuk"
+      ],
+      "chains": [
+        "ethereum"
+      ],
+      "comments": [],
+      "entity_designation_date": "2026-03-12",
+      "entity_id": "57034",
+      "entity_name": "Yun Song Guk",
+      "party_type": "Individual",
+      "programs": [
+        "DPRK4"
+      ],
+      "related_entities": [
+        {
+          "direction": "incoming",
+          "entity_id": "57035",
+          "entity_name": "Hoang Minh Quang",
+          "former": false,
+          "relation_type": "Providing support to"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "57036",
+          "entity_name": "York Louis Celestino Herrera",
+          "former": false,
+          "relation_type": "Providing support to"
+        }
+      ]
+    },
+    {
+      "address_count": 1,
+      "addresses": [
+        "bc1qyy5pt5cx3zth8xlj92lq5y87dh8xv3nwgs4ncq"
+      ],
+      "aliases": [],
+      "chains": [
+        "bitcoin"
+      ],
+      "comments": [],
+      "entity_designation_date": "2026-03-12",
+      "entity_id": "57035",
+      "entity_name": "Hoang Minh Quang",
+      "party_type": "Individual",
+      "programs": [
+        "DPRK4"
+      ],
+      "related_entities": [
+        {
+          "direction": "outgoing",
+          "entity_id": "57034",
+          "entity_name": "Yun Song Guk",
+          "former": false,
+          "relation_type": "Providing support to"
+        }
+      ]
+    },
+    {
+      "address_count": 7,
+      "addresses": [
+        "0x0330070FD38Ec3bB94F58FA55D40368271E9e54A",
+        "0x9Be599d7867f5E1a2D7Ec6dB9710dF2b98A15573",
+        "0xcB74874f1e06Fcf80A306e06e5379A44B488bA2D",
+        "TDe2UNAvuUnTbbDo7518eMe3TXN5qJW8Ft",
+        "TEEYCuGDyeNkuDj4u6GQRXxXo3Nh29r2vP",
+        "TNrX2FwrHKoo4XACGkmSzqeK4pdnKYn6Z7",
+        "TZB4NrX7k9ZsV6PRc1GigAztLL8WHpLvwP"
+      ],
+      "aliases": [
+        "Korea Amnokgang Technology Development Company",
+        "Korea Aprokgang Technology Company",
+        "Yalu River Technology Development Company",
+        "Amnokgang Technology Development Corporation"
+      ],
+      "chains": [
+        "ethereum",
+        "tron"
+      ],
+      "comments": [],
+      "entity_designation_date": "2026-03-12",
+      "entity_id": "57056",
+      "entity_name": "AMNOKGANG TECHNOLOGY DEVELOPMENT COMPANY",
+      "party_type": "Entity",
+      "programs": [
+        "DPRK4"
+      ],
+      "related_entities": [
+        {
+          "direction": "incoming",
+          "entity_id": "57058",
+          "entity_name": "Nguyen Quang Viet",
+          "former": false,
+          "relation_type": "Providing support to"
+        }
+      ]
+    },
+    {
+      "address_count": 10,
+      "addresses": [
+        "0x4060cbf80734193f521a3cc6fd4e985df2825279",
+        "0x56de1527136f76a809e5b14ded6103eecd072ba7",
+        "0x8694ed130432be2cd3efff2e4d9dc52351dc7423",
+        "0xbd3276f265b83b5e828c05f46cde9d10a1521a24",
+        "0xf1c4c44d2dcbcfa704349e3b57628dbd8404e597",
+        "TP3kVtnFgDSoSqzw178nLJtGWNjrbKNgB6",
+        "TXR4FDAZZLDSvuRxveW9aBMybbaS12WWHk",
+        "bc1q4ktvxxhhvf8qhs9qkdsm9arcxfmmeex6rl7n50",
+        "bc1qf6zxs4lkp9umh6hf087mh70w0ymcyt8cunp58r",
+        "bc1qr2pwmvkpq5tc5um2g9uh34yyu6wepwx89rts70"
+      ],
+      "aliases": [],
+      "chains": [
+        "bitcoin",
+        "ethereum",
+        "tron"
+      ],
+      "comments": [],
+      "entity_designation_date": "2026-08-24",
+      "entity_id": "57061",
+      "entity_name": "Blagh Keyvan Fayyaz Gareh",
+      "party_type": "Individual",
+      "programs": [
+        "CYBER4"
+      ],
+      "related_entities": []
+    },
+    {
+      "address_count": 2,
+      "addresses": [
+        "0x1b8579cf6ab12ea6b74ac5fa41f3829a3cb61e6e",
+        "1GXeCkFQq7SYo6B7wdLAPkkri6NFTFB7No"
+      ],
+      "aliases": [],
+      "chains": [
+        "bitcoin",
+        "ethereum"
+      ],
+      "comments": [],
+      "entity_designation_date": "2026-08-24",
+      "entity_id": "57064",
+      "entity_name": "Ghal'eh-Kuhi Mojtaba",
+      "party_type": "Individual",
+      "programs": [
+        "CYBER4"
+      ],
+      "related_entities": []
+    },
+    {
+      "address_count": 3,
+      "addresses": [
+        "0xeb507efa9ee692a4c774ad1de9f3cb26fc459da3",
+        "0xef85a6fafa5942a964dc618e94e230881d29ce2a",
+        "1JGPiQGK78xTxAVoxA1MjK3Z15M84Rj6BL"
+      ],
+      "aliases": [],
+      "chains": [
+        "bitcoin",
+        "ethereum"
+      ],
+      "comments": [],
+      "entity_designation_date": "2026-08-24",
+      "entity_id": "57065",
+      "entity_name": "Kahzadian Arman",
+      "party_type": "Individual",
+      "programs": [
+        "CYBER4"
+      ],
+      "related_entities": []
+    },
+    {
+      "address_count": 5,
+      "addresses": [
+        "0x038989cbb1710c72b9920dc4fa529158f463e72c",
+        "0x14779CEC0B117d5194c750C55Ea1f42086631964",
+        "0x32dA24Ca413F3E7B53145D4737e172C3bdF81e3e",
+        "0x4F428c11Dc82388fa5136D636e613ad923Eb700B",
+        "0xf2235d55b2950a0b1317469d72d07ae65b2e27cb"
+      ],
+      "aliases": [],
+      "chains": [
+        "ethereum"
+      ],
+      "comments": [],
+      "entity_designation_date": "2026-05-20",
+      "entity_id": "57107",
+      "entity_name": "Ojeda Aviles Armando de Jesus",
+      "party_type": "Individual",
+      "programs": [
+        "ILLICIT-DRUGS-EO14059",
+        "SDGT"
+      ],
+      "related_entities": [
+        {
+          "direction": "outgoing",
+          "entity_id": "11440",
+          "entity_name": "SINALOA CARTEL",
+          "former": false,
+          "relation_type": "Providing support to"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "57119",
+          "entity_name": "Orozco Romero Alfredo",
+          "former": false,
+          "relation_type": "Providing support to"
+        }
+      ]
+    },
+    {
+      "address_count": 1,
+      "addresses": [
+        "0xaC4cC4B68ea24BbFAAC8fD127B67Ed445ACcCE22"
+      ],
+      "aliases": [],
+      "chains": [
+        "ethereum"
+      ],
+      "comments": [],
+      "entity_designation_date": "2026-05-20",
+      "entity_id": "57118",
+      "entity_name": "Alarcon Palomares Rodrigo",
+      "party_type": "Individual",
+      "programs": [
+        "ILLICIT-DRUGS-EO14059"
+      ],
+      "related_entities": []
+    },
+    {
+      "address_count": 2,
+      "addresses": [
+        "TBXMiRqUp1XH1zLazWu8cWitMAScv4HsYq",
+        "TDFj8tYzfLDkwEMo4MJ2DfrbpMztuCCnan"
+      ],
+      "aliases": [
+        "Ghazi Ibrahim"
+      ],
+      "chains": [
+        "tron"
+      ],
+      "comments": [],
+      "entity_designation_date": "2026-06-22",
+      "entity_id": "57961",
+      "entity_name": "Abderrahmane Miloud",
+      "party_type": "Individual",
+      "programs": [
+        "SDGT"
+      ],
+      "related_entities": [
+        {
+          "direction": "outgoing",
+          "entity_id": "8759",
+          "entity_name": "ISLAMIC STATE OF IRAQ AND THE LEVANT",
+          "former": false,
+          "relation_type": "Providing support to"
+        }
+      ]
+    },
+    {
+      "address_count": 5,
+      "addresses": [
+        "0x2711d73d559f62f4f855ee21f38378f528e07985",
+        "TUuaxBAWfA5nmsqNfycxYrzEvz4a5GJMGY",
+        "bc1qdnr88f4d2yqunnc4mjsguezm6g3mlwe44z5dw8",
+        "bc1qr4ankqmvmrhce3ydvzse86dfx5s3zhehfr9tg9",
+        "ltc1qr8ntsedq8tv0svmxqhzvdcdl5k7kntdmnhwep7"
+      ],
+      "aliases": [
+        "1VPNS",
+        "FVPNS",
+        "FirstVPN"
+      ],
+      "chains": [
+        "bitcoin",
+        "ethereum",
+        "litecoin",
+        "tron"
+      ],
+      "comments": [],
+      "entity_designation_date": "2026-07-13",
+      "entity_id": "57975",
+      "entity_name": "First VPN Service",
+      "party_type": "Entity",
+      "programs": [
+        "CYBER4"
+      ],
+      "related_entities": []
+    },
+    {
+      "address_count": 15,
+      "addresses": [
+        "0x1d19b52b54e7ef5ea1a4b40b616165e798eac9f8",
+        "0x2C7DcD774b33e10367F7d6385479e04F97d179dc",
+        "1DfyWkiXVVqWfcSduj23qTDis9kb2qvRDa",
+        "1MTndG4K51RRMvkzyvguaHnQpiMLnxFGzM",
+        "DHzAVdEoL3PjGeLWNdEJwwMA1CeQ9J9Cpo",
+        "DTqpKQ96rqkTvHcohQQd9BksmgRjasHgGo",
+        "Fc1EwQUZyTEagaDvA1utHXCcZNyG1x2PLt2DfNu1cJdH",
+        "FuCC7GoYwt5TsNTjWL23Xx9UKCvC18chjMEFPL3vJDCC",
+        "LbPAqHvemZBv3pvAqiAtDnZ3U1t6EziaL1",
+        "LcP1DumXkNJbBtSYD3XxAfsJ2nZR5hLdpM",
+        "TBFW9gF4oDX5cG44gS7AoxQeujScmm3z6h",
+        "TTLRNgLpz5H5tLPuNU4FViUs7zmmAtyvzW",
+        "XcuGqRfrR85zyDrzVr1gSL5RNjwwpbu2KS",
+        "XowUeMFa1FkEUnAHL78E5oqpezMfSB6xP1",
+        "t1LHesgnkapziGQCJtrfZWYXhyjfTVo1dvh"
+      ],
+      "aliases": [
+        "Rashevsky Dmitry",
+        "Sorin Maksim",
+        "Chabanenko Roman",
+        "Walker Johny",
+        "johnyw255",
+        "jobberjobber777",
+        "rashdv7"
+      ],
+      "chains": [
+        "bitcoin",
+        "dash",
+        "dogecoin",
+        "ethereum",
+        "litecoin",
+        "solana",
+        "tron",
+        "zcash"
+      ],
+      "comments": [],
+      "entity_designation_date": "2026-07-13",
+      "entity_id": "57978",
+      "entity_name": "Rashevskyi Dmytro",
+      "party_type": "Individual",
+      "programs": [
+        "CYBER4"
+      ],
+      "related_entities": []
+    },
+    {
+      "address_count": 1,
+      "addresses": [
+        "TJjRAn9kLiyh8h6gjBjaYjkfDkskgZfyW9"
+      ],
+      "aliases": [
+        "Prometheus",
+        "The Engineer"
+      ],
+      "chains": [
+        "tron"
+      ],
+      "comments": [],
+      "entity_designation_date": "2026-09-30",
+      "entity_id": "58161",
+      "entity_name": "CANELON AGUIRRE Anibal Alexander",
+      "party_type": "Individual",
+      "programs": [
+        "SDGT",
+        "TCO"
+      ],
+      "related_entities": [
+        {
+          "direction": "outgoing",
+          "entity_id": "49756",
+          "entity_name": "Tren de Aragua",
+          "former": false,
+          "relation_type": "Providing support to"
+        }
+      ]
+    },
+    {
+      "address_count": 7,
+      "addresses": [
+        "TAhHpxPRwo1Bmm1A9m51uZ31tcB7EPq7SY",
+        "TGr2i8ZQiiMRjP3mWyQUH2MQBfKu8GJNqm",
+        "THJUJFyTnrBWb1ijWav7qfRBrjUuKgP49Z",
+        "TLoG3vbjDgqmTD5bM7w9rMgA6ysaNReuRy",
+        "TPyE2oSoaysrXfLzwf9wetBVr9JudLwjtD",
+        "TScXZTbDjjZ6a6jiC7dZjgCqfNo4vm7atV",
+        "TVgUsVzA7mpFExP4zS7HHbtKti6UuBDuwZ"
+      ],
+      "aliases": [],
+      "chains": [
+        "tron"
+      ],
+      "comments": [],
+      "entity_designation_date": "2026-07-23",
+      "entity_id": "58199",
+      "entity_name": "Al-Jebouri Zaid Issam Ahmed",
+      "party_type": "Individual",
+      "programs": [
+        "SDGT"
+      ],
+      "related_entities": [
+        {
+          "direction": "outgoing",
+          "entity_id": "58197",
+          "entity_name": "EL-KAHIRA FOR GENERAL TRADING",
+          "former": false,
+          "relation_type": "Owns, controls, or operates"
+        }
+      ]
+    },
+    {
+      "address_count": 1,
+      "addresses": [
+        "TCifMAMwst3oEJx8GaNfqZw75dkFUa8vjG"
+      ],
+      "aliases": [],
+      "chains": [
+        "tron"
+      ],
+      "comments": [],
+      "entity_designation_date": "2026-09-30",
+      "entity_id": "58254",
+      "entity_name": "Martinez Armenta Carlos Javier",
+      "party_type": "Individual",
+      "programs": [
+        "SDGT",
+        "TCO"
+      ],
+      "related_entities": [
+        {
+          "direction": "outgoing",
+          "entity_id": "49756",
+          "entity_name": "Tren de Aragua",
+          "former": false,
+          "relation_type": "Providing support to"
+        }
+      ]
+    },
+    {
+      "address_count": 1,
+      "addresses": [
+        "TWJmTGhquvdp1jhBmgeGxBBwefteGZUQYW"
+      ],
+      "aliases": [],
+      "chains": [
+        "tron"
+      ],
+      "comments": [],
+      "entity_designation_date": "2026-09-30",
+      "entity_id": "58255",
+      "entity_name": "Mejia Castillo Alejandro",
+      "party_type": "Individual",
+      "programs": [
+        "SDGT",
+        "TCO"
+      ],
+      "related_entities": [
+        {
+          "direction": "outgoing",
+          "entity_id": "49756",
+          "entity_name": "Tren de Aragua",
+          "former": false,
+          "relation_type": "Providing support to"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "58263",
+          "entity_name": "SOLUCIONES INTEGRALES TOLUCA, S.A. DE C.V.",
+          "former": false,
+          "relation_type": "Owned or Controlled By"
+        }
+      ]
+    },
+    {
+      "address_count": 1,
+      "addresses": [
+        "THwbVuBBb26abe5TrAsYUpYz9mhWnBppdz"
+      ],
+      "aliases": [],
+      "chains": [
+        "tron"
+      ],
+      "comments": [],
+      "entity_designation_date": "2026-09-30",
+      "entity_id": "58256",
+      "entity_name": "Galeano Bazurto Jose Dario",
+      "party_type": "Individual",
+      "programs": [
+        "SDGT",
+        "TCO"
+      ],
+      "related_entities": [
+        {
+          "direction": "outgoing",
+          "entity_id": "49756",
+          "entity_name": "Tren de Aragua",
+          "former": false,
+          "relation_type": "Providing support to"
+        }
+      ]
+    },
+    {
+      "address_count": 1,
+      "addresses": [
+        "TCUmMCHQEbFFdGvfdg2LeS64QfzUKP2AgW"
+      ],
+      "aliases": [],
+      "chains": [
+        "tron"
+      ],
+      "comments": [],
+      "entity_designation_date": "2026-09-30",
+      "entity_id": "58257",
+      "entity_name": "Cardenas Arzola Eric Gabriel",
+      "party_type": "Individual",
+      "programs": [
+        "SDGT",
+        "TCO"
+      ],
+      "related_entities": [
+        {
+          "direction": "outgoing",
+          "entity_id": "49756",
+          "entity_name": "Tren de Aragua",
+          "former": false,
+          "relation_type": "Providing support to"
+        }
+      ]
+    },
+    {
+      "address_count": 4,
+      "addresses": [
+        "0xbb69e01921b17cd22080968bcc96ba6115da6062",
+        "1G1V1b9s9uPsFCNL15ibZk44xsVygKsP2u",
+        "TTVJuXWCusAURrpNShiypauagEH1N4CrxV",
+        "bnb136ns6lfw4zs5hg4n85vdthaad7hq5m4gtkgf23"
+      ],
+      "aliases": [],
+      "chains": [
+        "bitcoin",
+        "bnb_beacon",
+        "ethereum",
+        "tron"
+      ],
+      "comments": [],
+      "entity_designation_date": "2026-08-07",
+      "entity_id": "58258",
+      "entity_name": "CRYPTO HOME DMCC",
+      "party_type": "Entity",
+      "programs": [
+        "SDGT"
+      ],
+      "related_entities": []
+    },
+    {
+      "address_count": 1,
+      "addresses": [
+        "TDxZ1XTZCmqkJJW2eJT362z6omRchJyGBX"
+      ],
+      "aliases": [],
+      "chains": [
+        "tron"
+      ],
+      "comments": [],
+      "entity_designation_date": "2026-09-30",
+      "entity_id": "58260",
+      "entity_name": "Martinez Pirona Oscar Leonardo",
+      "party_type": "Individual",
+      "programs": [
+        "SDGT",
+        "TCO"
+      ],
+      "related_entities": [
+        {
+          "direction": "outgoing",
+          "entity_id": "49756",
+          "entity_name": "Tren de Aragua",
+          "former": false,
+          "relation_type": "Providing support to"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "58264",
+          "entity_name": "ENIGMA COMMUNITY, S. DE R.L. DE C.V.",
+          "former": false,
+          "relation_type": "Owned or Controlled By"
+        }
+      ]
+    },
+    {
+      "address_count": 1,
+      "addresses": [
+        "TBEmt7kPSwAv6NJTYKNdBVW524bUfPwJpJ"
+      ],
+      "aliases": [],
+      "chains": [
+        "tron"
+      ],
+      "comments": [],
+      "entity_designation_date": "2026-09-30",
+      "entity_id": "58262",
+      "entity_name": "Hernandez Guerrero Anthony Wuiliam",
+      "party_type": "Individual",
+      "programs": [
+        "SDGT",
+        "TCO"
+      ],
+      "related_entities": [
+        {
+          "direction": "outgoing",
+          "entity_id": "49756",
+          "entity_name": "Tren de Aragua",
+          "former": false,
+          "relation_type": "Providing support to"
+        }
+      ]
+    },
+    {
+      "address_count": 4,
+      "addresses": [
+        "0x8d79c73daae8630c88de372ba8f57592fa987607",
+        "15Zt2mKuQ5Qy6DEXfDcbtsEVneoGQQXrS4",
+        "1BUXxhcwzFukm9CUxnhag85sSXDkMRbXse",
+        "TPgxjjB6AJeMSQFngbUM6dMMxPHa9GEtYa"
+      ],
+      "aliases": [
+        "Hashem Siavash",
+        "Kaivanpour Siavash",
+        "Kiwan Port Siyawesh"
+      ],
+      "chains": [
+        "bitcoin",
+        "ethereum",
+        "tron"
+      ],
+      "comments": [],
+      "entity_designation_date": "2026-08-07",
+      "entity_id": "58284",
+      "entity_name": "Kayvanpour Siavash",
+      "party_type": "Individual",
+      "programs": [
+        "SDGT",
+        "IRGC"
+      ],
+      "related_entities": []
+    },
+    {
+      "address_count": 6,
+      "addresses": [
+        "0x6b69e2a7545c166417a80c61a77562052bffa9c5",
+        "0xe05f529f5284d75624eba386cb716928c3b54a2a",
+        "6wjqWWra8ombzaw6VHrG5xpQ972jCYF6bbHiFCbWmr4U",
+        "TXN3hVukebhyYR31YPCYd7aJAvmUeXu1ab",
+        "bc1qjzk63wwatq2f638psymq3qapn00aqgksyx56l3t8eg7zuuccwasq498khf",
+        "bc1qz654h5qcqzalv6ltpxsk4ksdcc3e20wkedqntgnarv3a0t2e2p7scr48pl"
+      ],
+      "aliases": [
+        "Shelbit Exchange"
+      ],
+      "chains": [
+        "bitcoin",
+        "ethereum",
+        "solana",
+        "tron"
+      ],
+      "comments": [],
+      "entity_designation_date": "2026-08-07",
+      "entity_id": "58287",
+      "entity_name": "SHPS Shelbit",
+      "party_type": "Entity",
+      "programs": [
+        "SDGT"
+      ],
+      "related_entities": []
+    },
+    {
+      "address_count": 52,
+      "addresses": [
+        "TAQPzv9941nVuTj4ng2vd6L11Re57r42pW",
+        "TAkpWPt2JZdiLSkG7ZX2VAQkZQsnGZ1nqh",
+        "TBEqQGTxXRWXXeqe7ZwmSB6hc5MMMMMMMM",
+        "TBKpozurdWLrbKkxtDqkveeq1dSB8Axj3V",
+        "TBNjCi1d5Ns6ec5aMp28LpfKcX7xTpykAN",
+        "TCoKgVdQbSyPnJnf9oNUNQn3dWMDD9wbQL",
+        "TDU61o35UEe5hdB3R16c116DrPSV4kiyKz",
+        "TEECjwHqVG8sDmM3VtscjuCaRe5p351MU7",
+        "TF7LUSoZQyDFxTFzCL11saBHAqMAyPh8dK",
+        "TG83Fk56S2mycAUMYHZyZp9wMg6DCf4bUn",
+        "TGSGw4aUeAMNCfD8WqLRLe8ErQiJ1vqghj",
+        "TGcewGsDLy7Fzc66kXXEB8Kh2b6u2XCvnV",
+        "TGjYoJLhfAiD2BRV9hwCeuHhZ54D3gLKTd",
+        "TGu8xk3u1QcA9FNCQZ4RUTvniiCjNkjXkA",
+        "TH1yknksde3pBY3oWVhUxVTbWbLqdafqYT",
+        "THH9JJNbLDN7qs1CyTxJQEjhC9y5FnZUhU",
+        "THifikwE6RtxYNWdcP9CWUjXS8Gh1xBCoa",
+        "TJ6NznpBV5uUpp5uZGDub9zD1999999999",
+        "TK3n8pGHvDTcK53mpfeDAMzdwjb22qvFU3",
+        "TKRNCETxbiMmyyMraCkgdXKdLr1ZkmKxV5",
+        "TLHWeZcDmXk6idnaGwsQ9CEmK24KpoGgRM",
+        "TM9c5uR2UKwd5fMySgaoYSjphRyi3AjAtc",
+        "TMdZfVVAsxKsbXGmV3kBnEgM69z3QHH3kz",
+        "TNUQ2rZSRjZaGhtbwaFZEvuaemMj5z5Fnm",
+        "TNwe3WoEX6XrQ5NPAeWPkvpTtdaf27XYxK",
+        "TPD4pmojFA2f2RvgnSDa7YCuGJ4BeS9yK2",
+        "TQhT3QWAbFiy6GEYuBrbK97uP3XVmTpRD8",
+        "TR983hNyUNgrNSB1xncG9thZNhgYpbNvSh",
+        "TRyQivSkQChryfnYnE1bUmJhnL3TvKUpvS",
+        "TSmcHwvTR27Ao4NN8HhPFCVcPU5aTEqLDt",
+        "TT4WKPQscK7fkxrPj1E9PjZp1HTVBUpoTm",
+        "TTWBrNgoooSs9HQQKMty3ZQDbS9LzgjNiH",
+        "TTWRf2MD6zJ26bS4uKCNrcp84aAr7AmTjm",
+        "TTYf9kcvABTSizXsdbC2E5co6jx9jvJ111",
+        "TThRMUSidD4gQeCnu56cFfCmqS421Nmbu7",
+        "TTjHn8qNVxazB3UroiekGRPuM2w2GwvNbn",
+        "TTmvr41Fa9LeWJQ8NKQ5t4wFUspgEA1mJF",
+        "TTrHak4biV5ZtNwN1K8oi7916CjmeVVeH8",
+        "TW5tokvhEfrb77z98Rc8HqbkzQJ6sxYtGX",
+        "TWHwre81Mv4hvupNdHnsYX9FPocm29dQQQ",
+        "TWPma8xH48AEN93x2krdukV9e1j6sPsBeS",
+        "TWqcMjV7Wq2RHe2CSiKQHpkn6A7B2AWUPe",
+        "TXHX2NUvcgft4zs6MkkUtdNVERPTavHDWN",
+        "TXT9atp8qBMXKbFYnRyWkM88UXYyobQNLP",
+        "TXka5xc6mEkcoVXR7F2TFDKernyLt3XyW4",
+        "TXtH3iUipk6DZnYNu3kgjDsnSSLHLz8ZZU",
+        "TYZKYK2fbvw3EAPES2daFvoV4DqPna43Jd",
+        "TYkE8VwX1SGHM3Q2CA29nka5U2F2khKAj5",
+        "TYq3iRujcBELXX89i9JY32UmLxcyZAJe7E",
+        "TYvjt4ZKfsipHjA52nzgjUjDBF622SLCih",
+        "TZ42sU5kQ2n5rLZ6PhEGkmfLtmHjoi2vpr",
+        "TZ8zsUe9M9tkhrFtfE7vMMmEwgVEF3n2UN"
+      ],
+      "aliases": [
+        "Xinbi"
+      ],
+      "chains": [
+        "tron"
+      ],
+      "comments": [],
+      "entity_designation_date": "2026-09-09",
+      "entity_id": "58361",
+      "entity_name": "Xinbi Guarantee",
+      "party_type": "Entity",
+      "programs": [
+        "TCO"
+      ],
+      "related_entities": [
+        {
+          "direction": "incoming",
+          "entity_id": "58362",
+          "entity_name": "Anwen Technology Co., Ltd.",
+          "former": false,
+          "relation_type": "Providing support to"
+        },
+        {
+          "direction": "incoming",
+          "entity_id": "58365",
+          "entity_name": "SafeW Technology Co., Ltd.",
+          "former": false,
+          "relation_type": "Providing support to"
+        }
+      ]
+    },
+    {
+      "address_count": 1,
+      "addresses": [
+        "TJCBpxZ3yC7C7oegSRZMFxBcscmUVeSA36"
+      ],
+      "aliases": [
+        "Tsoris Alberto"
+      ],
+      "chains": [
+        "tron"
+      ],
+      "comments": [],
+      "entity_designation_date": "2026-08-24",
+      "entity_id": "58409",
+      "entity_name": "Tsoris Almpertos",
+      "party_type": "Individual",
+      "programs": [
+        "IRAN-EO13902"
+      ],
+      "related_entities": []
+    },
+    {
+      "address_count": 1,
+      "addresses": [
+        "TVwLtgUXyDhmcSoQ9x2z9QSua41f8mDFvU"
+      ],
+      "aliases": [
+        "Vare Alex",
+        "Varela Alex"
+      ],
+      "chains": [
+        "tron"
+      ],
+      "comments": [],
+      "entity_designation_date": "2026-11-19",
+      "entity_id": "58806",
+      "entity_name": "Alexandre Varela Villar",
+      "party_type": "Individual",
+      "programs": [
+        "ILLICIT-DRUGS-EO14059"
+      ],
+      "related_entities": [
+        {
+          "direction": "outgoing",
+          "entity_id": "58804",
+          "entity_name": "Comanchero Outlaw Motorcycle Gang",
+          "former": false,
+          "relation_type": "Leader or official of"
+        }
+      ]
+    },
+    {
+      "address_count": 4,
+      "addresses": [
+        "0x12Ea80238C7d805D003ce793594e92d84A6f4E8d",
+        "0x761edd5e4546229a0bd35ae99b4d3d01cf4a3510",
+        "TQKoDq5aCrWAciiNtete5pDYVN38i4qFN1",
+        "TXmrnVgsqCMJncYHTXchuJ5z111BXSj4g3"
+      ],
+      "aliases": [],
+      "chains": [
+        "ethereum",
+        "tron"
+      ],
+      "comments": [],
+      "entity_designation_date": "2026-10-28",
+      "entity_id": "58886",
+      "entity_name": "Boykov Ilya Aleksandrovich",
+      "party_type": "Individual",
+      "programs": [
+        "DPRK2"
+      ],
+      "related_entities": [
+        {
+          "direction": "outgoing",
+          "entity_id": "48260",
+          "entity_name": "Limited Liability Company Alis",
+          "former": false,
+          "relation_type": "Providing support to"
+        }
+      ]
+    },
+    {
+      "address_count": 1,
+      "addresses": [
+        "0xE4C9a7F68B1EbA4508f54f07f7378847318dD1A3"
+      ],
+      "aliases": [
+        "Kim Ki-hyo'k"
+      ],
+      "chains": [
+        "ethereum"
+      ],
+      "comments": [],
+      "entity_designation_date": "2026-10-28",
+      "entity_id": "58887",
+      "entity_name": "Kim Ki Hyok",
+      "party_type": "Individual",
+      "programs": [
+        "DPRK2"
+      ],
+      "related_entities": [
+        {
+          "direction": "outgoing",
+          "entity_id": "43379",
+          "entity_name": "Chinyong Information Technology Cooperation Company",
+          "former": false,
+          "relation_type": "Providing support to"
+        }
+      ]
+    },
+    {
+      "address_count": 4,
+      "addresses": [
+        "0x761edd5e4546229a0bd35ae99b4d3d01cf4a3510",
+        "TCV4qdpTxoMyqkn7sSPeRrXmhH5JFxMvmT",
+        "TFksjBcHPYqgAax2USheQuaT1ydRKyZRdg",
+        "TQCBdU4K92oxLAkzwexZpqVZJhmPbtLYMm"
+      ],
+      "aliases": [],
+      "chains": [
+        "ethereum",
+        "tron"
+      ],
+      "comments": [],
+      "entity_designation_date": "2026-10-28",
+      "entity_id": "58889",
+      "entity_name": "Obertas Vitold Viktorovich",
+      "party_type": "Individual",
+      "programs": [
+        "DPRK2"
+      ],
+      "related_entities": []
+    },
+    {
+      "address_count": 1,
+      "addresses": [
+        "TJHZswisiMgjioAVpmpMSWXCeQGCPjcTMK"
+      ],
+      "aliases": [
+        "Million Exchange",
+        "Millionex",
+        "Million Money Exchange"
+      ],
+      "chains": [
+        "tron"
+      ],
+      "comments": [],
+      "entity_designation_date": "2026-11-06",
+      "entity_id": "59091",
+      "entity_name": "Diverse Trade Inc",
+      "party_type": "Entity",
+      "programs": [
+        "IRAN-EO13902"
+      ],
+      "related_entities": []
+    },
+    {
+      "address_count": 1,
+      "addresses": [
+        "TCreRMzGspdHNEkqkasejS6xTzqXNkYJJZ"
+      ],
+      "aliases": [
+        "CCurrency Exchange",
+        "Sarafi C",
+        "C Exchange",
+        "Cryptoyal",
+        "Parsis Exchange",
+        "Salam Exchange",
+        "Sarafi Capital"
+      ],
+      "chains": [
+        "tron"
+      ],
+      "comments": [],
+      "entity_designation_date": "2026-11-06",
+      "entity_id": "59093",
+      "entity_name": "CCC Inc",
+      "party_type": "Entity",
+      "programs": [
+        "IRAN-EO13902"
+      ],
+      "related_entities": []
+    },
+    {
+      "address_count": 1,
+      "addresses": [
+        "TW5NEaaoPHXC1rt5PaYgG474gQ49oiZ2F5"
+      ],
+      "aliases": [
+        "Farah Exchange"
+      ],
+      "chains": [
+        "tron"
+      ],
+      "comments": [],
+      "entity_designation_date": "2026-11-06",
+      "entity_id": "59095",
+      "entity_name": "2397639 Ontario Ltd",
+      "party_type": "Entity",
+      "programs": [
+        "IRAN-EO13902"
+      ],
+      "related_entities": []
+    },
+    {
+      "address_count": 3,
+      "addresses": [
+        "THauYJJEaFGLpEknoKnYmXmT5TCeQGKjDE",
+        "TJT3JZKJWVHVkKRKSmWmg5UYHhAqBM7mfP",
+        "TLyRLCNwBhaXkYak1bTFUYTj72crbgN5Vy"
+      ],
+      "aliases": [
+        "Amin Exchange Vancouver",
+        "Sarafi Amin"
+      ],
+      "chains": [
+        "tron"
+      ],
+      "comments": [],
+      "entity_designation_date": "2026-11-06",
+      "entity_id": "59096",
+      "entity_name": "1380079 BC Ltd",
+      "party_type": "Entity",
+      "programs": [
+        "IRAN-EO13902"
+      ],
+      "related_entities": []
+    }
+  ],
+  "total_entities": 114
+}

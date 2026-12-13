@@ -1,0 +1,25 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "ofac-naughtylist",
+  "main": "worker/index.js",
+  "compatibility_date": "2026-10-20",
+  "workers_dev": true,
+  "routes": [
+    { "pattern": "ofac.naughtylist.net", "custom_domain": true }
+  ],
+  "assets": {
+    "directory": "./data",
+    "binding": "ASSETS",
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "none",
+    "run_worker_first": [
+      "/v1/check*",
+      "/v1/hash-prefix/*",
+      "/v1/shields.json",
+      "/mcp"
+    ]
+  },
+  "observability": {
+    "enabled": true
+  }
+}

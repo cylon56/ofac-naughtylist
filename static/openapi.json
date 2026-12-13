@@ -1,0 +1,511 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "OFAC Naughty List API",
+    "version": "1.0.0",
+    "summary": "Zero-dependency Cloudflare Worker API, k-anonymity screening, MCP server, and static exports for OFAC SDN sanctioned digital currency addresses.",
+    "description": "Screens cryptocurrency addresses against the daily-updated U.S. Treasury OFAC SDN digital currency dataset. All API responses include CORS headers, ETag based on dataset_sha256, and provenance metadata.",
+    "license": {
+      "name": "MIT"
+    }
+  },
+  "servers": [
+    {
+      "url": "/",
+      "description": "Current deployment origin"
+    }
+  ],
+  "tags": [
+    { "name": "Screening", "description": "Real-time and k-anonymity address screening endpoints" },
+    { "name": "MCP", "description": "Streamable HTTP Model Context Protocol JSON-RPC 2.0 server" },
+    { "name": "Metadata", "description": "Dataset provenance, badges, and static exports" }
+  ],
+  "paths": {
+    "/v1/check/{address}": {
+      "get": {
+        "operationId": "checkAddress",
+        "tags": ["Screening"],
+        "summary": "Check a single cryptocurrency address",
+        "description": "Auto-normalizes whitespace, EVM 0x addresses (lowercased), and Bitcoin Bech32 bc1 addresses (lowercased). Preserves exact casing for Base58 and other case-sensitive formats.",
+        "parameters": [
+          {
+            "name": "address",
+            "in": "path",
+            "required": true,
+            "description": "Cryptocurrency address to screen.",
+            "schema": { "type": "string", "minLength": 1 }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Screening result",
+            "headers": {
+              "ETag": { "schema": { "type": "string" }, "description": "Quoted dataset_sha256 digest" },
+              "Cache-Control": { "schema": { "type": "string" } }
+            },
+            "content": {
+              "application/json": {
+                "schema": { "$ref": "#/components/schemas/CheckResponse" }
+              }
+            }
+          },
+          "304": { "description": "Not Modified (If-None-Match matched current dataset ETag)" },
+          "400": {
+            "description": "Invalid or empty address parameter",
+            "content": { "application/json": { "schema": { "$ref": "#/components/schemas/ErrorResponse" } } }
+          }
+        }
+      }
+    },
+    "/v1/check/batch": {
+      "post": {
+        "operationId": "checkAddressBatch",
+        "tags": ["Screening"],
+        "summary": "Batch-screen up to 1,000 cryptocurrency addresses",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": { "$ref": "#/components/schemas/BatchCheckRequest" }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Batch screening results",
+            "content": {
+              "application/json": {
+                "schema": { "$ref": "#/components/schemas/BatchCheckResponse" }
+              }
+            }
+          },
+          "400": {
+            "description": "Invalid JSON body or batch exceeds 1,000 addresses",
+            "content": { "application/json": { "schema": { "$ref": "#/components/schemas/ErrorResponse" } } }
+          }
+        }
+      }
+    },
+    "/v1/hash-prefix/{prefix}": {
+      "get": {
+        "operationId": "getHashPrefix",
+        "tags": ["Screening"],
+        "summary": "HIBP-style k-anonymity SHA-256 hash prefix lookup",
+        "description": "Returns all full lowercase SHA-256 digests of normalized sanctioned addresses that begin with the given 5-character hexadecimal prefix, enabling private local matching.",
+        "parameters": [
+          {
+            "name": "prefix",
+            "in": "path",
+            "required": true,
+            "description": "Exactly 5 hexadecimal characters of the lowercase SHA-256 digest of the normalized address.",
+            "schema": { "type": "string", "pattern": "^[0-9a-fA-F]{5}$" }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Matching SHA-256 hashes for the requested prefix",
+            "content": {
+              "application/json": {
+                "schema": { "$ref": "#/components/schemas/HashPrefixResponse" }
+              }
+            }
+          },
+          "400": {
+            "description": "Prefix is not exactly 5 hexadecimal characters",
+            "content": { "application/json": { "schema": { "$ref": "#/components/schemas/ErrorResponse" } } }
+          }
+        }
+      }
+    },
+    "/v1/shields.json": {
+      "get": {
+        "operationId": "getShieldsBadge",
+        "tags": ["Metadata"],
+        "summary": "Shields.io dynamic endpoint badge payload",
+        "responses": {
+          "200": {
+            "description": "Shields.io endpoint schema v1 payload",
+            "content": {
+              "application/json": {
+                "schema": { "$ref": "#/components/schemas/ShieldsBadge" }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/mcp": {
+      "get": {
+        "operationId": "getMcpInfo",
+        "tags": ["MCP"],
+        "summary": "Discover MCP server metadata and available read-only tools",
+        "responses": {
+          "200": {
+            "description": "MCP server capabilities and tool catalog",
+            "content": {
+              "application/json": {
+                "schema": { "type": "object" }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "operationId": "callMcp",
+        "tags": ["MCP"],
+        "summary": "Streamable HTTP MCP JSON-RPC 2.0 endpoint",
+        "description": "Supports initialize, notifications/initialized, ping, tools/list, and tools/call for check_address, search_entities, get_entity_wallets, and get_recent_changes.",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": { "$ref": "#/components/schemas/JsonRpcRequest" }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "JSON-RPC 2.0 response",
+            "content": {
+              "application/json": {
+                "schema": { "$ref": "#/components/schemas/JsonRpcResponse" }
+              }
+            }
+          },
+          "202": { "description": "Accepted (for JSON-RPC notifications such as notifications/initialized)" },
+          "400": {
+            "description": "JSON-RPC parse error (-32700)",
+            "content": { "application/json": { "schema": { "$ref": "#/components/schemas/JsonRpcResponse" } } }
+          }
+        }
+      }
+    },
+    "/metadata.json": {
+      "get": {
+        "operationId": "getMetadata",
+        "tags": ["Metadata"],
+        "summary": "Static dataset metadata and provenance summary",
+        "responses": {
+          "200": {
+            "description": "Dataset metadata",
+            "content": { "application/json": { "schema": { "$ref": "#/components/schemas/Metadata" } } }
+          }
+        }
+      }
+    },
+    "/by-address.json": {
+      "get": {
+        "operationId": "getByAddressMap",
+        "tags": ["Metadata"],
+        "summary": "Static map of normalized address to sanction record",
+        "responses": {
+          "200": {
+            "description": "Dictionary keyed by normalized address",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "additionalProperties": { "$ref": "#/components/schemas/AddressRecord" }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/entities.json": {
+      "get": {
+        "operationId": "getEntities",
+        "tags": ["Metadata"],
+        "summary": "Static list of sanctioned entities and their wallets",
+        "responses": {
+          "200": {
+            "description": "Sanctioned entities index",
+            "content": { "application/json": { "schema": { "$ref": "#/components/schemas/EntitiesDocument" } } }
+          }
+        }
+      }
+    },
+    "/all_addresses.json": {
+      "get": {
+        "operationId": "getAllAddresses",
+        "tags": ["Metadata"],
+        "summary": "Static combined dataset of all sanctioned addresses",
+        "responses": {
+          "200": {
+            "description": "Complete sanctioned address export",
+            "content": { "application/json": { "schema": { "type": "object" } } }
+          }
+        }
+      }
+    },
+    "/chains/{chain}.json": {
+      "get": {
+        "operationId": "getChainAddresses",
+        "tags": ["Metadata"],
+        "summary": "Static per-chain address file (including consolidated evm.json)",
+        "parameters": [
+          {
+            "name": "chain",
+            "in": "path",
+            "required": true,
+            "schema": { "type": "string" },
+            "examples": {
+              "evm": { "value": "evm" },
+              "ethereum": { "value": "ethereum" },
+              "bitcoin": { "value": "bitcoin" },
+              "tron": { "value": "tron" }
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Per-chain sanctioned addresses",
+            "content": { "application/json": { "schema": { "type": "object" } } }
+          }
+        }
+      }
+    },
+    "/changelog/latest.json": {
+      "get": {
+        "operationId": "getLatestChangelog",
+        "tags": ["Metadata"],
+        "summary": "Latest sanctions additions and delistings diff",
+        "responses": {
+          "200": {
+            "description": "Latest changelog entry",
+            "content": { "application/json": { "schema": { "$ref": "#/components/schemas/ChangelogLatest" } } }
+          },
+          "404": { "description": "No changelog generated yet" }
+        }
+      }
+    },
+    "/feed.xml": {
+      "get": {
+        "operationId": "getAtomFeed",
+        "tags": ["Metadata"],
+        "summary": "Atom/RSS feed of recent sanctions list updates",
+        "responses": {
+          "200": {
+            "description": "XML syndication feed",
+            "content": { "application/atom+xml": { "schema": { "type": "string" } } }
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "Provenance": {
+        "type": "object",
+        "required": ["ofac_date_of_issue", "dataset_sha256", "last_updated", "schema_version"],
+        "properties": {
+          "ofac_date_of_issue": { "type": ["string", "null"] },
+          "dataset_sha256": { "type": ["string", "null"] },
+          "last_updated": { "type": ["string", "null"] },
+          "schema_version": { "type": ["string", "null"] }
+        }
+      },
+      "EntitySummary": {
+        "type": "object",
+        "properties": {
+          "entity_id": { "type": ["integer", "string"] },
+          "entity_name": { "type": "string" },
+          "party_type": { "type": ["string", "null"] },
+          "programs": { "type": "array", "items": { "type": "string" } },
+          "entity_designation_date": { "type": ["string", "null"] }
+        }
+      },
+      "EntityDetails": {
+        "allOf": [
+          { "$ref": "#/components/schemas/EntitySummary" },
+          {
+            "type": "object",
+            "properties": {
+              "aliases": { "type": "array", "items": { "type": "string" } },
+              "comments": { "type": "array", "items": { "type": "string" } },
+              "related_entities": { "type": "array", "items": { "type": "object" } }
+            }
+          }
+        ]
+      },
+      "EntityRecord": {
+        "allOf": [
+          { "$ref": "#/components/schemas/EntityDetails" },
+          {
+            "type": "object",
+            "properties": {
+              "address_count": { "type": "integer" },
+              "chains": { "type": "array", "items": { "type": "string" } },
+              "addresses": { "type": "array", "items": {} }
+            }
+          }
+        ]
+      },
+      "EntitiesDocument": {
+        "type": "object",
+        "properties": {
+          "total_entities": { "type": "integer" },
+          "entities": { "type": "array", "items": { "$ref": "#/components/schemas/EntityRecord" } }
+        }
+      },
+      "AddressRecord": {
+        "type": "object",
+        "properties": {
+          "address": { "type": "string" },
+          "address_normalized": { "type": "string" },
+          "chain": { "type": "string" },
+          "chains": { "type": "array", "items": { "type": "string" } },
+          "ofac_tickers": { "type": "array", "items": { "type": "string" } },
+          "evm_compatible": { "type": "boolean" },
+          "entity_id": { "type": ["integer", "string"] },
+          "entity_name": { "type": "string" },
+          "programs": { "type": "array", "items": { "type": "string" } },
+          "date_listed": { "type": ["string", "null"] },
+          "entity_designation_date": { "type": ["string", "null"] },
+          "first_seen": { "type": ["string", "null"] },
+          "entities": { "type": "array", "items": { "$ref": "#/components/schemas/EntitySummary" } }
+        }
+      },
+      "CheckItem": {
+        "type": "object",
+        "required": ["sanctioned", "query", "address_normalized", "match", "evm_cross_chain_warning"],
+        "properties": {
+          "sanctioned": { "type": "boolean" },
+          "query": { "type": "string" },
+          "address_normalized": { "type": "string" },
+          "match": {
+            "description": "The address record, with each entity's aliases, comments and related_entities joined from /entities.json.",
+            "oneOf": [
+              {
+                "allOf": [
+                  { "$ref": "#/components/schemas/AddressRecord" },
+                  {
+                    "type": "object",
+                    "properties": {
+                      "entities": { "type": "array", "items": { "$ref": "#/components/schemas/EntityDetails" } }
+                    }
+                  }
+                ]
+              },
+              { "type": "null" }
+            ]
+          },
+          "evm_cross_chain_warning": { "type": "boolean" }
+        }
+      },
+      "CheckResponse": {
+        "allOf": [
+          { "$ref": "#/components/schemas/CheckItem" },
+          {
+            "type": "object",
+            "required": ["provenance"],
+            "properties": {
+              "provenance": { "$ref": "#/components/schemas/Provenance" }
+            }
+          }
+        ]
+      },
+      "BatchCheckRequest": {
+        "type": "object",
+        "required": ["addresses"],
+        "properties": {
+          "addresses": {
+            "type": "array",
+            "maxItems": 1000,
+            "items": { "type": "string" }
+          }
+        }
+      },
+      "BatchCheckResponse": {
+        "type": "object",
+        "required": ["checked", "sanctioned_count", "results", "provenance"],
+        "properties": {
+          "checked": { "type": "integer" },
+          "sanctioned_count": { "type": "integer" },
+          "results": { "type": "array", "items": { "$ref": "#/components/schemas/CheckItem" } },
+          "provenance": { "$ref": "#/components/schemas/Provenance" }
+        }
+      },
+      "HashPrefixResponse": {
+        "type": "object",
+        "required": ["prefix", "count", "hashes", "provenance"],
+        "properties": {
+          "prefix": { "type": "string", "pattern": "^[0-9a-f]{5}$" },
+          "count": { "type": "integer" },
+          "hashes": { "type": "array", "items": { "type": "string", "pattern": "^[0-9a-f]{64}$" } },
+          "provenance": { "$ref": "#/components/schemas/Provenance" }
+        }
+      },
+      "ShieldsBadge": {
+        "type": "object",
+        "required": ["schemaVersion", "label", "message", "color"],
+        "properties": {
+          "schemaVersion": { "type": "integer", "const": 1 },
+          "label": { "type": "string" },
+          "message": { "type": "string" },
+          "color": { "type": "string" }
+        }
+      },
+      "Metadata": {
+        "type": "object",
+        "properties": {
+          "schema_version": { "type": "string" },
+          "ofac_date_of_issue": { "type": ["string", "null"] },
+          "source_xml_sha256": { "type": ["string", "null"] },
+          "dataset_sha256": { "type": ["string", "null"] },
+          "last_updated": { "type": "string" },
+          "last_checked": { "type": "string" },
+          "total_addresses": { "type": "integer" },
+          "total_unique_entities": { "type": "integer" },
+          "chains": { "type": "object" },
+          "ofac_tickers_found": { "type": "array", "items": { "type": "string" } }
+        }
+      },
+      "ChangelogLatest": {
+        "type": "object",
+        "properties": {
+          "date": { "type": "string" },
+          "ofac_date_of_issue": { "type": ["string", "null"] },
+          "added_count": { "type": "integer" },
+          "removed_count": { "type": "integer" },
+          "added": { "type": "array", "items": {} },
+          "removed": { "type": "array", "items": {} }
+        }
+      },
+      "JsonRpcRequest": {
+        "type": "object",
+        "required": ["jsonrpc", "method"],
+        "properties": {
+          "jsonrpc": { "type": "string", "const": "2.0" },
+          "id": { "type": ["string", "integer", "null"] },
+          "method": { "type": "string" },
+          "params": { "type": "object" }
+        }
+      },
+      "JsonRpcResponse": {
+        "type": "object",
+        "required": ["jsonrpc"],
+        "properties": {
+          "jsonrpc": { "type": "string", "const": "2.0" },
+          "id": { "type": ["string", "integer", "null"] },
+          "result": {},
+          "error": {
+            "type": "object",
+            "properties": {
+              "code": { "type": "integer" },
+              "message": { "type": "string" }
+            }
+          }
+        }
+      },
+      "ErrorResponse": {
+        "type": "object",
+        "required": ["error"],
+        "properties": {
+          "error": { "type": "string" }
+        }
+      }
+    }
+  }
+}

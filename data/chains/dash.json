@@ -3,10 +3,29 @@
   "addresses": [
     {
       "address": "XcuGqRfrR85zyDrzVr1gSL5RNjwwpbu2KS",
+      "address_checksum": null,
+      "address_normalized": "XcuGqRfrR85zyDrzVr1gSL5RNjwwpbu2KS",
+      "chain": "dash",
+      "chains": [
+        "dash"
+      ],
       "date_listed": "2026-07-13",
-      "entity_id": 57978,
+      "entities": [
+        {
+          "entity_designation_date": "2026-07-13",
+          "entity_id": "57978",
+          "entity_name": "Rashevskyi Dmytro",
+          "party_type": "Individual",
+          "programs": [
+            "CYBER4"
+          ]
+        }
+      ],
+      "entity_designation_date": "2026-07-13",
+      "entity_id": "57978",
       "entity_name": "Rashevskyi Dmytro",
       "evm_compatible": false,
+      "first_seen": "2026-12-10",
       "ofac_tickers": [
         "DASH"
       ],
@@ -19,10 +38,29 @@
     },
     {
       "address": "XnPFsRWTaSgiVauosEwQ6dEitGYXgwznz2",
+      "address_checksum": null,
+      "address_normalized": "XnPFsRWTaSgiVauosEwQ6dEitGYXgwznz2",
+      "chain": "dash",
+      "chains": [
+        "dash"
+      ],
       "date_listed": "2020-09-16",
-      "entity_id": 29585,
+      "entities": [
+        {
+          "entity_designation_date": "2020-09-16",
+          "entity_id": "29585",
+          "entity_name": "KARASAVIDI Dmitrii",
+          "party_type": "Individual",
+          "programs": [
+            "CYBER2"
+          ]
+        }
+      ],
+      "entity_designation_date": "2020-09-16",
+      "entity_id": "29585",
       "entity_name": "KARASAVIDI Dmitrii",
       "evm_compatible": false,
+      "first_seen": "2026-12-10",
       "ofac_tickers": [
         "DASH"
       ],
@@ -35,10 +73,29 @@
     },
     {
       "address": "XowUeMFa1FkEUnAHL78E5oqpezMfSB6xP1",
+      "address_checksum": null,
+      "address_normalized": "XowUeMFa1FkEUnAHL78E5oqpezMfSB6xP1",
+      "chain": "dash",
+      "chains": [
+        "dash"
+      ],
       "date_listed": "2026-07-13",
-      "entity_id": 57978,
+      "entities": [
+        {
+          "entity_designation_date": "2026-07-13",
+          "entity_id": "57978",
+          "entity_name": "Rashevskyi Dmytro",
+          "party_type": "Individual",
+          "programs": [
+            "CYBER4"
+          ]
+        }
+      ],
+      "entity_designation_date": "2026-07-13",
+      "entity_id": "57978",
       "entity_name": "Rashevskyi Dmytro",
       "evm_compatible": false,
+      "first_seen": "2026-12-10",
       "ofac_tickers": [
         "DASH"
       ],
@@ -51,16 +108,36 @@
     },
     {
       "address": "Xs3vzQmNvAxRa3Xo8XzQqUb3BMgb9EogF4",
+      "address_checksum": null,
+      "address_normalized": "Xs3vzQmNvAxRa3Xo8XzQqUb3BMgb9EogF4",
+      "chain": "dash",
+      "chains": [
+        "dash"
+      ],
       "date_listed": "2020-09-10",
-      "entity_id": 29702,
+      "entities": [
+        {
+          "entity_designation_date": "2020-09-10",
+          "entity_id": "29702",
+          "entity_name": "Lifshits Artem Mikhaylovich",
+          "party_type": "Individual",
+          "programs": [
+            "ELECTION-EO13848",
+            "CYBER2"
+          ]
+        }
+      ],
+      "entity_designation_date": "2020-09-10",
+      "entity_id": "29702",
       "entity_name": "Lifshits Artem Mikhaylovich",
       "evm_compatible": false,
+      "first_seen": "2026-12-10",
       "ofac_tickers": [
         "DASH"
       ],
       "programs": [
-        "ELECTION-EO13848",
-        "CYBER2"
+        "CYBER2",
+        "ELECTION-EO13848"
       ],
       "source_feature_ids": [
         36620
@@ -68,10 +145,31 @@
     },
     {
       "address": "XyARKoupuArYtToA2S6yMdnoquDCDaBsaT",
+      "address_checksum": null,
+      "address_normalized": "XyARKoupuArYtToA2S6yMdnoquDCDaBsaT",
+      "chain": "dash",
+      "chains": [
+        "dash"
+      ],
       "date_listed": "2021-04-15",
-      "entity_id": 31164,
+      "entities": [
+        {
+          "entity_designation_date": "2021-04-15",
+          "entity_id": "31164",
+          "entity_name": "Association for Free Research and International Cooperation",
+          "party_type": "Entity",
+          "programs": [
+            "CYBER2",
+            "ELECTION-EO13848",
+            "UKRAINE-EO13661"
+          ]
+        }
+      ],
+      "entity_designation_date": "2021-04-15",
+      "entity_id": "31164",
       "entity_name": "Association for Free Research and International Cooperation",
       "evm_compatible": false,
+      "first_seen": "2026-12-10",
       "ofac_tickers": [
         "DASH"
       ],
@@ -87,5 +185,5 @@
   ],
   "chain": "dash",
   "source_list": "SDN",
-  "source_xml_url": "https://www.treasury.gov/ofac/downloads/sanctions/1.0/sdn_advanced.xml"
+  "source_xml_url": "https://sanctionslistservice.ofac.treas.gov/api/publicationpreview/exports/sdn_advanced.xml"
 }

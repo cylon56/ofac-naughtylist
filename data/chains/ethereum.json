@@ -3,10 +3,29 @@
   "addresses": [
     {
       "address": "0x0330070FD38Ec3bB94F58FA55D40368271E9e54A",
+      "address_checksum": "0x0330070FD38Ec3bB94F58FA55D40368271E9e54A",
+      "address_normalized": "0x0330070fd38ec3bb94f58fa55d40368271e9e54a",
+      "chain": "ethereum",
+      "chains": [
+        "ethereum"
+      ],
       "date_listed": "2026-03-12",
-      "entity_id": 57056,
+      "entities": [
+        {
+          "entity_designation_date": "2026-03-12",
+          "entity_id": "57056",
+          "entity_name": "AMNOKGANG TECHNOLOGY DEVELOPMENT COMPANY",
+          "party_type": "Entity",
+          "programs": [
+            "DPRK4"
+          ]
+        }
+      ],
+      "entity_designation_date": "2026-03-12",
+      "entity_id": "57056",
       "entity_name": "AMNOKGANG TECHNOLOGY DEVELOPMENT COMPANY",
       "evm_compatible": true,
+      "first_seen": "2026-12-10",
       "ofac_tickers": [
         "ETH"
       ],
@@ -19,10 +38,30 @@
     },
     {
       "address": "0x038989cbb1710c72b9920dc4fa529158f463e72c",
+      "address_checksum": "0x038989cBB1710C72b9920Dc4Fa529158f463e72c",
+      "address_normalized": "0x038989cbb1710c72b9920dc4fa529158f463e72c",
+      "chain": "ethereum",
+      "chains": [
+        "ethereum"
+      ],
       "date_listed": "2026-05-20",
-      "entity_id": 57107,
+      "entities": [
+        {
+          "entity_designation_date": "2026-05-20",
+          "entity_id": "57107",
+          "entity_name": "Ojeda Aviles Armando de Jesus",
+          "party_type": "Individual",
+          "programs": [
+            "ILLICIT-DRUGS-EO14059",
+            "SDGT"
+          ]
+        }
+      ],
+      "entity_designation_date": "2026-05-20",
+      "entity_id": "57107",
       "entity_name": "Ojeda Aviles Armando de Jesus",
       "evm_compatible": true,
+      "first_seen": "2026-12-10",
       "ofac_tickers": [
         "ETH"
       ],
@@ -36,10 +75,29 @@
     },
     {
       "address": "0x04DBA1194ee10112fE6C3207C0687DEf0e78baCf",
+      "address_checksum": "0x04DBA1194ee10112fE6C3207C0687DEf0e78baCf",
+      "address_normalized": "0x04dba1194ee10112fe6c3207c0687def0e78bacf",
+      "chain": "ethereum",
+      "chains": [
+        "ethereum"
+      ],
       "date_listed": "2022-11-09",
-      "entity_id": 39585,
+      "entities": [
+        {
+          "entity_designation_date": "2022-11-09",
+          "entity_id": "39585",
+          "entity_name": "Peijnenburg Alex Adrianus Martinus",
+          "party_type": "Individual",
+          "programs": [
+            "ILLICIT-DRUGS-EO14059"
+          ]
+        }
+      ],
+      "entity_designation_date": "2022-11-09",
+      "entity_id": "39585",
       "entity_name": "Peijnenburg Alex Adrianus Martinus",
       "evm_compatible": true,
+      "first_seen": "2026-12-10",
       "ofac_tickers": [
         "ETH"
       ],
@@ -52,10 +110,29 @@
     },
     {
       "address": "0x08723392Ed15743cc38513C4925f5e6be5c17243",
+      "address_checksum": "0x08723392Ed15743cc38513C4925f5e6be5c17243",
+      "address_normalized": "0x08723392ed15743cc38513c4925f5e6be5c17243",
+      "chain": "ethereum",
+      "chains": [
+        "ethereum"
+      ],
       "date_listed": "2019-09-13",
-      "entity_id": 27307,
+      "entities": [
+        {
+          "entity_designation_date": "2019-09-13",
+          "entity_id": "27307",
+          "entity_name": "Lazarus Group",
+          "party_type": "Entity",
+          "programs": [
+            "DPRK3"
+          ]
+        }
+      ],
+      "entity_designation_date": "2019-09-13",
+      "entity_id": "27307",
       "entity_name": "Lazarus Group",
       "evm_compatible": true,
+      "first_seen": "2026-12-10",
       "ofac_tickers": [
         "ETH"
       ],
@@ -68,10 +145,29 @@
     },
     {
       "address": "0x08b2eFdcdB8822EfE5ad0Eae55517cf5DC544251",
+      "address_checksum": "0x08b2eFdcdB8822EfE5ad0Eae55517cf5DC544251",
+      "address_normalized": "0x08b2efdcdb8822efe5ad0eae55517cf5dc544251",
+      "chain": "ethereum",
+      "chains": [
+        "ethereum"
+      ],
       "date_listed": "2022-11-09",
-      "entity_id": 39585,
+      "entities": [
+        {
+          "entity_designation_date": "2022-11-09",
+          "entity_id": "39585",
+          "entity_name": "Peijnenburg Alex Adrianus Martinus",
+          "party_type": "Individual",
+          "programs": [
+            "ILLICIT-DRUGS-EO14059"
+          ]
+        }
+      ],
+      "entity_designation_date": "2022-11-09",
+      "entity_id": "39585",
       "entity_name": "Peijnenburg Alex Adrianus Martinus",
       "evm_compatible": true,
+      "first_seen": "2026-12-10",
       "ofac_tickers": [
         "ETH"
       ],
@@ -84,10 +180,30 @@
     },
     {
       "address": "0x0931cA4D13BB4ba75D9B7132AB690265D749a5E7",
+      "address_checksum": "0x0931cA4D13BB4ba75D9B7132AB690265D749a5E7",
+      "address_normalized": "0x0931ca4d13bb4ba75d9b7132ab690265d749a5e7",
+      "chain": "ethereum",
+      "chains": [
+        "ethereum"
+      ],
       "date_listed": "2024-09-26",
-      "entity_id": 50641,
+      "entities": [
+        {
+          "entity_designation_date": "2024-09-26",
+          "entity_id": "50641",
+          "entity_name": "Cryptex",
+          "party_type": "Entity",
+          "programs": [
+            "CYBER2",
+            "RUSSIA-EO14024"
+          ]
+        }
+      ],
+      "entity_designation_date": "2024-09-26",
+      "entity_id": "50641",
       "entity_name": "Cryptex",
       "evm_compatible": true,
+      "first_seen": "2026-12-10",
       "ofac_tickers": [
         "ETH"
       ],
@@ -101,10 +217,29 @@
     },
     {
       "address": "0x098B716B8Aaf21512996dC57EB0615e2383E2f96",
+      "address_checksum": "0x098B716B8Aaf21512996dC57EB0615e2383E2f96",
+      "address_normalized": "0x098b716b8aaf21512996dc57eb0615e2383e2f96",
+      "chain": "ethereum",
+      "chains": [
+        "ethereum"
+      ],
       "date_listed": "2019-09-13",
-      "entity_id": 27307,
+      "entities": [
+        {
+          "entity_designation_date": "2019-09-13",
+          "entity_id": "27307",
+          "entity_name": "Lazarus Group",
+          "party_type": "Entity",
+          "programs": [
+            "DPRK3"
+          ]
+        }
+      ],
+      "entity_designation_date": "2019-09-13",
+      "entity_id": "27307",
       "entity_name": "Lazarus Group",
       "evm_compatible": true,
+      "first_seen": "2026-12-10",
       "ofac_tickers": [
         "ETH"
       ],
@@ -117,10 +252,29 @@
     },
     {
       "address": "0x0Ee5067b06776A89CcC7dC8Ee369984AD7Db5e06",
+      "address_checksum": "0x0Ee5067b06776A89CcC7dC8Ee369984AD7Db5e06",
+      "address_normalized": "0x0ee5067b06776a89ccc7dc8ee369984ad7db5e06",
+      "chain": "ethereum",
+      "chains": [
+        "ethereum"
+      ],
       "date_listed": "2022-11-09",
-      "entity_id": 39585,
+      "entities": [
+        {
+          "entity_designation_date": "2022-11-09",
+          "entity_id": "39585",
+          "entity_name": "Peijnenburg Alex Adrianus Martinus",
+          "party_type": "Individual",
+          "programs": [
+            "ILLICIT-DRUGS-EO14059"
+          ]
+        }
+      ],
+      "entity_designation_date": "2022-11-09",
+      "entity_id": "39585",
       "entity_name": "Peijnenburg Alex Adrianus Martinus",
       "evm_compatible": true,
+      "first_seen": "2026-12-10",
       "ofac_tickers": [
         "ETH"
       ],
@@ -133,10 +287,29 @@
     },
     {
       "address": "0x12Ea80238C7d805D003ce793594e92d84A6f4E8d",
+      "address_checksum": "0x12Ea80238C7d805D003ce793594e92d84A6f4E8d",
+      "address_normalized": "0x12ea80238c7d805d003ce793594e92d84a6f4e8d",
+      "chain": "ethereum",
+      "chains": [
+        "ethereum"
+      ],
       "date_listed": "2026-10-28",
-      "entity_id": 58886,
+      "entities": [
+        {
+          "entity_designation_date": "2026-10-28",
+          "entity_id": "58886",
+          "entity_name": "Boykov Ilya Aleksandrovich",
+          "party_type": "Individual",
+          "programs": [
+            "DPRK2"
+          ]
+        }
+      ],
+      "entity_designation_date": "2026-10-28",
+      "entity_id": "58886",
       "entity_name": "Boykov Ilya Aleksandrovich",
       "evm_compatible": true,
+      "first_seen": "2026-12-10",
       "ofac_tickers": [
         "ETH"
       ],
@@ -149,10 +322,29 @@
     },
     {
       "address": "0x12de548F79a50D2bd05481C8515C1eF5183666a9",
+      "address_checksum": "0x12de548F79a50D2bd05481C8515C1eF5183666a9",
+      "address_normalized": "0x12de548f79a50d2bd05481c8515c1ef5183666a9",
+      "chain": "ethereum",
+      "chains": [
+        "ethereum"
+      ],
       "date_listed": "2025-08-14",
-      "entity_id": 55046,
+      "entities": [
+        {
+          "entity_designation_date": "2025-08-14",
+          "entity_id": "55046",
+          "entity_name": "Old Vector LLC",
+          "party_type": "Entity",
+          "programs": [
+            "CYBER4"
+          ]
+        }
+      ],
+      "entity_designation_date": "2025-08-14",
+      "entity_id": "55046",
       "entity_name": "Old Vector LLC",
       "evm_compatible": true,
+      "first_seen": "2026-12-10",
       "ofac_tickers": [
         "ETH"
       ],
@@ -165,10 +357,30 @@
     },
     {
       "address": "0x14779CEC0B117d5194c750C55Ea1f42086631964",
+      "address_checksum": "0x14779CEC0B117d5194c750C55Ea1f42086631964",
+      "address_normalized": "0x14779cec0b117d5194c750c55ea1f42086631964",
+      "chain": "ethereum",
+      "chains": [
+        "ethereum"
+      ],
       "date_listed": "2026-05-20",
-      "entity_id": 57107,
+      "entities": [
+        {
+          "entity_designation_date": "2026-05-20",
+          "entity_id": "57107",
+          "entity_name": "Ojeda Aviles Armando de Jesus",
+          "party_type": "Individual",
+          "programs": [
+            "ILLICIT-DRUGS-EO14059",
+            "SDGT"
+          ]
+        }
+      ],
+      "entity_designation_date": "2026-05-20",
+      "entity_id": "57107",
       "entity_name": "Ojeda Aviles Armando de Jesus",
       "evm_compatible": true,
+      "first_seen": "2026-12-10",
       "ofac_tickers": [
         "ETH"
       ],
@@ -182,10 +394,29 @@
     },
     {
       "address": "0x175d44451403Edf28469dF03A9280c1197ADb92c",
+      "address_checksum": "0x175d44451403Edf28469dF03A9280c1197ADb92c",
+      "address_normalized": "0x175d44451403edf28469df03a9280c1197adb92c",
+      "chain": "ethereum",
+      "chains": [
+        "ethereum"
+      ],
       "date_listed": "2024-03-27",
-      "entity_id": 47635,
+      "entities": [
+        {
+          "entity_designation_date": "2024-03-27",
+          "entity_id": "47635",
+          "entity_name": "Gaza Now",
+          "party_type": "Entity",
+          "programs": [
+            "SDGT"
+          ]
+        }
+      ],
+      "entity_designation_date": "2024-03-27",
+      "entity_id": "47635",
       "entity_name": "Gaza Now",
       "evm_compatible": true,
+      "first_seen": "2026-12-10",
       "ofac_tickers": [
         "USDT"
       ],
@@ -198,10 +429,29 @@
     },
     {
       "address": "0x1967d8af5bd86a497fb3dd7899a020e47560daaf",
+      "address_checksum": "0x1967D8Af5Bd86A497fb3DD7899A020e47560dAAF",
+      "address_normalized": "0x1967d8af5bd86a497fb3dd7899a020e47560daaf",
+      "chain": "ethereum",
+      "chains": [
+        "ethereum"
+      ],
       "date_listed": "2022-11-09",
-      "entity_id": 39593,
+      "entities": [
+        {
+          "entity_designation_date": "2022-11-09",
+          "entity_id": "39593",
+          "entity_name": "Grimm Matthew Simon",
+          "party_type": "Individual",
+          "programs": [
+            "ILLICIT-DRUGS-EO14059"
+          ]
+        }
+      ],
+      "entity_designation_date": "2022-11-09",
+      "entity_id": "39593",
       "entity_name": "Grimm Matthew Simon",
       "evm_compatible": true,
+      "first_seen": "2026-12-10",
       "ofac_tickers": [
         "ETH"
       ],
@@ -214,10 +464,29 @@
     },
     {
       "address": "0x1999ef52700c34de7ec2b68a28aafb37db0c5ade",
+      "address_checksum": "0x1999EF52700c34De7EC2b68a28aAFB37db0C5ade",
+      "address_normalized": "0x1999ef52700c34de7ec2b68a28aafb37db0c5ade",
+      "chain": "ethereum",
+      "chains": [
+        "ethereum"
+      ],
       "date_listed": "2024-12-04",
-      "entity_id": 52071,
+      "entities": [
+        {
+          "entity_designation_date": "2024-12-04",
+          "entity_id": "52071",
+          "entity_name": "Magomedov Khadzhi Murat Dalgatovich",
+          "party_type": "Individual",
+          "programs": [
+            "RUSSIA-EO14024"
+          ]
+        }
+      ],
+      "entity_designation_date": "2024-12-04",
+      "entity_id": "52071",
       "entity_name": "Magomedov Khadzhi Murat Dalgatovich",
       "evm_compatible": true,
+      "first_seen": "2026-12-10",
       "ofac_tickers": [
         "ETH"
       ],
@@ -230,10 +499,29 @@
     },
     {
       "address": "0x19F8f2B0915Daa12a3f5C9CF01dF9E24D53794F7",
+      "address_checksum": "0x19F8f2B0915Daa12a3f5C9CF01dF9E24D53794F7",
+      "address_normalized": "0x19f8f2b0915daa12a3f5c9cf01df9e24d53794f7",
+      "chain": "ethereum",
+      "chains": [
+        "ethereum"
+      ],
       "date_listed": "2024-05-01",
-      "entity_id": 48432,
+      "entities": [
+        {
+          "entity_designation_date": "2024-05-01",
+          "entity_id": "48432",
+          "entity_name": "OKO DESIGN BUREAU",
+          "party_type": "Entity",
+          "programs": [
+            "RUSSIA-EO14024"
+          ]
+        }
+      ],
+      "entity_designation_date": "2024-05-01",
+      "entity_id": "48432",
       "entity_name": "OKO DESIGN BUREAU",
       "evm_compatible": true,
+      "first_seen": "2026-12-10",
       "ofac_tickers": [
         "ETH"
       ],
@@ -246,10 +534,29 @@
     },
     {
       "address": "0x19aa5fe80d33a56d56c78e82ea5e50e5d80b4dff",
+      "address_checksum": "0x19Aa5Fe80D33a56D56c78e82eA5E50E5d80b4Dff",
+      "address_normalized": "0x19aa5fe80d33a56d56c78e82ea5e50e5d80b4dff",
+      "chain": "ethereum",
+      "chains": [
+        "ethereum"
+      ],
       "date_listed": "2021-09-21",
-      "entity_id": 33151,
+      "entities": [
+        {
+          "entity_designation_date": "2021-09-21",
+          "entity_id": "33151",
+          "entity_name": "SUEX OTC, S.R.O.",
+          "party_type": "Entity",
+          "programs": [
+            "CYBER2"
+          ]
+        }
+      ],
+      "entity_designation_date": "2021-09-21",
+      "entity_id": "33151",
       "entity_name": "SUEX OTC, S.R.O.",
       "evm_compatible": true,
+      "first_seen": "2026-12-10",
       "ofac_tickers": [
         "ETH",
         "USDT"
@@ -264,10 +571,30 @@
     },
     {
       "address": "0x1CAb8177ACe78b1B6B1c393371F4f2dCAE40CbEB",
+      "address_checksum": "0x1CAb8177ACe78b1B6B1c393371F4f2dCAE40CbEB",
+      "address_normalized": "0x1cab8177ace78b1b6b1c393371f4f2dcae40cbeb",
+      "chain": "ethereum",
+      "chains": [
+        "ethereum"
+      ],
       "date_listed": "2018-03-23",
-      "entity_id": 24003,
+      "entities": [
+        {
+          "entity_designation_date": "2018-03-23",
+          "entity_id": "24003",
+          "entity_name": "MESRI Behzad",
+          "party_type": "Individual",
+          "programs": [
+            "CYBER2",
+            "HRIT-IR"
+          ]
+        }
+      ],
+      "entity_designation_date": "2018-03-23",
+      "entity_id": "24003",
       "entity_name": "MESRI Behzad",
       "evm_compatible": true,
+      "first_seen": "2026-12-10",
       "ofac_tickers": [
         "ETH"
       ],
@@ -281,10 +608,29 @@
     },
     {
       "address": "0x1b8579cf6ab12ea6b74ac5fa41f3829a3cb61e6e",
+      "address_checksum": "0x1b8579cF6ab12Ea6B74Ac5fA41f3829a3Cb61E6e",
+      "address_normalized": "0x1b8579cf6ab12ea6b74ac5fa41f3829a3cb61e6e",
+      "chain": "ethereum",
+      "chains": [
+        "ethereum"
+      ],
       "date_listed": "2026-08-24",
-      "entity_id": 57064,
+      "entities": [
+        {
+          "entity_designation_date": "2026-08-24",
+          "entity_id": "57064",
+          "entity_name": "Ghal'eh-Kuhi Mojtaba",
+          "party_type": "Individual",
+          "programs": [
+            "CYBER4"
+          ]
+        }
+      ],
+      "entity_designation_date": "2026-08-24",
+      "entity_id": "57064",
       "entity_name": "Ghal'eh-Kuhi Mojtaba",
       "evm_compatible": true,
+      "first_seen": "2026-12-10",
       "ofac_tickers": [
         "ETH"
       ],
@@ -297,10 +643,29 @@
     },
     {
       "address": "0x1d19b52b54e7ef5ea1a4b40b616165e798eac9f8",
+      "address_checksum": "0x1d19B52b54E7Ef5ea1A4B40B616165E798Eac9F8",
+      "address_normalized": "0x1d19b52b54e7ef5ea1a4b40b616165e798eac9f8",
+      "chain": "ethereum",
+      "chains": [
+        "ethereum"
+      ],
       "date_listed": "2026-07-13",
-      "entity_id": 57978,
+      "entities": [
+        {
+          "entity_designation_date": "2026-07-13",
+          "entity_id": "57978",
+          "entity_name": "Rashevskyi Dmytro",
+          "party_type": "Individual",
+          "programs": [
+            "CYBER4"
+          ]
+        }
+      ],
+      "entity_designation_date": "2026-07-13",
+      "entity_id": "57978",
       "entity_name": "Rashevskyi Dmytro",
       "evm_compatible": true,
+      "first_seen": "2026-12-10",
       "ofac_tickers": [
         "ETH"
       ],
@@ -313,10 +678,30 @@
     },
     {
       "address": "0x1da5821544e25c636c1417ba96ade4cf6d2f9b5a",
+      "address_checksum": "0x1da5821544e25c636c1417Ba96Ade4Cf6D2f9B5A",
+      "address_normalized": "0x1da5821544e25c636c1417ba96ade4cf6d2f9b5a",
+      "chain": "ethereum",
+      "chains": [
+        "ethereum"
+      ],
       "date_listed": "2021-04-15",
-      "entity_id": 30518,
+      "entities": [
+        {
+          "entity_designation_date": "2021-04-15",
+          "entity_id": "30518",
+          "entity_name": "Secondeye Solution",
+          "party_type": "Entity",
+          "programs": [
+            "CYBER2",
+            "ELECTION-EO13848"
+          ]
+        }
+      ],
+      "entity_designation_date": "2021-04-15",
+      "entity_id": "30518",
       "entity_name": "Secondeye Solution",
       "evm_compatible": true,
+      "first_seen": "2026-12-10",
       "ofac_tickers": [
         "ETH"
       ],
@@ -330,10 +715,29 @@
     },
     {
       "address": "0x21B8d56BDA776bbE68655A16895afd96F5534feD",
+      "address_checksum": "0x21B8d56BDA776bbE68655A16895afd96F5534feD",
+      "address_normalized": "0x21b8d56bda776bbe68655a16895afd96f5534fed",
+      "chain": "ethereum",
+      "chains": [
+        "ethereum"
+      ],
       "date_listed": "2024-03-27",
-      "entity_id": 47635,
+      "entities": [
+        {
+          "entity_designation_date": "2024-03-27",
+          "entity_id": "47635",
+          "entity_name": "Gaza Now",
+          "party_type": "Entity",
+          "programs": [
+            "SDGT"
+          ]
+        }
+      ],
+      "entity_designation_date": "2024-03-27",
+      "entity_id": "47635",
       "entity_name": "Gaza Now",
       "evm_compatible": true,
+      "first_seen": "2026-12-10",
       "ofac_tickers": [
         "ETH"
       ],
@@ -346,10 +750,30 @@
     },
     {
       "address": "0x252a8bd2319d8a555b872990601221b3a2053bce",
+      "address_checksum": "0x252A8Bd2319d8A555b872990601221B3a2053Bce",
+      "address_normalized": "0x252a8bd2319d8a555b872990601221b3a2053bce",
+      "chain": "ethereum",
+      "chains": [
+        "ethereum"
+      ],
       "date_listed": "2018-03-23",
-      "entity_id": 24003,
+      "entities": [
+        {
+          "entity_designation_date": "2018-03-23",
+          "entity_id": "24003",
+          "entity_name": "MESRI Behzad",
+          "party_type": "Individual",
+          "programs": [
+            "CYBER2",
+            "HRIT-IR"
+          ]
+        }
+      ],
+      "entity_designation_date": "2018-03-23",
+      "entity_id": "24003",
       "entity_name": "MESRI Behzad",
       "evm_compatible": true,
+      "first_seen": "2026-12-10",
       "ofac_tickers": [
         "ETH"
       ],
@@ -363,10 +787,29 @@
     },
     {
       "address": "0x2711d73d559f62f4f855ee21f38378f528e07985",
+      "address_checksum": "0x2711D73d559f62f4F855eE21F38378F528E07985",
+      "address_normalized": "0x2711d73d559f62f4f855ee21f38378f528e07985",
+      "chain": "ethereum",
+      "chains": [
+        "ethereum"
+      ],
       "date_listed": "2026-07-13",
-      "entity_id": 57975,
+      "entities": [
+        {
+          "entity_designation_date": "2026-07-13",
+          "entity_id": "57975",
+          "entity_name": "First VPN Service",
+          "party_type": "Entity",
+          "programs": [
+            "CYBER4"
+          ]
+        }
+      ],
+      "entity_designation_date": "2026-07-13",
+      "entity_id": "57975",
       "entity_name": "First VPN Service",
       "evm_compatible": true,
+      "first_seen": "2026-12-10",
       "ofac_tickers": [
         "ETH"
       ],
@@ -379,10 +822,29 @@
     },
     {
       "address": "0x2C7DcD774b33e10367F7d6385479e04F97d179dc",
+      "address_checksum": "0x2C7DcD774b33e10367F7d6385479e04F97d179dc",
+      "address_normalized": "0x2c7dcd774b33e10367f7d6385479e04f97d179dc",
+      "chain": "ethereum",
+      "chains": [
+        "ethereum"
+      ],
       "date_listed": "2026-07-13",
-      "entity_id": 57978,
+      "entities": [
+        {
+          "entity_designation_date": "2026-07-13",
+          "entity_id": "57978",
+          "entity_name": "Rashevskyi Dmytro",
+          "party_type": "Individual",
+          "programs": [
+            "CYBER4"
+          ]
+        }
+      ],
+      "entity_designation_date": "2026-07-13",
+      "entity_id": "57978",
       "entity_name": "Rashevskyi Dmytro",
       "evm_compatible": true,
+      "first_seen": "2026-12-10",
       "ofac_tickers": [
         "ETH"
       ],
@@ -395,10 +857,29 @@
     },
     {
       "address": "0x2f389ce8bd8ff92de3402ffce4691d17fc4f6535",
+      "address_checksum": "0x2f389cE8bD8ff92De3402FFCe4691d17fC4f6535",
+      "address_normalized": "0x2f389ce8bd8ff92de3402ffce4691d17fc4f6535",
+      "chain": "ethereum",
+      "chains": [
+        "ethereum"
+      ],
       "date_listed": "2021-09-21",
-      "entity_id": 33151,
+      "entities": [
+        {
+          "entity_designation_date": "2021-09-21",
+          "entity_id": "33151",
+          "entity_name": "SUEX OTC, S.R.O.",
+          "party_type": "Entity",
+          "programs": [
+            "CYBER2"
+          ]
+        }
+      ],
+      "entity_designation_date": "2021-09-21",
+      "entity_id": "33151",
       "entity_name": "SUEX OTC, S.R.O.",
       "evm_compatible": true,
+      "first_seen": "2026-12-10",
       "ofac_tickers": [
         "ETH",
         "USDT"
@@ -413,10 +894,29 @@
     },
     {
       "address": "0x308ed4b7b49797e1a98d3818bff6fe5385410370",
+      "address_checksum": "0x308eD4B7b49797e1A98D3818bFF6fe5385410370",
+      "address_normalized": "0x308ed4b7b49797e1a98d3818bff6fe5385410370",
+      "chain": "ethereum",
+      "chains": [
+        "ethereum"
+      ],
       "date_listed": "2021-09-21",
-      "entity_id": 33151,
+      "entities": [
+        {
+          "entity_designation_date": "2021-09-21",
+          "entity_id": "33151",
+          "entity_name": "SUEX OTC, S.R.O.",
+          "party_type": "Entity",
+          "programs": [
+            "CYBER2"
+          ]
+        }
+      ],
+      "entity_designation_date": "2021-09-21",
+      "entity_id": "33151",
       "entity_name": "SUEX OTC, S.R.O.",
       "evm_compatible": true,
+      "first_seen": "2026-12-10",
       "ofac_tickers": [
         "ETH"
       ],
@@ -429,10 +929,30 @@
     },
     {
       "address": "0x32dA24Ca413F3E7B53145D4737e172C3bdF81e3e",
+      "address_checksum": "0x32dA24Ca413F3E7B53145D4737e172C3bdF81e3e",
+      "address_normalized": "0x32da24ca413f3e7b53145d4737e172c3bdf81e3e",
+      "chain": "ethereum",
+      "chains": [
+        "ethereum"
+      ],
       "date_listed": "2026-05-20",
-      "entity_id": 57107,
+      "entities": [
+        {
+          "entity_designation_date": "2026-05-20",
+          "entity_id": "57107",
+          "entity_name": "Ojeda Aviles Armando de Jesus",
+          "party_type": "Individual",
+          "programs": [
+            "ILLICIT-DRUGS-EO14059",
+            "SDGT"
+          ]
+        }
+      ],
+      "entity_designation_date": "2026-05-20",
+      "entity_id": "57107",
       "entity_name": "Ojeda Aviles Armando de Jesus",
       "evm_compatible": true,
+      "first_seen": "2026-12-10",
       "ofac_tickers": [
         "ETH"
       ],
@@ -446,10 +966,29 @@
     },
     {
       "address": "0x35fB6f6DB4fb05e6A4cE86f2C93691425626d4b1",
+      "address_checksum": "0x35fB6f6DB4fb05e6A4cE86f2C93691425626d4b1",
+      "address_normalized": "0x35fb6f6db4fb05e6a4ce86f2c93691425626d4b1",
+      "chain": "ethereum",
+      "chains": [
+        "ethereum"
+      ],
       "date_listed": "2019-09-13",
-      "entity_id": 27307,
+      "entities": [
+        {
+          "entity_designation_date": "2019-09-13",
+          "entity_id": "27307",
+          "entity_name": "Lazarus Group",
+          "party_type": "Entity",
+          "programs": [
+            "DPRK3"
+          ]
+        }
+      ],
+      "entity_designation_date": "2019-09-13",
+      "entity_id": "27307",
       "entity_name": "Lazarus Group",
       "evm_compatible": true,
+      "first_seen": "2026-12-10",
       "ofac_tickers": [
         "ETH"
       ],
@@ -462,10 +1001,29 @@
     },
     {
       "address": "0x38735f03b30FbC022DdD06ABED01F0Ca823C6a94",
+      "address_checksum": "0x38735f03b30FbC022DdD06ABED01F0Ca823C6a94",
+      "address_normalized": "0x38735f03b30fbc022ddd06abed01f0ca823c6a94",
+      "chain": "ethereum",
+      "chains": [
+        "ethereum"
+      ],
       "date_listed": "2023-05-19",
-      "entity_id": 43085,
+      "entities": [
+        {
+          "entity_designation_date": "2023-05-19",
+          "entity_id": "43085",
+          "entity_name": "Hanafin John Desmond",
+          "party_type": "Individual",
+          "programs": [
+            "RUSSIA-EO14024"
+          ]
+        }
+      ],
+      "entity_designation_date": "2023-05-19",
+      "entity_id": "43085",
       "entity_name": "Hanafin John Desmond",
       "evm_compatible": true,
+      "first_seen": "2026-12-10",
       "ofac_tickers": [
         "USDT"
       ],
@@ -478,10 +1036,29 @@
     },
     {
       "address": "0x39D908dac893CBCB53Cc86e0ECc369aA4DeF1A29",
+      "address_checksum": "0x39D908dac893CBCB53Cc86e0ECc369aA4DeF1A29",
+      "address_normalized": "0x39d908dac893cbcb53cc86e0ecc369aa4def1a29",
+      "chain": "ethereum",
+      "chains": [
+        "ethereum"
+      ],
       "date_listed": "2023-02-01",
-      "entity_id": 40488,
+      "entities": [
+        {
+          "entity_designation_date": "2023-02-01",
+          "entity_id": "40488",
+          "entity_name": "Zimenkov Jonatan",
+          "party_type": "Individual",
+          "programs": [
+            "RUSSIA-EO14024"
+          ]
+        }
+      ],
+      "entity_designation_date": "2023-02-01",
+      "entity_id": "40488",
       "entity_name": "Zimenkov Jonatan",
       "evm_compatible": true,
+      "first_seen": "2026-12-10",
       "ofac_tickers": [
         "ETH"
       ],
@@ -494,10 +1071,29 @@
     },
     {
       "address": "0x3AD9dB589d201A710Ed237c829c7860Ba86510Fc",
+      "address_checksum": "0x3AD9dB589d201A710Ed237c829c7860Ba86510Fc",
+      "address_normalized": "0x3ad9db589d201a710ed237c829c7860ba86510fc",
+      "chain": "ethereum",
+      "chains": [
+        "ethereum"
+      ],
       "date_listed": "2022-09-15",
-      "entity_id": 38665,
+      "entities": [
+        {
+          "entity_designation_date": "2022-09-15",
+          "entity_id": "38665",
+          "entity_name": "Task Force Rusich",
+          "party_type": "Entity",
+          "programs": [
+            "RUSSIA-EO14024"
+          ]
+        }
+      ],
+      "entity_designation_date": "2022-09-15",
+      "entity_id": "38665",
       "entity_name": "Task Force Rusich",
       "evm_compatible": true,
+      "first_seen": "2026-12-10",
       "ofac_tickers": [
         "ETH"
       ],
@@ -510,10 +1106,29 @@
     },
     {
       "address": "0x3Cffd56B47B7b41c56258D9C7731ABaDc360E073",
+      "address_checksum": "0x3Cffd56B47B7b41c56258D9C7731ABaDc360E073",
+      "address_normalized": "0x3cffd56b47b7b41c56258d9c7731abadc360e073",
+      "chain": "ethereum",
+      "chains": [
+        "ethereum"
+      ],
       "date_listed": "2019-09-13",
-      "entity_id": 27307,
+      "entities": [
+        {
+          "entity_designation_date": "2019-09-13",
+          "entity_id": "27307",
+          "entity_name": "Lazarus Group",
+          "party_type": "Entity",
+          "programs": [
+            "DPRK3"
+          ]
+        }
+      ],
+      "entity_designation_date": "2019-09-13",
+      "entity_id": "27307",
       "entity_name": "Lazarus Group",
       "evm_compatible": true,
+      "first_seen": "2026-12-10",
       "ofac_tickers": [
         "ETH"
       ],
@@ -526,10 +1141,31 @@
     },
     {
       "address": "0x3cbded43efdaf0fc77b9c55f6fc9988fcc9b757d",
+      "address_checksum": "0x3CBdeD43EFdAf0FC77b9C55F6fC9988fCC9b757d",
+      "address_normalized": "0x3cbded43efdaf0fc77b9c55f6fc9988fcc9b757d",
+      "chain": "ethereum",
+      "chains": [
+        "ethereum"
+      ],
       "date_listed": "2021-04-15",
-      "entity_id": 31212,
+      "entities": [
+        {
+          "entity_designation_date": "2021-04-15",
+          "entity_id": "31212",
+          "entity_name": "SOUTHFRONT",
+          "party_type": "Entity",
+          "programs": [
+            "CYBER2",
+            "ELECTION-EO13848",
+            "NPWMD"
+          ]
+        }
+      ],
+      "entity_designation_date": "2021-04-15",
+      "entity_id": "31212",
       "entity_name": "SOUTHFRONT",
       "evm_compatible": true,
+      "first_seen": "2026-12-10",
       "ofac_tickers": [
         "ETH"
       ],
@@ -544,10 +1180,29 @@
     },
     {
       "address": "0x3e37627dEAA754090fBFbb8bd226c1CE66D255e9",
+      "address_checksum": "0x3e37627dEAA754090fBFbb8bd226c1CE66D255e9",
+      "address_normalized": "0x3e37627deaa754090fbfbb8bd226c1ce66d255e9",
+      "chain": "ethereum",
+      "chains": [
+        "ethereum"
+      ],
       "date_listed": "2019-09-13",
-      "entity_id": 27307,
+      "entities": [
+        {
+          "entity_designation_date": "2019-09-13",
+          "entity_id": "27307",
+          "entity_name": "Lazarus Group",
+          "party_type": "Entity",
+          "programs": [
+            "DPRK3"
+          ]
+        }
+      ],
+      "entity_designation_date": "2019-09-13",
+      "entity_id": "27307",
       "entity_name": "Lazarus Group",
       "evm_compatible": true,
+      "first_seen": "2026-12-10",
       "ofac_tickers": [
         "ETH"
       ],
@@ -560,10 +1215,29 @@
     },
     {
       "address": "0x4060cbf80734193f521a3cc6fd4e985df2825279",
+      "address_checksum": "0x4060cbf80734193F521a3Cc6fd4e985dF2825279",
+      "address_normalized": "0x4060cbf80734193f521a3cc6fd4e985df2825279",
+      "chain": "ethereum",
+      "chains": [
+        "ethereum"
+      ],
       "date_listed": "2026-08-24",
-      "entity_id": 57061,
+      "entities": [
+        {
+          "entity_designation_date": "2026-08-24",
+          "entity_id": "57061",
+          "entity_name": "Blagh Keyvan Fayyaz Gareh",
+          "party_type": "Individual",
+          "programs": [
+            "CYBER4"
+          ]
+        }
+      ],
+      "entity_designation_date": "2026-08-24",
+      "entity_id": "57061",
       "entity_name": "Blagh Keyvan Fayyaz Gareh",
       "evm_compatible": true,
+      "first_seen": "2026-12-10",
       "ofac_tickers": [
         "ETH"
       ],
@@ -576,10 +1250,29 @@
     },
     {
       "address": "0x43fa21d92141BA9db43052492E0DeEE5aa5f0A93",
+      "address_checksum": "0x43fa21d92141BA9db43052492E0DeEE5aa5f0A93",
+      "address_normalized": "0x43fa21d92141ba9db43052492e0deee5aa5f0a93",
+      "chain": "ethereum",
+      "chains": [
+        "ethereum"
+      ],
       "date_listed": "2023-08-23",
-      "entity_id": 44718,
+      "entities": [
+        {
+          "entity_designation_date": "2023-08-23",
+          "entity_id": "44718",
+          "entity_name": "Semenov Roman",
+          "party_type": "Individual",
+          "programs": [
+            "DPRK3"
+          ]
+        }
+      ],
+      "entity_designation_date": "2023-08-23",
+      "entity_id": "44718",
       "entity_name": "Semenov Roman",
       "evm_compatible": true,
+      "first_seen": "2026-12-10",
       "ofac_tickers": [
         "ETH"
       ],
@@ -592,10 +1285,29 @@
     },
     {
       "address": "0x48549a34ae37b12f6a30566245176994e17c6b4a",
+      "address_checksum": "0x48549A34AE37b12F6a30566245176994e17C6b4A",
+      "address_normalized": "0x48549a34ae37b12f6a30566245176994e17c6b4a",
+      "chain": "ethereum",
+      "chains": [
+        "ethereum"
+      ],
       "date_listed": "2021-11-08",
-      "entity_id": 33854,
+      "entities": [
+        {
+          "entity_designation_date": "2021-11-08",
+          "entity_id": "33854",
+          "entity_name": "CHATEX",
+          "party_type": "Entity",
+          "programs": [
+            "CYBER2"
+          ]
+        }
+      ],
+      "entity_designation_date": "2021-11-08",
+      "entity_id": "33854",
       "entity_name": "CHATEX",
       "evm_compatible": true,
+      "first_seen": "2026-12-10",
       "ofac_tickers": [
         "ETH"
       ],
@@ -608,10 +1320,30 @@
     },
     {
       "address": "0x4F428c11Dc82388fa5136D636e613ad923Eb700B",
+      "address_checksum": "0x4F428c11Dc82388fa5136D636e613ad923Eb700B",
+      "address_normalized": "0x4f428c11dc82388fa5136d636e613ad923eb700b",
+      "chain": "ethereum",
+      "chains": [
+        "ethereum"
+      ],
       "date_listed": "2026-05-20",
-      "entity_id": 57107,
+      "entities": [
+        {
+          "entity_designation_date": "2026-05-20",
+          "entity_id": "57107",
+          "entity_name": "Ojeda Aviles Armando de Jesus",
+          "party_type": "Individual",
+          "programs": [
+            "ILLICIT-DRUGS-EO14059",
+            "SDGT"
+          ]
+        }
+      ],
+      "entity_designation_date": "2026-05-20",
+      "entity_id": "57107",
       "entity_name": "Ojeda Aviles Armando de Jesus",
       "evm_compatible": true,
+      "first_seen": "2026-12-10",
       "ofac_tickers": [
         "ETH"
       ],
@@ -625,10 +1357,31 @@
     },
     {
       "address": "0x4f47bc496083c727c5fbe3ce9cdf2b0f6496270c",
+      "address_checksum": "0x4F47Bc496083C727c5fbe3CE9CDf2B0f6496270c",
+      "address_normalized": "0x4f47bc496083c727c5fbe3ce9cdf2b0f6496270c",
+      "chain": "ethereum",
+      "chains": [
+        "arbitrum",
+        "bsc",
+        "ethereum"
+      ],
       "date_listed": "2023-04-24",
-      "entity_id": 42498,
+      "entities": [
+        {
+          "entity_designation_date": "2023-04-24",
+          "entity_id": "42498",
+          "entity_name": "Sim Hyon Sop",
+          "party_type": "Individual",
+          "programs": [
+            "NPWMD"
+          ]
+        }
+      ],
+      "entity_designation_date": "2023-04-24",
+      "entity_id": "42498",
       "entity_name": "Sim Hyon Sop",
       "evm_compatible": true,
+      "first_seen": "2026-12-10",
       "ofac_tickers": [
         "ARB",
         "BSC",
@@ -645,10 +1398,29 @@
     },
     {
       "address": "0x502371699497d08D5339c870851898D6D72521Dd",
+      "address_checksum": "0x502371699497d08D5339c870851898D6D72521Dd",
+      "address_normalized": "0x502371699497d08d5339c870851898d6d72521dd",
+      "chain": "ethereum",
+      "chains": [
+        "ethereum"
+      ],
       "date_listed": "2022-11-09",
-      "entity_id": 39585,
+      "entities": [
+        {
+          "entity_designation_date": "2022-11-09",
+          "entity_id": "39585",
+          "entity_name": "Peijnenburg Alex Adrianus Martinus",
+          "party_type": "Individual",
+          "programs": [
+            "ILLICIT-DRUGS-EO14059"
+          ]
+        }
+      ],
+      "entity_designation_date": "2022-11-09",
+      "entity_id": "39585",
       "entity_name": "Peijnenburg Alex Adrianus Martinus",
       "evm_compatible": true,
+      "first_seen": "2026-12-10",
       "ofac_tickers": [
         "ETH"
       ],
@@ -661,10 +1433,29 @@
     },
     {
       "address": "0x530a64c0ce595026a4a556b703644228179e2d57",
+      "address_checksum": "0x530A64c0Ce595026a4A556b703644228179E2d57",
+      "address_normalized": "0x530a64c0ce595026a4a556b703644228179e2d57",
+      "chain": "ethereum",
+      "chains": [
+        "ethereum"
+      ],
       "date_listed": "2023-10-03",
-      "entity_id": 45312,
+      "entities": [
+        {
+          "entity_designation_date": "2023-10-03",
+          "entity_id": "45312",
+          "entity_name": "Shen Xingbiao",
+          "party_type": "Individual",
+          "programs": [
+            "ILLICIT-DRUGS-EO14059"
+          ]
+        }
+      ],
+      "entity_designation_date": "2023-10-03",
+      "entity_id": "45312",
       "entity_name": "Shen Xingbiao",
       "evm_compatible": true,
+      "first_seen": "2026-12-10",
       "ofac_tickers": [
         "ETH"
       ],
@@ -677,10 +1468,30 @@
     },
     {
       "address": "0x532b77b33a040587e9fd1800088225f99b8b0e8a",
+      "address_checksum": "0x532B77B33A040587e9FD1800088225f99b8B0E8A",
+      "address_normalized": "0x532b77b33a040587e9fd1800088225f99b8b0e8a",
+      "chain": "ethereum",
+      "chains": [
+        "ethereum"
+      ],
       "date_listed": "2025-09-16",
-      "entity_id": 55502,
+      "entities": [
+        {
+          "entity_designation_date": "2025-09-16",
+          "entity_id": "55502",
+          "entity_name": "ALIVAND Arash Estaki",
+          "party_type": "Individual",
+          "programs": [
+            "IFSR",
+            "SDGT"
+          ]
+        }
+      ],
+      "entity_designation_date": "2025-09-16",
+      "entity_id": "55502",
       "entity_name": "ALIVAND Arash Estaki",
       "evm_compatible": true,
+      "first_seen": "2026-12-10",
       "ofac_tickers": [
         "ETH"
       ],
@@ -694,10 +1505,29 @@
     },
     {
       "address": "0x53b6936513e738f44FB50d2b9476730C0Ab3Bfc1",
+      "address_checksum": "0x53b6936513e738f44FB50d2b9476730C0Ab3Bfc1",
+      "address_normalized": "0x53b6936513e738f44fb50d2b9476730c0ab3bfc1",
+      "chain": "ethereum",
+      "chains": [
+        "ethereum"
+      ],
       "date_listed": "2019-09-13",
-      "entity_id": 27307,
+      "entities": [
+        {
+          "entity_designation_date": "2019-09-13",
+          "entity_id": "27307",
+          "entity_name": "Lazarus Group",
+          "party_type": "Entity",
+          "programs": [
+            "DPRK3"
+          ]
+        }
+      ],
+      "entity_designation_date": "2019-09-13",
+      "entity_id": "27307",
       "entity_name": "Lazarus Group",
       "evm_compatible": true,
+      "first_seen": "2026-12-10",
       "ofac_tickers": [
         "ETH"
       ],
@@ -710,10 +1540,29 @@
     },
     {
       "address": "0x5512d943ed1f7c8a43f3435c85f7ab68b30121b0",
+      "address_checksum": "0x5512d943eD1f7c8a43F3435C85F7aB68b30121b0",
+      "address_normalized": "0x5512d943ed1f7c8a43f3435c85f7ab68b30121b0",
+      "chain": "ethereum",
+      "chains": [
+        "ethereum"
+      ],
       "date_listed": "2021-11-08",
-      "entity_id": 33854,
+      "entities": [
+        {
+          "entity_designation_date": "2021-11-08",
+          "entity_id": "33854",
+          "entity_name": "CHATEX",
+          "party_type": "Entity",
+          "programs": [
+            "CYBER2"
+          ]
+        }
+      ],
+      "entity_designation_date": "2021-11-08",
+      "entity_id": "33854",
       "entity_name": "CHATEX",
       "evm_compatible": true,
+      "first_seen": "2026-12-10",
       "ofac_tickers": [
         "ETH"
       ],
@@ -726,10 +1575,29 @@
     },
     {
       "address": "0x56de1527136f76a809e5b14ded6103eecd072ba7",
+      "address_checksum": "0x56de1527136F76A809E5B14Ded6103eeCD072ba7",
+      "address_normalized": "0x56de1527136f76a809e5b14ded6103eecd072ba7",
+      "chain": "ethereum",
+      "chains": [
+        "ethereum"
+      ],
       "date_listed": "2026-08-24",
-      "entity_id": 57061,
+      "entities": [
+        {
+          "entity_designation_date": "2026-08-24",
+          "entity_id": "57061",
+          "entity_name": "Blagh Keyvan Fayyaz Gareh",
+          "party_type": "Individual",
+          "programs": [
+            "CYBER4"
+          ]
+        }
+      ],
+      "entity_designation_date": "2026-08-24",
+      "entity_id": "57061",
       "entity_name": "Blagh Keyvan Fayyaz Gareh",
       "evm_compatible": true,
+      "first_seen": "2026-12-10",
       "ofac_tickers": [
         "ETH"
       ],
@@ -742,10 +1610,30 @@
     },
     {
       "address": "0x57EC89A0C056163A0314e413320f9B3ABe761259",
+      "address_checksum": "0x57EC89A0C056163A0314e413320f9B3ABe761259",
+      "address_normalized": "0x57ec89a0c056163a0314e413320f9b3abe761259",
+      "chain": "ethereum",
+      "chains": [
+        "ethereum"
+      ],
       "date_listed": "2022-04-05",
-      "entity_id": 36025,
+      "entities": [
+        {
+          "entity_designation_date": "2022-04-05",
+          "entity_id": "36025",
+          "entity_name": "GARANTEX EUROPE OU",
+          "party_type": "Entity",
+          "programs": [
+            "CYBER4",
+            "RUSSIA-EO14024"
+          ]
+        }
+      ],
+      "entity_designation_date": "2022-04-05",
+      "entity_id": "36025",
       "entity_name": "GARANTEX EUROPE OU",
       "evm_compatible": true,
+      "first_seen": "2026-12-10",
       "ofac_tickers": [
         "ETH"
       ],
@@ -759,10 +1647,29 @@
     },
     {
       "address": "0x5A14E72060c11313E38738009254a90968F58f51",
+      "address_checksum": "0x5A14E72060c11313E38738009254a90968F58f51",
+      "address_normalized": "0x5a14e72060c11313e38738009254a90968f58f51",
+      "chain": "ethereum",
+      "chains": [
+        "ethereum"
+      ],
       "date_listed": "2022-11-09",
-      "entity_id": 39585,
+      "entities": [
+        {
+          "entity_designation_date": "2022-11-09",
+          "entity_id": "39585",
+          "entity_name": "Peijnenburg Alex Adrianus Martinus",
+          "party_type": "Individual",
+          "programs": [
+            "ILLICIT-DRUGS-EO14059"
+          ]
+        }
+      ],
+      "entity_designation_date": "2022-11-09",
+      "entity_id": "39585",
       "entity_name": "Peijnenburg Alex Adrianus Martinus",
       "evm_compatible": true,
+      "first_seen": "2026-12-10",
       "ofac_tickers": [
         "ETH"
       ],
@@ -775,10 +1682,29 @@
     },
     {
       "address": "0x5a7a51bfb49f190e5a6060a5bc6052ac14a3b59f",
+      "address_checksum": "0x5A7a51bFb49F190e5A6060a5bc6052Ac14a3b59f",
+      "address_normalized": "0x5a7a51bfb49f190e5a6060a5bc6052ac14a3b59f",
+      "chain": "ethereum",
+      "chains": [
+        "ethereum"
+      ],
       "date_listed": "2023-08-23",
-      "entity_id": 44718,
+      "entities": [
+        {
+          "entity_designation_date": "2023-08-23",
+          "entity_id": "44718",
+          "entity_name": "Semenov Roman",
+          "party_type": "Individual",
+          "programs": [
+            "DPRK3"
+          ]
+        }
+      ],
+      "entity_designation_date": "2023-08-23",
+      "entity_id": "44718",
       "entity_name": "Semenov Roman",
       "evm_compatible": true,
+      "first_seen": "2026-12-10",
       "ofac_tickers": [
         "ETH"
       ],
@@ -791,10 +1717,29 @@
     },
     {
       "address": "0x5d5b5dafecbf31bdb08bfd3edad4f2694372d0ef",
+      "address_checksum": "0x5D5b5dAfecBF31BDb08bFd3eDad4f2694372d0ef",
+      "address_normalized": "0x5d5b5dafecbf31bdb08bfd3edad4f2694372d0ef",
+      "chain": "ethereum",
+      "chains": [
+        "ethereum"
+      ],
       "date_listed": "2025-11-19",
-      "entity_id": 56360,
+      "entities": [
+        {
+          "entity_designation_date": "2025-11-19",
+          "entity_id": "56360",
+          "entity_name": "Sokolovski Rolan",
+          "party_type": "Individual",
+          "programs": [
+            "ILLICIT-DRUGS-EO14059"
+          ]
+        }
+      ],
+      "entity_designation_date": "2025-11-19",
+      "entity_id": "56360",
       "entity_name": "Sokolovski Rolan",
       "evm_compatible": true,
+      "first_seen": "2026-12-10",
       "ofac_tickers": [
         "ETH"
       ],
@@ -807,10 +1752,29 @@
     },
     {
       "address": "0x5f48c2a71b2cc96e3f0ccae4e39318ff0dc375b2",
+      "address_checksum": "0x5f48C2A71B2CC96e3F0CCae4E39318Ff0dc375b2",
+      "address_normalized": "0x5f48c2a71b2cc96e3f0ccae4e39318ff0dc375b2",
+      "chain": "ethereum",
+      "chains": [
+        "ethereum"
+      ],
       "date_listed": "2023-08-23",
-      "entity_id": 44718,
+      "entities": [
+        {
+          "entity_designation_date": "2023-08-23",
+          "entity_id": "44718",
+          "entity_name": "Semenov Roman",
+          "party_type": "Individual",
+          "programs": [
+            "DPRK3"
+          ]
+        }
+      ],
+      "entity_designation_date": "2023-08-23",
+      "entity_id": "44718",
       "entity_name": "Semenov Roman",
       "evm_compatible": true,
+      "first_seen": "2026-12-10",
       "ofac_tickers": [
         "ETH"
       ],
@@ -823,10 +1787,29 @@
     },
     {
       "address": "0x67d40EE1A85bf4a4Bb7Ffae16De985e8427B6b45",
+      "address_checksum": "0x67d40EE1A85bf4a4Bb7Ffae16De985e8427B6b45",
+      "address_normalized": "0x67d40ee1a85bf4a4bb7ffae16de985e8427b6b45",
+      "chain": "ethereum",
+      "chains": [
+        "ethereum"
+      ],
       "date_listed": "2021-11-08",
-      "entity_id": 33854,
+      "entities": [
+        {
+          "entity_designation_date": "2021-11-08",
+          "entity_id": "33854",
+          "entity_name": "CHATEX",
+          "party_type": "Entity",
+          "programs": [
+            "CYBER2"
+          ]
+        }
+      ],
+      "entity_designation_date": "2021-11-08",
+      "entity_id": "33854",
       "entity_name": "CHATEX",
       "evm_compatible": true,
+      "first_seen": "2026-12-10",
       "ofac_tickers": [
         "ETH"
       ],
@@ -839,10 +1822,30 @@
     },
     {
       "address": "0x6B0736Fed0634e15E19CC57fBA19cd179c13AbCA",
+      "address_checksum": "0x6B0736Fed0634e15E19CC57fBA19cd179c13AbCA",
+      "address_normalized": "0x6b0736fed0634e15e19cc57fba19cd179c13abca",
+      "chain": "ethereum",
+      "chains": [
+        "ethereum"
+      ],
       "date_listed": "2018-03-23",
-      "entity_id": 24003,
+      "entities": [
+        {
+          "entity_designation_date": "2018-03-23",
+          "entity_id": "24003",
+          "entity_name": "MESRI Behzad",
+          "party_type": "Individual",
+          "programs": [
+            "CYBER2",
+            "HRIT-IR"
+          ]
+        }
+      ],
+      "entity_designation_date": "2018-03-23",
+      "entity_id": "24003",
       "entity_name": "MESRI Behzad",
       "evm_compatible": true,
+      "first_seen": "2026-12-10",
       "ofac_tickers": [
         "ETH"
       ],
@@ -856,10 +1859,30 @@
     },
     {
       "address": "0x6Fac4D18c912343BF86fa7049364Dd4E424Ab9C0",
+      "address_checksum": "0x6Fac4D18c912343BF86fa7049364Dd4E424Ab9C0",
+      "address_normalized": "0x6fac4d18c912343bf86fa7049364dd4e424ab9c0",
+      "chain": "ethereum",
+      "chains": [
+        "ethereum"
+      ],
       "date_listed": "2018-03-23",
-      "entity_id": 24003,
+      "entities": [
+        {
+          "entity_designation_date": "2018-03-23",
+          "entity_id": "24003",
+          "entity_name": "MESRI Behzad",
+          "party_type": "Individual",
+          "programs": [
+            "CYBER2",
+            "HRIT-IR"
+          ]
+        }
+      ],
+      "entity_designation_date": "2018-03-23",
+      "entity_id": "24003",
       "entity_name": "MESRI Behzad",
       "evm_compatible": true,
+      "first_seen": "2026-12-10",
       "ofac_tickers": [
         "ETH"
       ],
@@ -873,10 +1896,29 @@
     },
     {
       "address": "0x6b69e2a7545c166417a80c61a77562052bffa9c5",
+      "address_checksum": "0x6B69E2a7545C166417a80c61a77562052BFfa9c5",
+      "address_normalized": "0x6b69e2a7545c166417a80c61a77562052bffa9c5",
+      "chain": "ethereum",
+      "chains": [
+        "ethereum"
+      ],
       "date_listed": "2026-08-07",
-      "entity_id": 58287,
+      "entities": [
+        {
+          "entity_designation_date": "2026-08-07",
+          "entity_id": "58287",
+          "entity_name": "SHPS Shelbit",
+          "party_type": "Entity",
+          "programs": [
+            "SDGT"
+          ]
+        }
+      ],
+      "entity_designation_date": "2026-08-07",
+      "entity_id": "58287",
       "entity_name": "SHPS Shelbit",
       "evm_compatible": true,
+      "first_seen": "2026-12-10",
       "ofac_tickers": [
         "ETH"
       ],
@@ -889,10 +1931,29 @@
     },
     {
       "address": "0x6be0ae71e6c41f2f9d0d1a3b8d0f75e6f6a0b46e",
+      "address_checksum": "0x6Be0aE71e6c41f2f9D0D1A3B8d0f75E6f6A0b46e",
+      "address_normalized": "0x6be0ae71e6c41f2f9d0d1a3b8d0f75e6f6a0b46e",
+      "chain": "ethereum",
+      "chains": [
+        "ethereum"
+      ],
       "date_listed": "2023-08-23",
-      "entity_id": 44718,
+      "entities": [
+        {
+          "entity_designation_date": "2023-08-23",
+          "entity_id": "44718",
+          "entity_name": "Semenov Roman",
+          "party_type": "Individual",
+          "programs": [
+            "DPRK3"
+          ]
+        }
+      ],
+      "entity_designation_date": "2023-08-23",
+      "entity_id": "44718",
       "entity_name": "Semenov Roman",
       "evm_compatible": true,
+      "first_seen": "2026-12-10",
       "ofac_tickers": [
         "ETH"
       ],
@@ -905,10 +1966,29 @@
     },
     {
       "address": "0x6f1ca141a28907f78ebaa64fb83a9088b02a8352",
+      "address_checksum": "0x6F1cA141A28907F78Ebaa64fb83A9088b02A8352",
+      "address_normalized": "0x6f1ca141a28907f78ebaa64fb83a9088b02a8352",
+      "chain": "ethereum",
+      "chains": [
+        "ethereum"
+      ],
       "date_listed": "2021-11-08",
-      "entity_id": 33854,
+      "entities": [
+        {
+          "entity_designation_date": "2021-11-08",
+          "entity_id": "33854",
+          "entity_name": "CHATEX",
+          "party_type": "Entity",
+          "programs": [
+            "CYBER2"
+          ]
+        }
+      ],
+      "entity_designation_date": "2021-11-08",
+      "entity_id": "33854",
       "entity_name": "CHATEX",
       "evm_compatible": true,
+      "first_seen": "2026-12-10",
       "ofac_tickers": [
         "ETH"
       ],
@@ -921,10 +2001,30 @@
     },
     {
       "address": "0x72a5843cc08275C8171E582972Aa4fDa8C397B2A",
+      "address_checksum": "0x72a5843cc08275C8171E582972Aa4fDa8C397B2A",
+      "address_normalized": "0x72a5843cc08275c8171e582972aa4fda8c397b2a",
+      "chain": "ethereum",
+      "chains": [
+        "ethereum"
+      ],
       "date_listed": "2021-04-15",
-      "entity_id": 30518,
+      "entities": [
+        {
+          "entity_designation_date": "2021-04-15",
+          "entity_id": "30518",
+          "entity_name": "Secondeye Solution",
+          "party_type": "Entity",
+          "programs": [
+            "CYBER2",
+            "ELECTION-EO13848"
+          ]
+        }
+      ],
+      "entity_designation_date": "2021-04-15",
+      "entity_id": "30518",
       "entity_name": "Secondeye Solution",
       "evm_compatible": true,
+      "first_seen": "2026-12-10",
       "ofac_tickers": [
         "ETH"
       ],
@@ -938,10 +2038,29 @@
     },
     {
       "address": "0x747AFB5c7A7fc34B547cD0FDEbf9b91759C5a52b",
+      "address_checksum": "0x747AFB5c7A7fc34B547cD0FDEbf9b91759C5a52b",
+      "address_normalized": "0x747afb5c7a7fc34b547cd0fdebf9b91759c5a52b",
+      "chain": "ethereum",
+      "chains": [
+        "ethereum"
+      ],
       "date_listed": "2023-04-24",
-      "entity_id": 42498,
+      "entities": [
+        {
+          "entity_designation_date": "2023-04-24",
+          "entity_id": "42498",
+          "entity_name": "Sim Hyon Sop",
+          "party_type": "Individual",
+          "programs": [
+            "NPWMD"
+          ]
+        }
+      ],
+      "entity_designation_date": "2023-04-24",
+      "entity_id": "42498",
       "entity_name": "Sim Hyon Sop",
       "evm_compatible": true,
+      "first_seen": "2026-12-10",
       "ofac_tickers": [
         "ETH"
       ],
@@ -954,10 +2073,38 @@
     },
     {
       "address": "0x761edd5e4546229a0bd35ae99b4d3d01cf4a3510",
+      "address_checksum": "0x761Edd5E4546229A0bd35ae99b4d3d01Cf4A3510",
+      "address_normalized": "0x761edd5e4546229a0bd35ae99b4d3d01cf4a3510",
+      "chain": "ethereum",
+      "chains": [
+        "ethereum"
+      ],
       "date_listed": "2026-10-28",
-      "entity_id": 58886,
+      "entities": [
+        {
+          "entity_designation_date": "2026-10-28",
+          "entity_id": "58886",
+          "entity_name": "Boykov Ilya Aleksandrovich",
+          "party_type": "Individual",
+          "programs": [
+            "DPRK2"
+          ]
+        },
+        {
+          "entity_designation_date": "2026-10-28",
+          "entity_id": "58889",
+          "entity_name": "Obertas Vitold Viktorovich",
+          "party_type": "Individual",
+          "programs": [
+            "DPRK2"
+          ]
+        }
+      ],
+      "entity_designation_date": "2026-10-28",
+      "entity_id": "58886",
       "entity_name": "Boykov Ilya Aleksandrovich",
       "evm_compatible": true,
+      "first_seen": "2026-12-10",
       "ofac_tickers": [
         "ETH"
       ],
@@ -971,10 +2118,29 @@
     },
     {
       "address": "0x76EA76CA4Eb727f18956aB93445a94c5280412B9",
+      "address_checksum": "0x76EA76CA4Eb727f18956aB93445a94c5280412B9",
+      "address_normalized": "0x76ea76ca4eb727f18956ab93445a94c5280412b9",
+      "chain": "ethereum",
+      "chains": [
+        "ethereum"
+      ],
       "date_listed": "2023-04-24",
-      "entity_id": 42498,
+      "entities": [
+        {
+          "entity_designation_date": "2023-04-24",
+          "entity_id": "42498",
+          "entity_name": "Sim Hyon Sop",
+          "party_type": "Individual",
+          "programs": [
+            "NPWMD"
+          ]
+        }
+      ],
+      "entity_designation_date": "2023-04-24",
+      "entity_id": "42498",
       "entity_name": "Sim Hyon Sop",
       "evm_compatible": true,
+      "first_seen": "2026-12-10",
       "ofac_tickers": [
         "ETH"
       ],
@@ -987,10 +2153,29 @@
     },
     {
       "address": "0x797d7ae72ebddcdea2a346c1834e04d1f8df102b",
+      "address_checksum": "0x797d7Ae72EbddCDea2a346c1834E04d1F8dF102b",
+      "address_normalized": "0x797d7ae72ebddcdea2a346c1834e04d1f8df102b",
+      "chain": "ethereum",
+      "chains": [
+        "ethereum"
+      ],
       "date_listed": "2023-08-23",
-      "entity_id": 44718,
+      "entities": [
+        {
+          "entity_designation_date": "2023-08-23",
+          "entity_id": "44718",
+          "entity_name": "Semenov Roman",
+          "party_type": "Individual",
+          "programs": [
+            "DPRK3"
+          ]
+        }
+      ],
+      "entity_designation_date": "2023-08-23",
+      "entity_id": "44718",
       "entity_name": "Semenov Roman",
       "evm_compatible": true,
+      "first_seen": "2026-12-10",
       "ofac_tickers": [
         "ETH"
       ],
@@ -1003,10 +2188,30 @@
     },
     {
       "address": "0x7CEd75026204aC29C34bEA98905D4C949F27361e",
+      "address_checksum": "0x7CEd75026204aC29C34bEA98905D4C949F27361e",
+      "address_normalized": "0x7ced75026204ac29c34bea98905d4c949f27361e",
+      "chain": "ethereum",
+      "chains": [
+        "ethereum"
+      ],
       "date_listed": "2022-04-05",
-      "entity_id": 36025,
+      "entities": [
+        {
+          "entity_designation_date": "2022-04-05",
+          "entity_id": "36025",
+          "entity_name": "GARANTEX EUROPE OU",
+          "party_type": "Entity",
+          "programs": [
+            "CYBER4",
+            "RUSSIA-EO14024"
+          ]
+        }
+      ],
+      "entity_designation_date": "2022-04-05",
+      "entity_id": "36025",
       "entity_name": "GARANTEX EUROPE OU",
       "evm_compatible": true,
+      "first_seen": "2026-12-10",
       "ofac_tickers": [
         "ETH"
       ],
@@ -1020,10 +2225,30 @@
     },
     {
       "address": "0x7Db418b5D567A4e0E8c59Ad71BE1FcE48f3E6107",
+      "address_checksum": "0x7Db418b5D567A4e0E8c59Ad71BE1FcE48f3E6107",
+      "address_normalized": "0x7db418b5d567a4e0e8c59ad71be1fce48f3e6107",
+      "chain": "ethereum",
+      "chains": [
+        "ethereum"
+      ],
       "date_listed": "2021-04-15",
-      "entity_id": 30518,
+      "entities": [
+        {
+          "entity_designation_date": "2021-04-15",
+          "entity_id": "30518",
+          "entity_name": "Secondeye Solution",
+          "party_type": "Entity",
+          "programs": [
+            "CYBER2",
+            "ELECTION-EO13848"
+          ]
+        }
+      ],
+      "entity_designation_date": "2021-04-15",
+      "entity_id": "30518",
       "entity_name": "Secondeye Solution",
       "evm_compatible": true,
+      "first_seen": "2026-12-10",
       "ofac_tickers": [
         "ETH"
       ],
@@ -1037,10 +2262,30 @@
     },
     {
       "address": "0x7F03679B56d8772530EFA516b58Bb83d4829E881",
+      "address_checksum": "0x7F03679B56d8772530EFA516b58Bb83d4829E881",
+      "address_normalized": "0x7f03679b56d8772530efa516b58bb83d4829e881",
+      "chain": "ethereum",
+      "chains": [
+        "ethereum"
+      ],
       "date_listed": "2018-03-23",
-      "entity_id": 24003,
+      "entities": [
+        {
+          "entity_designation_date": "2018-03-23",
+          "entity_id": "24003",
+          "entity_name": "MESRI Behzad",
+          "party_type": "Individual",
+          "programs": [
+            "CYBER2",
+            "HRIT-IR"
+          ]
+        }
+      ],
+      "entity_designation_date": "2018-03-23",
+      "entity_id": "24003",
       "entity_name": "MESRI Behzad",
       "evm_compatible": true,
+      "first_seen": "2026-12-10",
       "ofac_tickers": [
         "ETH"
       ],
@@ -1054,10 +2299,30 @@
     },
     {
       "address": "0x7F19720A857F834887FC9A7bC0a0fBe7Fc7f8102",
+      "address_checksum": "0x7F19720A857F834887FC9A7bC0a0fBe7Fc7f8102",
+      "address_normalized": "0x7f19720a857f834887fc9a7bc0a0fbe7fc7f8102",
+      "chain": "ethereum",
+      "chains": [
+        "ethereum"
+      ],
       "date_listed": "2021-04-15",
-      "entity_id": 30518,
+      "entities": [
+        {
+          "entity_designation_date": "2021-04-15",
+          "entity_id": "30518",
+          "entity_name": "Secondeye Solution",
+          "party_type": "Entity",
+          "programs": [
+            "CYBER2",
+            "ELECTION-EO13848"
+          ]
+        }
+      ],
+      "entity_designation_date": "2021-04-15",
+      "entity_id": "30518",
       "entity_name": "Secondeye Solution",
       "evm_compatible": true,
+      "first_seen": "2026-12-10",
       "ofac_tickers": [
         "ETH"
       ],
@@ -1071,10 +2336,29 @@
     },
     {
       "address": "0x7F367cC41522cE07553e823bf3be79A889DEbe1B",
+      "address_checksum": "0x7F367cC41522cE07553e823bf3be79A889DEbe1B",
+      "address_normalized": "0x7f367cc41522ce07553e823bf3be79a889debe1b",
+      "chain": "ethereum",
+      "chains": [
+        "ethereum"
+      ],
       "date_listed": "2020-09-16",
-      "entity_id": 29584,
+      "entities": [
+        {
+          "entity_designation_date": "2020-09-16",
+          "entity_id": "29584",
+          "entity_name": "Potekhin Danil",
+          "party_type": "Individual",
+          "programs": [
+            "CYBER2"
+          ]
+        }
+      ],
+      "entity_designation_date": "2020-09-16",
+      "entity_id": "29584",
       "entity_name": "Potekhin Danil",
       "evm_compatible": true,
+      "first_seen": "2026-12-10",
       "ofac_tickers": [
         "ETH"
       ],
@@ -1087,10 +2371,30 @@
     },
     {
       "address": "0x7FF9cFad3877F21d41Da833E2F775dB0569eE3D9",
+      "address_checksum": "0x7FF9cFad3877F21d41Da833E2F775dB0569eE3D9",
+      "address_normalized": "0x7ff9cfad3877f21d41da833e2f775db0569ee3d9",
+      "chain": "ethereum",
+      "chains": [
+        "ethereum"
+      ],
       "date_listed": "2022-04-05",
-      "entity_id": 36025,
+      "entities": [
+        {
+          "entity_designation_date": "2022-04-05",
+          "entity_id": "36025",
+          "entity_name": "GARANTEX EUROPE OU",
+          "party_type": "Entity",
+          "programs": [
+            "CYBER4",
+            "RUSSIA-EO14024"
+          ]
+        }
+      ],
+      "entity_designation_date": "2022-04-05",
+      "entity_id": "36025",
       "entity_name": "GARANTEX EUROPE OU",
       "evm_compatible": true,
+      "first_seen": "2026-12-10",
       "ofac_tickers": [
         "ETH"
       ],
@@ -1104,10 +2408,29 @@
     },
     {
       "address": "0x83E5bC4Ffa856BB84Bb88581f5Dd62A433A25e0D",
+      "address_checksum": "0x83E5bC4Ffa856BB84Bb88581f5Dd62A433A25e0D",
+      "address_normalized": "0x83e5bc4ffa856bb84bb88581f5dd62a433a25e0d",
+      "chain": "ethereum",
+      "chains": [
+        "ethereum"
+      ],
       "date_listed": "2022-11-09",
-      "entity_id": 39585,
+      "entities": [
+        {
+          "entity_designation_date": "2022-11-09",
+          "entity_id": "39585",
+          "entity_name": "Peijnenburg Alex Adrianus Martinus",
+          "party_type": "Individual",
+          "programs": [
+            "ILLICIT-DRUGS-EO14059"
+          ]
+        }
+      ],
+      "entity_designation_date": "2022-11-09",
+      "entity_id": "39585",
       "entity_name": "Peijnenburg Alex Adrianus Martinus",
       "evm_compatible": true,
+      "first_seen": "2026-12-10",
       "ofac_tickers": [
         "ETH"
       ],
@@ -1120,10 +2443,30 @@
     },
     {
       "address": "0x8576acc5c05d6ce88f4e49bf65bdf0c62f91353c",
+      "address_checksum": "0x8576aCC5C05D6Ce88f4e49bf65BdF0C62F91353C",
+      "address_normalized": "0x8576acc5c05d6ce88f4e49bf65bdf0c62f91353c",
+      "chain": "ethereum",
+      "chains": [
+        "ethereum"
+      ],
       "date_listed": "2020-09-10",
-      "entity_id": 29703,
+      "entities": [
+        {
+          "entity_designation_date": "2020-09-10",
+          "entity_id": "29703",
+          "entity_name": "Andreyev Anton Nikolaeyvich",
+          "party_type": "Individual",
+          "programs": [
+            "CYBER2",
+            "ELECTION-EO13848"
+          ]
+        }
+      ],
+      "entity_designation_date": "2020-09-10",
+      "entity_id": "29703",
       "entity_name": "Andreyev Anton Nikolaeyvich",
       "evm_compatible": true,
+      "first_seen": "2026-12-10",
       "ofac_tickers": [
         "ETH"
       ],
@@ -1137,10 +2480,29 @@
     },
     {
       "address": "0x8694ed130432be2cd3efff2e4d9dc52351dc7423",
+      "address_checksum": "0x8694eD130432be2CD3efFF2E4d9dc52351DC7423",
+      "address_normalized": "0x8694ed130432be2cd3efff2e4d9dc52351dc7423",
+      "chain": "ethereum",
+      "chains": [
+        "ethereum"
+      ],
       "date_listed": "2026-08-24",
-      "entity_id": 57061,
+      "entities": [
+        {
+          "entity_designation_date": "2026-08-24",
+          "entity_id": "57061",
+          "entity_name": "Blagh Keyvan Fayyaz Gareh",
+          "party_type": "Individual",
+          "programs": [
+            "CYBER4"
+          ]
+        }
+      ],
+      "entity_designation_date": "2026-08-24",
+      "entity_id": "57061",
       "entity_name": "Blagh Keyvan Fayyaz Gareh",
       "evm_compatible": true,
+      "first_seen": "2026-12-10",
       "ofac_tickers": [
         "ETH"
       ],
@@ -1153,10 +2515,30 @@
     },
     {
       "address": "0x8Dce2aAC0dE82bdCAf6b4373B79f94331b8e4995",
+      "address_checksum": "0x8Dce2aAC0dE82bdCAf6b4373B79f94331b8e4995",
+      "address_normalized": "0x8dce2aac0de82bdcaf6b4373b79f94331b8e4995",
+      "chain": "ethereum",
+      "chains": [
+        "ethereum"
+      ],
       "date_listed": "2022-04-05",
-      "entity_id": 36025,
+      "entities": [
+        {
+          "entity_designation_date": "2022-04-05",
+          "entity_id": "36025",
+          "entity_name": "GARANTEX EUROPE OU",
+          "party_type": "Entity",
+          "programs": [
+            "CYBER4",
+            "RUSSIA-EO14024"
+          ]
+        }
+      ],
+      "entity_designation_date": "2022-04-05",
+      "entity_id": "36025",
       "entity_name": "GARANTEX EUROPE OU",
       "evm_compatible": true,
+      "first_seen": "2026-12-10",
       "ofac_tickers": [
         "ETH"
       ],
@@ -1170,10 +2552,30 @@
     },
     {
       "address": "0x8ac5381FCD9e7395D14e02986c344aADA84B4bC6",
+      "address_checksum": "0x8ac5381FCD9e7395D14e02986c344aADA84B4bC6",
+      "address_normalized": "0x8ac5381fcd9e7395d14e02986c344aada84b4bc6",
+      "chain": "ethereum",
+      "chains": [
+        "ethereum"
+      ],
       "date_listed": "2018-03-23",
-      "entity_id": 24003,
+      "entities": [
+        {
+          "entity_designation_date": "2018-03-23",
+          "entity_id": "24003",
+          "entity_name": "MESRI Behzad",
+          "party_type": "Individual",
+          "programs": [
+            "CYBER2",
+            "HRIT-IR"
+          ]
+        }
+      ],
+      "entity_designation_date": "2018-03-23",
+      "entity_id": "24003",
       "entity_name": "MESRI Behzad",
       "evm_compatible": true,
+      "first_seen": "2026-12-10",
       "ofac_tickers": [
         "ETH"
       ],
@@ -1187,16 +2589,36 @@
     },
     {
       "address": "0x8d79c73daae8630c88de372ba8f57592fa987607",
+      "address_checksum": "0x8d79c73dAae8630C88De372ba8f57592FA987607",
+      "address_normalized": "0x8d79c73daae8630c88de372ba8f57592fa987607",
+      "chain": "ethereum",
+      "chains": [
+        "ethereum"
+      ],
       "date_listed": "2026-08-07",
-      "entity_id": 58284,
+      "entities": [
+        {
+          "entity_designation_date": "2026-08-07",
+          "entity_id": "58284",
+          "entity_name": "Kayvanpour Siavash",
+          "party_type": "Individual",
+          "programs": [
+            "SDGT",
+            "IRGC"
+          ]
+        }
+      ],
+      "entity_designation_date": "2026-08-07",
+      "entity_id": "58284",
       "entity_name": "Kayvanpour Siavash",
       "evm_compatible": true,
+      "first_seen": "2026-12-10",
       "ofac_tickers": [
         "ETH"
       ],
       "programs": [
-        "SDGT",
-        "IRGC"
+        "IRGC",
+        "SDGT"
       ],
       "source_feature_ids": [
         100090
@@ -1204,16 +2626,36 @@
     },
     {
       "address": "0x901bb9583b24d97e995513c6778dc6888ab6870e",
+      "address_checksum": "0x901bb9583b24D97e995513C6778dc6888AB6870e",
+      "address_normalized": "0x901bb9583b24d97e995513c6778dc6888ab6870e",
+      "chain": "ethereum",
+      "chains": [
+        "ethereum"
+      ],
       "date_listed": "2020-09-10",
-      "entity_id": 29702,
+      "entities": [
+        {
+          "entity_designation_date": "2020-09-10",
+          "entity_id": "29702",
+          "entity_name": "Lifshits Artem Mikhaylovich",
+          "party_type": "Individual",
+          "programs": [
+            "ELECTION-EO13848",
+            "CYBER2"
+          ]
+        }
+      ],
+      "entity_designation_date": "2020-09-10",
+      "entity_id": "29702",
       "entity_name": "Lifshits Artem Mikhaylovich",
       "evm_compatible": true,
+      "first_seen": "2026-12-10",
       "ofac_tickers": [
         "ETH"
       ],
       "programs": [
-        "ELECTION-EO13848",
-        "CYBER2"
+        "CYBER2",
+        "ELECTION-EO13848"
       ],
       "source_feature_ids": [
         36618
@@ -1221,10 +2663,29 @@
     },
     {
       "address": "0x931546D9e66836AbF687d2bc64B30407bAc8C568",
+      "address_checksum": "0x931546D9e66836AbF687d2bc64B30407bAc8C568",
+      "address_normalized": "0x931546d9e66836abf687d2bc64b30407bac8c568",
+      "chain": "ethereum",
+      "chains": [
+        "ethereum"
+      ],
       "date_listed": "2023-08-23",
-      "entity_id": 44718,
+      "entities": [
+        {
+          "entity_designation_date": "2023-08-23",
+          "entity_id": "44718",
+          "entity_name": "Semenov Roman",
+          "party_type": "Individual",
+          "programs": [
+            "DPRK3"
+          ]
+        }
+      ],
+      "entity_designation_date": "2023-08-23",
+      "entity_id": "44718",
       "entity_name": "Semenov Roman",
       "evm_compatible": true,
+      "first_seen": "2026-12-10",
       "ofac_tickers": [
         "ETH"
       ],
@@ -1237,10 +2698,29 @@
     },
     {
       "address": "0x95584C303FCd48AF5c6B9873015f2AD0ca84EaE3",
+      "address_checksum": "0x95584C303FCd48AF5c6B9873015f2AD0ca84EaE3",
+      "address_normalized": "0x95584c303fcd48af5c6b9873015f2ad0ca84eae3",
+      "chain": "ethereum",
+      "chains": [
+        "ethereum"
+      ],
       "date_listed": "2026-03-12",
-      "entity_id": 57034,
+      "entities": [
+        {
+          "entity_designation_date": "2026-03-12",
+          "entity_id": "57034",
+          "entity_name": "Yun Song Guk",
+          "party_type": "Individual",
+          "programs": [
+            "DPRK4"
+          ]
+        }
+      ],
+      "entity_designation_date": "2026-03-12",
+      "entity_id": "57034",
       "entity_name": "Yun Song Guk",
       "evm_compatible": true,
+      "first_seen": "2026-12-10",
       "ofac_tickers": [
         "ETH"
       ],
@@ -1253,10 +2733,29 @@
     },
     {
       "address": "0x961c5be54a2ffc17cf4cb021d863c42dacd47fc1",
+      "address_checksum": "0x961C5Be54a2ffC17CF4Cb021d863c42daCd47Fc1",
+      "address_normalized": "0x961c5be54a2ffc17cf4cb021d863c42dacd47fc1",
+      "chain": "ethereum",
+      "chains": [
+        "ethereum"
+      ],
       "date_listed": "2023-10-03",
-      "entity_id": 45391,
+      "entities": [
+        {
+          "entity_designation_date": "2023-10-03",
+          "entity_id": "45391",
+          "entity_name": "Zhang Wei",
+          "party_type": "Individual",
+          "programs": [
+            "ILLICIT-DRUGS-EO14059"
+          ]
+        }
+      ],
+      "entity_designation_date": "2023-10-03",
+      "entity_id": "45391",
       "entity_name": "Zhang Wei",
       "evm_compatible": true,
+      "first_seen": "2026-12-10",
       "ofac_tickers": [
         "ETH"
       ],
@@ -1269,10 +2768,30 @@
     },
     {
       "address": "0x9697749A9e8D6C119D8EEb0d6268a1b99C40684c",
+      "address_checksum": "0x9697749A9e8D6C119D8EEb0d6268a1b99C40684c",
+      "address_normalized": "0x9697749a9e8d6c119d8eeb0d6268a1b99c40684c",
+      "chain": "ethereum",
+      "chains": [
+        "ethereum"
+      ],
       "date_listed": "2018-03-23",
-      "entity_id": 24003,
+      "entities": [
+        {
+          "entity_designation_date": "2018-03-23",
+          "entity_id": "24003",
+          "entity_name": "MESRI Behzad",
+          "party_type": "Individual",
+          "programs": [
+            "CYBER2",
+            "HRIT-IR"
+          ]
+        }
+      ],
+      "entity_designation_date": "2018-03-23",
+      "entity_id": "24003",
       "entity_name": "MESRI Behzad",
       "evm_compatible": true,
+      "first_seen": "2026-12-10",
       "ofac_tickers": [
         "ETH"
       ],
@@ -1286,10 +2805,29 @@
     },
     {
       "address": "0x97b1043abd9e6fc31681635166d430a458d14f9c",
+      "address_checksum": "0x97B1043ABD9E6FC31681635166d430a458D14F9C",
+      "address_normalized": "0x97b1043abd9e6fc31681635166d430a458d14f9c",
+      "chain": "ethereum",
+      "chains": [
+        "ethereum"
+      ],
       "date_listed": "2023-05-23",
-      "entity_id": 43377,
+      "entities": [
+        {
+          "entity_designation_date": "2023-05-23",
+          "entity_id": "43377",
+          "entity_name": "Kim Sang Man",
+          "party_type": "Individual",
+          "programs": [
+            "DPRK4"
+          ]
+        }
+      ],
+      "entity_designation_date": "2023-05-23",
+      "entity_id": "43377",
       "entity_name": "Kim Sang Man",
       "evm_compatible": true,
+      "first_seen": "2026-12-10",
       "ofac_tickers": [
         "ETH"
       ],
@@ -1302,10 +2840,29 @@
     },
     {
       "address": "0x983a81ca6FB1e441266D2FbcB7D8E530AC2E05A2",
+      "address_checksum": "0x983a81ca6FB1e441266D2FbcB7D8E530AC2E05A2",
+      "address_normalized": "0x983a81ca6fb1e441266d2fbcb7d8e530ac2e05a2",
+      "chain": "ethereum",
+      "chains": [
+        "ethereum"
+      ],
       "date_listed": "2023-10-03",
-      "entity_id": 45314,
+      "entities": [
+        {
+          "entity_designation_date": "2023-10-03",
+          "entity_id": "45314",
+          "entity_name": "Valerian Labs, Inc.",
+          "party_type": "Entity",
+          "programs": [
+            "ILLICIT-DRUGS-EO14059"
+          ]
+        }
+      ],
+      "entity_designation_date": "2023-10-03",
+      "entity_id": "45314",
       "entity_name": "Valerian Labs, Inc.",
       "evm_compatible": true,
+      "first_seen": "2026-12-10",
       "ofac_tickers": [
         "ETH",
         "USDC",
@@ -1322,10 +2879,29 @@
     },
     {
       "address": "0x9Be599d7867f5E1a2D7Ec6dB9710dF2b98A15573",
+      "address_checksum": "0x9Be599d7867f5E1a2D7Ec6dB9710dF2b98A15573",
+      "address_normalized": "0x9be599d7867f5e1a2d7ec6db9710df2b98a15573",
+      "chain": "ethereum",
+      "chains": [
+        "ethereum"
+      ],
       "date_listed": "2026-03-12",
-      "entity_id": 57056,
+      "entities": [
+        {
+          "entity_designation_date": "2026-03-12",
+          "entity_id": "57056",
+          "entity_name": "AMNOKGANG TECHNOLOGY DEVELOPMENT COMPANY",
+          "party_type": "Entity",
+          "programs": [
+            "DPRK4"
+          ]
+        }
+      ],
+      "entity_designation_date": "2026-03-12",
+      "entity_id": "57056",
       "entity_name": "AMNOKGANG TECHNOLOGY DEVELOPMENT COMPANY",
       "evm_compatible": true,
+      "first_seen": "2026-12-10",
       "ofac_tickers": [
         "ETH"
       ],
@@ -1338,10 +2914,30 @@
     },
     {
       "address": "0x9DD7fA4B4950154F7e75BdD8A77266B99b94Ec08",
+      "address_checksum": "0x9DD7fA4B4950154F7e75BdD8A77266B99b94Ec08",
+      "address_normalized": "0x9dd7fa4b4950154f7e75bdd8a77266b99b94ec08",
+      "chain": "ethereum",
+      "chains": [
+        "ethereum"
+      ],
       "date_listed": "2018-03-23",
-      "entity_id": 24003,
+      "entities": [
+        {
+          "entity_designation_date": "2018-03-23",
+          "entity_id": "24003",
+          "entity_name": "MESRI Behzad",
+          "party_type": "Individual",
+          "programs": [
+            "CYBER2",
+            "HRIT-IR"
+          ]
+        }
+      ],
+      "entity_designation_date": "2018-03-23",
+      "entity_id": "24003",
       "entity_name": "MESRI Behzad",
       "evm_compatible": true,
+      "first_seen": "2026-12-10",
       "ofac_tickers": [
         "ETH"
       ],
@@ -1355,10 +2951,29 @@
     },
     {
       "address": "0x9c2bc757b66f24d60f016b6237f8cdd414a879fa",
+      "address_checksum": "0x9C2Bc757B66F24D60F016B6237F8CdD414a879Fa",
+      "address_normalized": "0x9c2bc757b66f24d60f016b6237f8cdd414a879fa",
+      "chain": "ethereum",
+      "chains": [
+        "ethereum"
+      ],
       "date_listed": "2023-09-26",
-      "entity_id": 44029,
+      "entities": [
+        {
+          "entity_designation_date": "2023-09-26",
+          "entity_id": "44029",
+          "entity_name": "Jimenez Castro Mario Alberto",
+          "party_type": "Individual",
+          "programs": [
+            "ILLICIT-DRUGS-EO14059"
+          ]
+        }
+      ],
+      "entity_designation_date": "2023-09-26",
+      "entity_id": "44029",
       "entity_name": "Jimenez Castro Mario Alberto",
       "evm_compatible": true,
+      "first_seen": "2026-12-10",
       "ofac_tickers": [
         "ETH"
       ],
@@ -1371,10 +2986,31 @@
     },
     {
       "address": "0x9f4cda013e354b8fc285bf4b9a60460cee7f7ea9",
+      "address_checksum": "0x9F4cda013E354b8fC285BF4b9A60460cEe7f7Ea9",
+      "address_normalized": "0x9f4cda013e354b8fc285bf4b9a60460cee7f7ea9",
+      "chain": "ethereum",
+      "chains": [
+        "ethereum"
+      ],
       "date_listed": "2021-04-15",
-      "entity_id": 31212,
+      "entities": [
+        {
+          "entity_designation_date": "2021-04-15",
+          "entity_id": "31212",
+          "entity_name": "SOUTHFRONT",
+          "party_type": "Entity",
+          "programs": [
+            "CYBER2",
+            "ELECTION-EO13848",
+            "NPWMD"
+          ]
+        }
+      ],
+      "entity_designation_date": "2021-04-15",
+      "entity_id": "31212",
       "entity_name": "SOUTHFRONT",
       "evm_compatible": true,
+      "first_seen": "2026-12-10",
       "ofac_tickers": [
         "ETH"
       ],
@@ -1389,10 +3025,30 @@
     },
     {
       "address": "0xA40cFBFc8534FFC84E20a7d8bBC3729B26a35F6f",
+      "address_checksum": "0xA40cFBFc8534FFC84E20a7d8bBC3729B26a35F6f",
+      "address_normalized": "0xa40cfbfc8534ffc84e20a7d8bbc3729b26a35f6f",
+      "chain": "ethereum",
+      "chains": [
+        "ethereum"
+      ],
       "date_listed": "2018-03-23",
-      "entity_id": 24003,
+      "entities": [
+        {
+          "entity_designation_date": "2018-03-23",
+          "entity_id": "24003",
+          "entity_name": "MESRI Behzad",
+          "party_type": "Individual",
+          "programs": [
+            "CYBER2",
+            "HRIT-IR"
+          ]
+        }
+      ],
+      "entity_designation_date": "2018-03-23",
+      "entity_id": "24003",
       "entity_name": "MESRI Behzad",
       "evm_compatible": true,
+      "first_seen": "2026-12-10",
       "ofac_tickers": [
         "ETH"
       ],
@@ -1406,10 +3062,30 @@
     },
     {
       "address": "0xD8500C631dC32FA18645B7436344a99E4825e10e",
+      "address_checksum": "0xD8500C631dC32FA18645B7436344a99E4825e10e",
+      "address_normalized": "0xd8500c631dc32fa18645b7436344a99e4825e10e",
+      "chain": "ethereum",
+      "chains": [
+        "ethereum"
+      ],
       "date_listed": "2022-04-05",
-      "entity_id": 36025,
+      "entities": [
+        {
+          "entity_designation_date": "2022-04-05",
+          "entity_id": "36025",
+          "entity_name": "GARANTEX EUROPE OU",
+          "party_type": "Entity",
+          "programs": [
+            "CYBER4",
+            "RUSSIA-EO14024"
+          ]
+        }
+      ],
+      "entity_designation_date": "2022-04-05",
+      "entity_id": "36025",
       "entity_name": "GARANTEX EUROPE OU",
       "evm_compatible": true,
+      "first_seen": "2026-12-10",
       "ofac_tickers": [
         "ETH"
       ],
@@ -1423,10 +3099,29 @@
     },
     {
       "address": "0xE4C9a7F68B1EbA4508f54f07f7378847318dD1A3",
+      "address_checksum": "0xE4C9a7F68B1EbA4508f54f07f7378847318dD1A3",
+      "address_normalized": "0xe4c9a7f68b1eba4508f54f07f7378847318dd1a3",
+      "chain": "ethereum",
+      "chains": [
+        "ethereum"
+      ],
       "date_listed": "2026-10-28",
-      "entity_id": 58887,
+      "entities": [
+        {
+          "entity_designation_date": "2026-10-28",
+          "entity_id": "58887",
+          "entity_name": "Kim Ki Hyok",
+          "party_type": "Individual",
+          "programs": [
+            "DPRK2"
+          ]
+        }
+      ],
+      "entity_designation_date": "2026-10-28",
+      "entity_id": "58887",
       "entity_name": "Kim Ki Hyok",
       "evm_compatible": true,
+      "first_seen": "2026-12-10",
       "ofac_tickers": [
         "ETH"
       ],
@@ -1439,10 +3134,29 @@
     },
     {
       "address": "0xE950DC316b836e4EeFb8308bf32Bf7C72a1358FF",
+      "address_checksum": "0xE950DC316b836e4EeFb8308bf32Bf7C72a1358FF",
+      "address_normalized": "0xe950dc316b836e4eefb8308bf32bf7c72a1358ff",
+      "chain": "ethereum",
+      "chains": [
+        "ethereum"
+      ],
       "date_listed": "2024-03-27",
-      "entity_id": 47635,
+      "entities": [
+        {
+          "entity_designation_date": "2024-03-27",
+          "entity_id": "47635",
+          "entity_name": "Gaza Now",
+          "party_type": "Entity",
+          "programs": [
+            "SDGT"
+          ]
+        }
+      ],
+      "entity_designation_date": "2024-03-27",
+      "entity_id": "47635",
       "entity_name": "Gaza Now",
       "evm_compatible": true,
+      "first_seen": "2026-12-10",
       "ofac_tickers": [
         "ETH"
       ],
@@ -1455,10 +3169,29 @@
     },
     {
       "address": "0xEFE301d259F525cA1ba74A7977b80D5b060B3ccA",
+      "address_checksum": "0xEFE301d259F525cA1ba74A7977b80D5b060B3ccA",
+      "address_normalized": "0xefe301d259f525ca1ba74a7977b80d5b060b3cca",
+      "chain": "ethereum",
+      "chains": [
+        "ethereum"
+      ],
       "date_listed": "2022-11-09",
-      "entity_id": 39585,
+      "entities": [
+        {
+          "entity_designation_date": "2022-11-09",
+          "entity_id": "39585",
+          "entity_name": "Peijnenburg Alex Adrianus Martinus",
+          "party_type": "Individual",
+          "programs": [
+            "ILLICIT-DRUGS-EO14059"
+          ]
+        }
+      ],
+      "entity_designation_date": "2022-11-09",
+      "entity_id": "39585",
       "entity_name": "Peijnenburg Alex Adrianus Martinus",
       "evm_compatible": true,
+      "first_seen": "2026-12-10",
       "ofac_tickers": [
         "ETH"
       ],
@@ -1471,10 +3204,30 @@
     },
     {
       "address": "0xF45Ecc3a59C7911181C659cE9115854c6175Be91",
+      "address_checksum": "0xF45Ecc3a59C7911181C659cE9115854c6175Be91",
+      "address_normalized": "0xf45ecc3a59c7911181c659ce9115854c6175be91",
+      "chain": "ethereum",
+      "chains": [
+        "ethereum"
+      ],
       "date_listed": "2018-03-23",
-      "entity_id": 24003,
+      "entities": [
+        {
+          "entity_designation_date": "2018-03-23",
+          "entity_id": "24003",
+          "entity_name": "MESRI Behzad",
+          "party_type": "Individual",
+          "programs": [
+            "CYBER2",
+            "HRIT-IR"
+          ]
+        }
+      ],
+      "entity_designation_date": "2018-03-23",
+      "entity_id": "24003",
       "entity_name": "MESRI Behzad",
       "evm_compatible": true,
+      "first_seen": "2026-12-10",
       "ofac_tickers": [
         "ETH"
       ],
@@ -1488,10 +3241,29 @@
     },
     {
       "address": "0xF7B31119c2682c88d88D455dBb9d5932c65Cf1bE",
+      "address_checksum": "0xF7B31119c2682c88d88D455dBb9d5932c65Cf1bE",
+      "address_normalized": "0xf7b31119c2682c88d88d455dbb9d5932c65cf1be",
+      "chain": "ethereum",
+      "chains": [
+        "ethereum"
+      ],
       "date_listed": "2019-09-13",
-      "entity_id": 27307,
+      "entities": [
+        {
+          "entity_designation_date": "2019-09-13",
+          "entity_id": "27307",
+          "entity_name": "Lazarus Group",
+          "party_type": "Entity",
+          "programs": [
+            "DPRK3"
+          ]
+        }
+      ],
+      "entity_designation_date": "2019-09-13",
+      "entity_id": "27307",
       "entity_name": "Lazarus Group",
       "evm_compatible": true,
+      "first_seen": "2026-12-10",
       "ofac_tickers": [
         "ETH"
       ],
@@ -1504,10 +3276,29 @@
     },
     {
       "address": "0xFb3eFf152ea55D1BfA04Dbdd509A80fD7b72cdEB",
+      "address_checksum": "0xFb3eFf152ea55D1BfA04Dbdd509A80fD7b72cdEB",
+      "address_normalized": "0xfb3eff152ea55d1bfa04dbdd509a80fd7b72cdeb",
+      "chain": "ethereum",
+      "chains": [
+        "ethereum"
+      ],
       "date_listed": "2023-04-24",
-      "entity_id": 42498,
+      "entities": [
+        {
+          "entity_designation_date": "2023-04-24",
+          "entity_id": "42498",
+          "entity_name": "Sim Hyon Sop",
+          "party_type": "Individual",
+          "programs": [
+            "NPWMD"
+          ]
+        }
+      ],
+      "entity_designation_date": "2023-04-24",
+      "entity_id": "42498",
       "entity_name": "Sim Hyon Sop",
       "evm_compatible": true,
+      "first_seen": "2026-12-10",
       "ofac_tickers": [
         "ETH"
       ],
@@ -1520,10 +3311,29 @@
     },
     {
       "address": "0xFda1Ec4A6178d4916b001a065422D31EBE5F62FF",
+      "address_checksum": "0xFda1Ec4A6178d4916b001a065422D31EBE5F62FF",
+      "address_normalized": "0xfda1ec4a6178d4916b001a065422d31ebe5f62ff",
+      "chain": "ethereum",
+      "chains": [
+        "ethereum"
+      ],
       "date_listed": "2023-04-24",
-      "entity_id": 42498,
+      "entities": [
+        {
+          "entity_designation_date": "2023-04-24",
+          "entity_id": "42498",
+          "entity_name": "Sim Hyon Sop",
+          "party_type": "Individual",
+          "programs": [
+            "NPWMD"
+          ]
+        }
+      ],
+      "entity_designation_date": "2023-04-24",
+      "entity_id": "42498",
       "entity_name": "Sim Hyon Sop",
       "evm_compatible": true,
+      "first_seen": "2026-12-10",
       "ofac_tickers": [
         "ETH"
       ],
@@ -1536,10 +3346,29 @@
     },
     {
       "address": "0xa0e1c89Ef1a489c9C7dE96311eD5Ce5D32c20E4B",
+      "address_checksum": "0xa0e1c89Ef1a489c9C7dE96311eD5Ce5D32c20E4B",
+      "address_normalized": "0xa0e1c89ef1a489c9c7de96311ed5ce5d32c20e4b",
+      "chain": "ethereum",
+      "chains": [
+        "ethereum"
+      ],
       "date_listed": "2019-09-13",
-      "entity_id": 27307,
+      "entities": [
+        {
+          "entity_designation_date": "2019-09-13",
+          "entity_id": "27307",
+          "entity_name": "Lazarus Group",
+          "party_type": "Entity",
+          "programs": [
+            "DPRK3"
+          ]
+        }
+      ],
+      "entity_designation_date": "2019-09-13",
+      "entity_id": "27307",
       "entity_name": "Lazarus Group",
       "evm_compatible": true,
+      "first_seen": "2026-12-10",
       "ofac_tickers": [
         "ETH"
       ],
@@ -1552,16 +3381,36 @@
     },
     {
       "address": "0xa7e5d5a720f06526557c513402f2e6b5fa20b008",
+      "address_checksum": "0xA7e5d5A720f06526557c513402f2e6B5fA20b008",
+      "address_normalized": "0xa7e5d5a720f06526557c513402f2e6b5fa20b008",
+      "chain": "ethereum",
+      "chains": [
+        "ethereum"
+      ],
       "date_listed": "2020-09-10",
-      "entity_id": 29702,
+      "entities": [
+        {
+          "entity_designation_date": "2020-09-10",
+          "entity_id": "29702",
+          "entity_name": "Lifshits Artem Mikhaylovich",
+          "party_type": "Individual",
+          "programs": [
+            "ELECTION-EO13848",
+            "CYBER2"
+          ]
+        }
+      ],
+      "entity_designation_date": "2020-09-10",
+      "entity_id": "29702",
       "entity_name": "Lifshits Artem Mikhaylovich",
       "evm_compatible": true,
+      "first_seen": "2026-12-10",
       "ofac_tickers": [
         "ETH"
       ],
       "programs": [
-        "ELECTION-EO13848",
-        "CYBER2"
+        "CYBER2",
+        "ELECTION-EO13848"
       ],
       "source_feature_ids": [
         36621
@@ -1569,10 +3418,29 @@
     },
     {
       "address": "0xaC4cC4B68ea24BbFAAC8fD127B67Ed445ACcCE22",
+      "address_checksum": "0xaC4cC4B68ea24BbFAAC8fD127B67Ed445ACcCE22",
+      "address_normalized": "0xac4cc4b68ea24bbfaac8fd127b67ed445accce22",
+      "chain": "ethereum",
+      "chains": [
+        "ethereum"
+      ],
       "date_listed": "2026-05-20",
-      "entity_id": 57118,
+      "entities": [
+        {
+          "entity_designation_date": "2026-05-20",
+          "entity_id": "57118",
+          "entity_name": "Alarcon Palomares Rodrigo",
+          "party_type": "Individual",
+          "programs": [
+            "ILLICIT-DRUGS-EO14059"
+          ]
+        }
+      ],
+      "entity_designation_date": "2026-05-20",
+      "entity_id": "57118",
       "entity_name": "Alarcon Palomares Rodrigo",
       "evm_compatible": true,
+      "first_seen": "2026-12-10",
       "ofac_tickers": [
         "ETH"
       ],
@@ -1585,10 +3453,30 @@
     },
     {
       "address": "0xb338962B92CD818D6aef0A32a9ECD01212a71f33",
+      "address_checksum": "0xb338962B92CD818D6aef0A32a9ECD01212a71f33",
+      "address_normalized": "0xb338962b92cd818d6aef0a32a9ecd01212a71f33",
+      "chain": "ethereum",
+      "chains": [
+        "ethereum"
+      ],
       "date_listed": "2022-04-05",
-      "entity_id": 36025,
+      "entities": [
+        {
+          "entity_designation_date": "2022-04-05",
+          "entity_id": "36025",
+          "entity_name": "GARANTEX EUROPE OU",
+          "party_type": "Entity",
+          "programs": [
+            "CYBER4",
+            "RUSSIA-EO14024"
+          ]
+        }
+      ],
+      "entity_designation_date": "2022-04-05",
+      "entity_id": "36025",
       "entity_name": "GARANTEX EUROPE OU",
       "evm_compatible": true,
+      "first_seen": "2026-12-10",
       "ofac_tickers": [
         "ETH"
       ],
@@ -1602,10 +3490,30 @@
     },
     {
       "address": "0xb5A69Da691670F62510793F79a9B36c7db1A7b7c",
+      "address_checksum": "0xb5A69Da691670F62510793F79a9B36c7db1A7b7c",
+      "address_normalized": "0xb5a69da691670f62510793f79a9b36c7db1a7b7c",
+      "chain": "ethereum",
+      "chains": [
+        "ethereum"
+      ],
       "date_listed": "2018-03-23",
-      "entity_id": 24003,
+      "entities": [
+        {
+          "entity_designation_date": "2018-03-23",
+          "entity_id": "24003",
+          "entity_name": "MESRI Behzad",
+          "party_type": "Individual",
+          "programs": [
+            "CYBER2",
+            "HRIT-IR"
+          ]
+        }
+      ],
+      "entity_designation_date": "2018-03-23",
+      "entity_id": "24003",
       "entity_name": "MESRI Behzad",
       "evm_compatible": true,
+      "first_seen": "2026-12-10",
       "ofac_tickers": [
         "ETH"
       ],
@@ -1619,10 +3527,29 @@
     },
     {
       "address": "0xb637f84b66876ebf609c2a4208905f9ddac9d075",
+      "address_checksum": "0xb637F84b66876ebf609C2A4208905F9ddAC9d075",
+      "address_normalized": "0xb637f84b66876ebf609c2a4208905f9ddac9d075",
+      "chain": "ethereum",
+      "chains": [
+        "ethereum"
+      ],
       "date_listed": "2026-03-12",
-      "entity_id": 57034,
+      "entities": [
+        {
+          "entity_designation_date": "2026-03-12",
+          "entity_id": "57034",
+          "entity_name": "Yun Song Guk",
+          "party_type": "Individual",
+          "programs": [
+            "DPRK4"
+          ]
+        }
+      ],
+      "entity_designation_date": "2026-03-12",
+      "entity_id": "57034",
       "entity_name": "Yun Song Guk",
       "evm_compatible": true,
+      "first_seen": "2026-12-10",
       "ofac_tickers": [
         "ETH"
       ],
@@ -1635,10 +3562,29 @@
     },
     {
       "address": "0xb6f5ec1a0a9cd1526536d3f0426c429529471f40",
+      "address_checksum": "0xb6f5ec1A0a9cd1526536D3F0426c429529471F40",
+      "address_normalized": "0xb6f5ec1a0a9cd1526536d3f0426c429529471f40",
+      "chain": "ethereum",
+      "chains": [
+        "ethereum"
+      ],
       "date_listed": "2023-05-23",
-      "entity_id": 43377,
+      "entities": [
+        {
+          "entity_designation_date": "2023-05-23",
+          "entity_id": "43377",
+          "entity_name": "Kim Sang Man",
+          "party_type": "Individual",
+          "programs": [
+            "DPRK4"
+          ]
+        }
+      ],
+      "entity_designation_date": "2023-05-23",
+      "entity_id": "43377",
       "entity_name": "Kim Sang Man",
       "evm_compatible": true,
+      "first_seen": "2026-12-10",
       "ofac_tickers": [
         "ETH",
         "USDC",
@@ -1655,10 +3601,29 @@
     },
     {
       "address": "0xbb69e01921b17cd22080968bcc96ba6115da6062",
+      "address_checksum": "0xBb69e01921b17cD22080968bcc96Ba6115Da6062",
+      "address_normalized": "0xbb69e01921b17cd22080968bcc96ba6115da6062",
+      "chain": "ethereum",
+      "chains": [
+        "ethereum"
+      ],
       "date_listed": "2026-08-07",
-      "entity_id": 58258,
+      "entities": [
+        {
+          "entity_designation_date": "2026-08-07",
+          "entity_id": "58258",
+          "entity_name": "CRYPTO HOME DMCC",
+          "party_type": "Entity",
+          "programs": [
+            "SDGT"
+          ]
+        }
+      ],
+      "entity_designation_date": "2026-08-07",
+      "entity_id": "58258",
       "entity_name": "CRYPTO HOME DMCC",
       "evm_compatible": true,
+      "first_seen": "2026-12-10",
       "ofac_tickers": [
         "ETH"
       ],
@@ -1671,10 +3636,29 @@
     },
     {
       "address": "0xbd3276f265b83b5e828c05f46cde9d10a1521a24",
+      "address_checksum": "0xbd3276f265b83b5e828c05f46CDe9d10A1521A24",
+      "address_normalized": "0xbd3276f265b83b5e828c05f46cde9d10a1521a24",
+      "chain": "ethereum",
+      "chains": [
+        "ethereum"
+      ],
       "date_listed": "2026-08-24",
-      "entity_id": 57061,
+      "entities": [
+        {
+          "entity_designation_date": "2026-08-24",
+          "entity_id": "57061",
+          "entity_name": "Blagh Keyvan Fayyaz Gareh",
+          "party_type": "Individual",
+          "programs": [
+            "CYBER4"
+          ]
+        }
+      ],
+      "entity_designation_date": "2026-08-24",
+      "entity_id": "57061",
       "entity_name": "Blagh Keyvan Fayyaz Gareh",
       "evm_compatible": true,
+      "first_seen": "2026-12-10",
       "ofac_tickers": [
         "ETH"
       ],
@@ -1687,10 +3671,29 @@
     },
     {
       "address": "0xc103b7dc095c904b92081eef0c1640081ec01c10",
+      "address_checksum": "0xc103B7Dc095c904b92081EEF0C1640081ec01c10",
+      "address_normalized": "0xc103b7dc095c904b92081eef0c1640081ec01c10",
+      "chain": "ethereum",
+      "chains": [
+        "ethereum"
+      ],
       "date_listed": "2025-11-19",
-      "entity_id": 56360,
+      "entities": [
+        {
+          "entity_designation_date": "2025-11-19",
+          "entity_id": "56360",
+          "entity_name": "Sokolovski Rolan",
+          "party_type": "Individual",
+          "programs": [
+            "ILLICIT-DRUGS-EO14059"
+          ]
+        }
+      ],
+      "entity_designation_date": "2025-11-19",
+      "entity_id": "56360",
       "entity_name": "Sokolovski Rolan",
       "evm_compatible": true,
+      "first_seen": "2026-12-10",
       "ofac_tickers": [
         "ETH"
       ],
@@ -1703,10 +3706,29 @@
     },
     {
       "address": "0xc2a3829F459B3Edd87791c74cD45402BA0a20Be3",
+      "address_checksum": "0xc2a3829F459B3Edd87791c74cD45402BA0a20Be3",
+      "address_normalized": "0xc2a3829f459b3edd87791c74cd45402ba0a20be3",
+      "chain": "ethereum",
+      "chains": [
+        "ethereum"
+      ],
       "date_listed": "2022-09-15",
-      "entity_id": 38665,
+      "entities": [
+        {
+          "entity_designation_date": "2022-09-15",
+          "entity_id": "38665",
+          "entity_name": "Task Force Rusich",
+          "party_type": "Entity",
+          "programs": [
+            "RUSSIA-EO14024"
+          ]
+        }
+      ],
+      "entity_designation_date": "2022-09-15",
+      "entity_id": "38665",
       "entity_name": "Task Force Rusich",
       "evm_compatible": true,
+      "first_seen": "2026-12-10",
       "ofac_tickers": [
         "ETH"
       ],
@@ -1719,10 +3741,29 @@
     },
     {
       "address": "0xc455f7fd3e0e12afd51fba5c106909934d8a0e4a",
+      "address_checksum": "0xC455f7fd3e0e12afd51fba5c106909934D8A0e4a",
+      "address_normalized": "0xc455f7fd3e0e12afd51fba5c106909934d8a0e4a",
+      "chain": "ethereum",
+      "chains": [
+        "ethereum"
+      ],
       "date_listed": "2021-11-08",
-      "entity_id": 33854,
+      "entities": [
+        {
+          "entity_designation_date": "2021-11-08",
+          "entity_id": "33854",
+          "entity_name": "CHATEX",
+          "party_type": "Entity",
+          "programs": [
+            "CYBER2"
+          ]
+        }
+      ],
+      "entity_designation_date": "2021-11-08",
+      "entity_id": "33854",
       "entity_name": "CHATEX",
       "evm_compatible": true,
+      "first_seen": "2026-12-10",
       "ofac_tickers": [
         "ETH"
       ],
@@ -1735,10 +3776,29 @@
     },
     {
       "address": "0xcB74874f1e06Fcf80A306e06e5379A44B488bA2D",
+      "address_checksum": "0xcB74874f1e06Fcf80A306e06e5379A44B488bA2D",
+      "address_normalized": "0xcb74874f1e06fcf80a306e06e5379a44b488ba2d",
+      "chain": "ethereum",
+      "chains": [
+        "ethereum"
+      ],
       "date_listed": "2026-03-12",
-      "entity_id": 57056,
+      "entities": [
+        {
+          "entity_designation_date": "2026-03-12",
+          "entity_id": "57056",
+          "entity_name": "AMNOKGANG TECHNOLOGY DEVELOPMENT COMPANY",
+          "party_type": "Entity",
+          "programs": [
+            "DPRK4"
+          ]
+        }
+      ],
+      "entity_designation_date": "2026-03-12",
+      "entity_id": "57056",
       "entity_name": "AMNOKGANG TECHNOLOGY DEVELOPMENT COMPANY",
       "evm_compatible": true,
+      "first_seen": "2026-12-10",
       "ofac_tickers": [
         "ETH"
       ],
@@ -1751,10 +3811,29 @@
     },
     {
       "address": "0xd04E33461FEA8302c5E1e13895b60cEe8AEfda7F",
+      "address_checksum": "0xd04E33461FEA8302c5E1e13895b60cEe8AEfda7F",
+      "address_normalized": "0xd04e33461fea8302c5e1e13895b60cee8aefda7f",
+      "chain": "ethereum",
+      "chains": [
+        "ethereum"
+      ],
       "date_listed": "2023-04-24",
-      "entity_id": 42498,
+      "entities": [
+        {
+          "entity_designation_date": "2023-04-24",
+          "entity_id": "42498",
+          "entity_name": "Sim Hyon Sop",
+          "party_type": "Individual",
+          "programs": [
+            "NPWMD"
+          ]
+        }
+      ],
+      "entity_designation_date": "2023-04-24",
+      "entity_id": "42498",
       "entity_name": "Sim Hyon Sop",
       "evm_compatible": true,
+      "first_seen": "2026-12-10",
       "ofac_tickers": [
         "ETH"
       ],
@@ -1767,10 +3846,29 @@
     },
     {
       "address": "0xd0975b32cea532eadddfc9c60481976e39db3472",
+      "address_checksum": "0xD0975B32cEa532eaDDdFC9c60481976e39dB3472",
+      "address_normalized": "0xd0975b32cea532eadddfc9c60481976e39db3472",
+      "chain": "ethereum",
+      "chains": [
+        "ethereum"
+      ],
       "date_listed": "2022-11-09",
-      "entity_id": 39593,
+      "entities": [
+        {
+          "entity_designation_date": "2022-11-09",
+          "entity_id": "39593",
+          "entity_name": "Grimm Matthew Simon",
+          "party_type": "Individual",
+          "programs": [
+            "ILLICIT-DRUGS-EO14059"
+          ]
+        }
+      ],
+      "entity_designation_date": "2022-11-09",
+      "entity_id": "39593",
       "entity_name": "Grimm Matthew Simon",
       "evm_compatible": true,
+      "first_seen": "2026-12-10",
       "ofac_tickers": [
         "ETH"
       ],
@@ -1783,10 +3881,29 @@
     },
     {
       "address": "0xd5ED34b52AC4ab84d8FA8A231a3218bbF01Ed510",
+      "address_checksum": "0xd5ED34b52AC4ab84d8FA8A231a3218bbF01Ed510",
+      "address_normalized": "0xd5ed34b52ac4ab84d8fa8a231a3218bbf01ed510",
+      "chain": "ethereum",
+      "chains": [
+        "ethereum"
+      ],
       "date_listed": "2025-05-29",
-      "entity_id": 53953,
+      "entities": [
+        {
+          "entity_designation_date": "2025-05-29",
+          "entity_id": "53953",
+          "entity_name": "Funnull Technology Inc",
+          "party_type": "Entity",
+          "programs": [
+            "CYBER3"
+          ]
+        }
+      ],
+      "entity_designation_date": "2025-05-29",
+      "entity_id": "53953",
       "entity_name": "Funnull Technology Inc",
       "evm_compatible": true,
+      "first_seen": "2026-12-10",
       "ofac_tickers": [
         "ETH"
       ],
@@ -1799,10 +3916,30 @@
     },
     {
       "address": "0xd81414ABc631C6CADAe1C6198b0c2b15a9B4fDe5",
+      "address_checksum": "0xd81414ABc631C6CADAe1C6198b0c2b15a9B4fDe5",
+      "address_normalized": "0xd81414abc631c6cadae1c6198b0c2b15a9b4fde5",
+      "chain": "ethereum",
+      "chains": [
+        "ethereum"
+      ],
       "date_listed": "2018-03-23",
-      "entity_id": 24003,
+      "entities": [
+        {
+          "entity_designation_date": "2018-03-23",
+          "entity_id": "24003",
+          "entity_name": "MESRI Behzad",
+          "party_type": "Individual",
+          "programs": [
+            "CYBER2",
+            "HRIT-IR"
+          ]
+        }
+      ],
+      "entity_designation_date": "2018-03-23",
+      "entity_id": "24003",
       "entity_name": "MESRI Behzad",
       "evm_compatible": true,
+      "first_seen": "2026-12-10",
       "ofac_tickers": [
         "ETH"
       ],
@@ -1816,10 +3953,30 @@
     },
     {
       "address": "0xd882cfc20f52f2599d84b8e8d58c7fb62cfe344b",
+      "address_checksum": "0xd882cFc20F52f2599D84b8e8D58C7FB62cfE344b",
+      "address_normalized": "0xd882cfc20f52f2599d84b8e8d58c7fb62cfe344b",
+      "chain": "ethereum",
+      "chains": [
+        "ethereum",
+        "ethereum_classic"
+      ],
       "date_listed": "2020-09-16",
-      "entity_id": 29585,
+      "entities": [
+        {
+          "entity_designation_date": "2020-09-16",
+          "entity_id": "29585",
+          "entity_name": "KARASAVIDI Dmitrii",
+          "party_type": "Individual",
+          "programs": [
+            "CYBER2"
+          ]
+        }
+      ],
+      "entity_designation_date": "2020-09-16",
+      "entity_id": "29585",
       "entity_name": "KARASAVIDI Dmitrii",
       "evm_compatible": true,
+      "first_seen": "2026-12-10",
       "ofac_tickers": [
         "ETC",
         "ETH"
@@ -1834,10 +3991,30 @@
     },
     {
       "address": "0xdb2720ebad55399117ddb4c4a4afd9a4ccada8fe",
+      "address_checksum": "0xDb2720ebAd55399117ddB4C4a4afd9a4CCAda8fE",
+      "address_normalized": "0xdb2720ebad55399117ddb4c4a4afd9a4ccada8fe",
+      "chain": "ethereum",
+      "chains": [
+        "ethereum"
+      ],
       "date_listed": "2025-09-16",
-      "entity_id": 55484,
+      "entities": [
+        {
+          "entity_designation_date": "2025-09-16",
+          "entity_id": "55484",
+          "entity_name": "DERAKHSHAN Alireza",
+          "party_type": "Individual",
+          "programs": [
+            "IFSR",
+            "SDGT"
+          ]
+        }
+      ],
+      "entity_designation_date": "2025-09-16",
+      "entity_id": "55484",
       "entity_name": "DERAKHSHAN Alireza",
       "evm_compatible": true,
+      "first_seen": "2026-12-10",
       "ofac_tickers": [
         "ETH"
       ],
@@ -1851,10 +4028,29 @@
     },
     {
       "address": "0xdcbEfFBECcE100cCE9E4b153C4e15cB885643193",
+      "address_checksum": "0xdcbEfFBECcE100cCE9E4b153C4e15cB885643193",
+      "address_normalized": "0xdcbeffbecce100cce9e4b153c4e15cb885643193",
+      "chain": "ethereum",
+      "chains": [
+        "ethereum"
+      ],
       "date_listed": "2023-08-23",
-      "entity_id": 44718,
+      "entities": [
+        {
+          "entity_designation_date": "2023-08-23",
+          "entity_id": "44718",
+          "entity_name": "Semenov Roman",
+          "party_type": "Individual",
+          "programs": [
+            "DPRK3"
+          ]
+        }
+      ],
+      "entity_designation_date": "2023-08-23",
+      "entity_id": "44718",
       "entity_name": "Semenov Roman",
       "evm_compatible": true,
+      "first_seen": "2026-12-10",
       "ofac_tickers": [
         "ETH"
       ],
@@ -1867,10 +4063,29 @@
     },
     {
       "address": "0xe05f529f5284d75624eba386cb716928c3b54a2a",
+      "address_checksum": "0xe05F529f5284D75624eBa386CB716928c3b54A2A",
+      "address_normalized": "0xe05f529f5284d75624eba386cb716928c3b54a2a",
+      "chain": "ethereum",
+      "chains": [
+        "ethereum"
+      ],
       "date_listed": "2026-08-07",
-      "entity_id": 58287,
+      "entities": [
+        {
+          "entity_designation_date": "2026-08-07",
+          "entity_id": "58287",
+          "entity_name": "SHPS Shelbit",
+          "party_type": "Entity",
+          "programs": [
+            "SDGT"
+          ]
+        }
+      ],
+      "entity_designation_date": "2026-08-07",
+      "entity_id": "58287",
       "entity_name": "SHPS Shelbit",
       "evm_compatible": true,
+      "first_seen": "2026-12-10",
       "ofac_tickers": [
         "ETH"
       ],
@@ -1883,10 +4098,29 @@
     },
     {
       "address": "0xe1d865c3d669dcc8c57c8d023140cb204e672ee4",
+      "address_checksum": "0xE1D865c3D669dCc8c57c8D023140CB204e672ee4",
+      "address_normalized": "0xe1d865c3d669dcc8c57c8d023140cb204e672ee4",
+      "chain": "ethereum",
+      "chains": [
+        "ethereum"
+      ],
       "date_listed": "2024-05-28",
-      "entity_id": 43421,
+      "entities": [
+        {
+          "entity_designation_date": "2024-05-28",
+          "entity_id": "43421",
+          "entity_name": "Wang Yunhe",
+          "party_type": "Individual",
+          "programs": [
+            "CYBER2"
+          ]
+        }
+      ],
+      "entity_designation_date": "2024-05-28",
+      "entity_id": "43421",
       "entity_name": "Wang Yunhe",
       "evm_compatible": true,
+      "first_seen": "2026-12-10",
       "ofac_tickers": [
         "ETH"
       ],
@@ -1899,10 +4133,29 @@
     },
     {
       "address": "0xe1e4c5e5ed8f03ae61b581e2def126025f2b9401",
+      "address_checksum": "0xE1E4C5e5Ed8F03Ae61b581e2dEf126025F2b9401",
+      "address_normalized": "0xe1e4c5e5ed8f03ae61b581e2def126025f2b9401",
+      "chain": "ethereum",
+      "chains": [
+        "ethereum"
+      ],
       "date_listed": "2025-11-19",
-      "entity_id": 56360,
+      "entities": [
+        {
+          "entity_designation_date": "2025-11-19",
+          "entity_id": "56360",
+          "entity_name": "Sokolovski Rolan",
+          "party_type": "Individual",
+          "programs": [
+            "ILLICIT-DRUGS-EO14059"
+          ]
+        }
+      ],
+      "entity_designation_date": "2025-11-19",
+      "entity_id": "56360",
       "entity_name": "Sokolovski Rolan",
       "evm_compatible": true,
+      "first_seen": "2026-12-10",
       "ofac_tickers": [
         "ETH"
       ],
@@ -1915,10 +4168,30 @@
     },
     {
       "address": "0xe3d35f68383732649669aa990832e017340dbca5",
+      "address_checksum": "0xE3D35f68383732649669aA990832E017340DbcA5",
+      "address_normalized": "0xe3d35f68383732649669aa990832e017340dbca5",
+      "chain": "ethereum",
+      "chains": [
+        "ethereum"
+      ],
       "date_listed": "2025-09-16",
-      "entity_id": 55502,
+      "entities": [
+        {
+          "entity_designation_date": "2025-09-16",
+          "entity_id": "55502",
+          "entity_name": "ALIVAND Arash Estaki",
+          "party_type": "Individual",
+          "programs": [
+            "IFSR",
+            "SDGT"
+          ]
+        }
+      ],
+      "entity_designation_date": "2025-09-16",
+      "entity_id": "55502",
       "entity_name": "ALIVAND Arash Estaki",
       "evm_compatible": true,
+      "first_seen": "2026-12-10",
       "ofac_tickers": [
         "ETH"
       ],
@@ -1932,10 +4205,29 @@
     },
     {
       "address": "0xe7aa314c77f4233c18c6cc84384a9247c0cf367b",
+      "address_checksum": "0xe7aa314c77F4233C18C6CC84384A9247c0cf367B",
+      "address_normalized": "0xe7aa314c77f4233c18c6cc84384a9247c0cf367b",
+      "chain": "ethereum",
+      "chains": [
+        "ethereum"
+      ],
       "date_listed": "2021-09-21",
-      "entity_id": 33151,
+      "entities": [
+        {
+          "entity_designation_date": "2021-09-21",
+          "entity_id": "33151",
+          "entity_name": "SUEX OTC, S.R.O.",
+          "party_type": "Entity",
+          "programs": [
+            "CYBER2"
+          ]
+        }
+      ],
+      "entity_designation_date": "2021-09-21",
+      "entity_id": "33151",
       "entity_name": "SUEX OTC, S.R.O.",
       "evm_compatible": true,
+      "first_seen": "2026-12-10",
       "ofac_tickers": [
         "ETH"
       ],
@@ -1948,10 +4240,29 @@
     },
     {
       "address": "0xeb507efa9ee692a4c774ad1de9f3cb26fc459da3",
+      "address_checksum": "0xeb507eFa9EE692a4C774ad1dE9f3cb26fc459DA3",
+      "address_normalized": "0xeb507efa9ee692a4c774ad1de9f3cb26fc459da3",
+      "chain": "ethereum",
+      "chains": [
+        "ethereum"
+      ],
       "date_listed": "2026-08-24",
-      "entity_id": 57065,
+      "entities": [
+        {
+          "entity_designation_date": "2026-08-24",
+          "entity_id": "57065",
+          "entity_name": "Kahzadian Arman",
+          "party_type": "Individual",
+          "programs": [
+            "CYBER4"
+          ]
+        }
+      ],
+      "entity_designation_date": "2026-08-24",
+      "entity_id": "57065",
       "entity_name": "Kahzadian Arman",
       "evm_compatible": true,
+      "first_seen": "2026-12-10",
       "ofac_tickers": [
         "ETH"
       ],
@@ -1964,10 +4275,29 @@
     },
     {
       "address": "0xed6e0a7e4ac94d976eebfb82ccf777a3c6bad921",
+      "address_checksum": "0xeD6e0A7e4Ac94D976eeBfB82ccf777A3c6baD921",
+      "address_normalized": "0xed6e0a7e4ac94d976eebfb82ccf777a3c6bad921",
+      "chain": "ethereum",
+      "chains": [
+        "ethereum"
+      ],
       "date_listed": "2023-08-23",
-      "entity_id": 44718,
+      "entities": [
+        {
+          "entity_designation_date": "2023-08-23",
+          "entity_id": "44718",
+          "entity_name": "Semenov Roman",
+          "party_type": "Individual",
+          "programs": [
+            "DPRK3"
+          ]
+        }
+      ],
+      "entity_designation_date": "2023-08-23",
+      "entity_id": "44718",
       "entity_name": "Semenov Roman",
       "evm_compatible": true,
+      "first_seen": "2026-12-10",
       "ofac_tickers": [
         "ETH"
       ],
@@ -1980,10 +4310,29 @@
     },
     {
       "address": "0xef85a6fafa5942a964dc618e94e230881d29ce2a",
+      "address_checksum": "0xef85A6fAFA5942a964Dc618e94E230881D29cE2a",
+      "address_normalized": "0xef85a6fafa5942a964dc618e94e230881d29ce2a",
+      "chain": "ethereum",
+      "chains": [
+        "ethereum"
+      ],
       "date_listed": "2026-08-24",
-      "entity_id": 57065,
+      "entities": [
+        {
+          "entity_designation_date": "2026-08-24",
+          "entity_id": "57065",
+          "entity_name": "Kahzadian Arman",
+          "party_type": "Individual",
+          "programs": [
+            "CYBER4"
+          ]
+        }
+      ],
+      "entity_designation_date": "2026-08-24",
+      "entity_id": "57065",
       "entity_name": "Kahzadian Arman",
       "evm_compatible": true,
+      "first_seen": "2026-12-10",
       "ofac_tickers": [
         "ETH"
       ],
@@ -1996,10 +4345,29 @@
     },
     {
       "address": "0xf1c4c44d2dcbcfa704349e3b57628dbd8404e597",
+      "address_checksum": "0xF1c4C44d2dCbcfA704349e3B57628Dbd8404E597",
+      "address_normalized": "0xf1c4c44d2dcbcfa704349e3b57628dbd8404e597",
+      "chain": "ethereum",
+      "chains": [
+        "ethereum"
+      ],
       "date_listed": "2026-08-24",
-      "entity_id": 57061,
+      "entities": [
+        {
+          "entity_designation_date": "2026-08-24",
+          "entity_id": "57061",
+          "entity_name": "Blagh Keyvan Fayyaz Gareh",
+          "party_type": "Individual",
+          "programs": [
+            "CYBER4"
+          ]
+        }
+      ],
+      "entity_designation_date": "2026-08-24",
+      "entity_id": "57061",
       "entity_name": "Blagh Keyvan Fayyaz Gareh",
       "evm_compatible": true,
+      "first_seen": "2026-12-10",
       "ofac_tickers": [
         "ETH"
       ],
@@ -2012,10 +4380,30 @@
     },
     {
       "address": "0xf2235d55b2950a0b1317469d72d07ae65b2e27cb",
+      "address_checksum": "0xF2235D55b2950a0B1317469d72d07Ae65b2e27CB",
+      "address_normalized": "0xf2235d55b2950a0b1317469d72d07ae65b2e27cb",
+      "chain": "ethereum",
+      "chains": [
+        "ethereum"
+      ],
       "date_listed": "2026-05-20",
-      "entity_id": 57107,
+      "entities": [
+        {
+          "entity_designation_date": "2026-05-20",
+          "entity_id": "57107",
+          "entity_name": "Ojeda Aviles Armando de Jesus",
+          "party_type": "Individual",
+          "programs": [
+            "ILLICIT-DRUGS-EO14059",
+            "SDGT"
+          ]
+        }
+      ],
+      "entity_designation_date": "2026-05-20",
+      "entity_id": "57107",
       "entity_name": "Ojeda Aviles Armando de Jesus",
       "evm_compatible": true,
+      "first_seen": "2026-12-10",
       "ofac_tickers": [
         "ETH"
       ],
@@ -2029,10 +4417,29 @@
     },
     {
       "address": "0xf3701f445b6bdafedbca97d1e477357839e4120d",
+      "address_checksum": "0xf3701F445b6BDaFeDbcA97D1e477357839e4120D",
+      "address_normalized": "0xf3701f445b6bdafedbca97d1e477357839e4120d",
+      "chain": "ethereum",
+      "chains": [
+        "ethereum"
+      ],
       "date_listed": "2024-02-20",
-      "entity_id": 47682,
+      "entities": [
+        {
+          "entity_designation_date": "2024-02-20",
+          "entity_id": "47682",
+          "entity_name": "Kondratiev Ivan Gennadievich",
+          "party_type": "Individual",
+          "programs": [
+            "CYBER2"
+          ]
+        }
+      ],
+      "entity_designation_date": "2024-02-20",
+      "entity_id": "47682",
       "entity_name": "Kondratiev Ivan Gennadievich",
       "evm_compatible": true,
+      "first_seen": "2026-12-10",
       "ofac_tickers": [
         "ETH"
       ],
@@ -2045,10 +4452,30 @@
     },
     {
       "address": "0xf4377edA661e04B6DDA78969796Ed31658D602D4",
+      "address_checksum": "0xf4377edA661e04B6DDA78969796Ed31658D602D4",
+      "address_normalized": "0xf4377eda661e04b6dda78969796ed31658d602d4",
+      "chain": "ethereum",
+      "chains": [
+        "ethereum"
+      ],
       "date_listed": "2022-04-05",
-      "entity_id": 36025,
+      "entities": [
+        {
+          "entity_designation_date": "2022-04-05",
+          "entity_id": "36025",
+          "entity_name": "GARANTEX EUROPE OU",
+          "party_type": "Entity",
+          "programs": [
+            "CYBER4",
+            "RUSSIA-EO14024"
+          ]
+        }
+      ],
+      "entity_designation_date": "2022-04-05",
+      "entity_id": "36025",
       "entity_name": "GARANTEX EUROPE OU",
       "evm_compatible": true,
+      "first_seen": "2026-12-10",
       "ofac_tickers": [
         "ETH"
       ],
@@ -2062,10 +4489,29 @@
     },
     {
       "address": "0xfac583c0cf07ea434052c49115a4682172ab6b4f",
+      "address_checksum": "0xFAC583C0cF07Ea434052c49115a4682172aB6b4F",
+      "address_normalized": "0xfac583c0cf07ea434052c49115a4682172ab6b4f",
+      "chain": "ethereum",
+      "chains": [
+        "ethereum"
+      ],
       "date_listed": "2023-10-03",
-      "entity_id": 45404,
+      "entities": [
+        {
+          "entity_designation_date": "2023-10-03",
+          "entity_id": "45404",
+          "entity_name": "Wang Mingming",
+          "party_type": "Individual",
+          "programs": [
+            "ILLICIT-DRUGS-EO14059"
+          ]
+        }
+      ],
+      "entity_designation_date": "2023-10-03",
+      "entity_id": "45404",
       "entity_name": "Wang Mingming",
       "evm_compatible": true,
+      "first_seen": "2026-12-10",
       "ofac_tickers": [
         "USDT"
       ],
@@ -2078,10 +4524,29 @@
     },
     {
       "address": "0xfec8a60023265364d066a1212fde3930f6ae8da7",
+      "address_checksum": "0xfEC8A60023265364D066a1212fDE3930F6Ae8da7",
+      "address_normalized": "0xfec8a60023265364d066a1212fde3930f6ae8da7",
+      "chain": "ethereum",
+      "chains": [
+        "ethereum"
+      ],
       "date_listed": "2021-11-08",
-      "entity_id": 33858,
+      "entities": [
+        {
+          "entity_designation_date": "2021-11-08",
+          "entity_id": "33858",
+          "entity_name": "Polyanin Yevgeniy Igorevich",
+          "party_type": "Individual",
+          "programs": [
+            "CYBER2"
+          ]
+        }
+      ],
+      "entity_designation_date": "2021-11-08",
+      "entity_id": "33858",
       "entity_name": "Polyanin Yevgeniy Igorevich",
       "evm_compatible": true,
+      "first_seen": "2026-12-10",
       "ofac_tickers": [
         "USDT"
       ],
@@ -2095,5 +4560,5 @@
   ],
   "chain": "ethereum",
   "source_list": "SDN",
-  "source_xml_url": "https://www.treasury.gov/ofac/downloads/sanctions/1.0/sdn_advanced.xml"
+  "source_xml_url": "https://sanctionslistservice.ofac.treas.gov/api/publicationpreview/exports/sdn_advanced.xml"
 }

@@ -3,10 +3,30 @@
   "addresses": [
     {
       "address": "DFFJhnQNZf8rf67tYnesPu7MuGUpYtzv7Z",
+      "address_checksum": null,
+      "address_normalized": "DFFJhnQNZf8rf67tYnesPu7MuGUpYtzv7Z",
+      "chain": "verge",
+      "chains": [
+        "verge"
+      ],
       "date_listed": "2021-04-15",
-      "entity_id": 30520,
+      "entities": [
+        {
+          "entity_designation_date": "2021-04-15",
+          "entity_id": "30520",
+          "entity_name": "RAZA Mujtaba Ali",
+          "party_type": "Individual",
+          "programs": [
+            "CYBER2",
+            "ELECTION-EO13848"
+          ]
+        }
+      ],
+      "entity_designation_date": "2021-04-15",
+      "entity_id": "30520",
       "entity_name": "RAZA Mujtaba Ali",
       "evm_compatible": false,
+      "first_seen": "2026-12-10",
       "ofac_tickers": [
         "XVG"
       ],
@@ -21,5 +41,5 @@
   ],
   "chain": "verge",
   "source_list": "SDN",
-  "source_xml_url": "https://www.treasury.gov/ofac/downloads/sanctions/1.0/sdn_advanced.xml"
+  "source_xml_url": "https://sanctionslistservice.ofac.treas.gov/api/publicationpreview/exports/sdn_advanced.xml"
 }

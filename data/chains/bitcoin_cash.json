@@ -3,10 +3,30 @@
   "addresses": [
     {
       "address": "18M8bJWMzWHDBMxoLqjHHAffdRy4SrzkfB",
+      "address_checksum": null,
+      "address_normalized": "18M8bJWMzWHDBMxoLqjHHAffdRy4SrzkfB",
+      "chain": "bitcoin_cash",
+      "chains": [
+        "bitcoin_cash"
+      ],
       "date_listed": "2021-04-15",
-      "entity_id": 30518,
+      "entities": [
+        {
+          "entity_designation_date": "2021-04-15",
+          "entity_id": "30518",
+          "entity_name": "Secondeye Solution",
+          "party_type": "Entity",
+          "programs": [
+            "CYBER2",
+            "ELECTION-EO13848"
+          ]
+        }
+      ],
+      "entity_designation_date": "2021-04-15",
+      "entity_id": "30518",
       "entity_name": "Secondeye Solution",
       "evm_compatible": false,
+      "first_seen": "2026-12-10",
       "ofac_tickers": [
         "BCH"
       ],
@@ -20,10 +40,31 @@
     },
     {
       "address": "qpf2cphc5dkuclkqur7lhj2yuqq9pk3hmukle77vhq",
+      "address_checksum": null,
+      "address_normalized": "qpf2cphc5dkuclkqur7lhj2yuqq9pk3hmukle77vhq",
+      "chain": "bitcoin_cash",
+      "chains": [
+        "bitcoin_cash"
+      ],
       "date_listed": "2021-04-15",
-      "entity_id": 31212,
+      "entities": [
+        {
+          "entity_designation_date": "2021-04-15",
+          "entity_id": "31212",
+          "entity_name": "SOUTHFRONT",
+          "party_type": "Entity",
+          "programs": [
+            "CYBER2",
+            "ELECTION-EO13848",
+            "NPWMD"
+          ]
+        }
+      ],
+      "entity_designation_date": "2021-04-15",
+      "entity_id": "31212",
       "entity_name": "SOUTHFRONT",
       "evm_compatible": false,
+      "first_seen": "2026-12-10",
       "ofac_tickers": [
         "BCH"
       ],
@@ -38,10 +79,29 @@
     },
     {
       "address": "qpusmp64rajses77x95g9ah825mtyyv74smwwkxhx3",
+      "address_checksum": null,
+      "address_normalized": "qpusmp64rajses77x95g9ah825mtyyv74smwwkxhx3",
+      "chain": "bitcoin_cash",
+      "chains": [
+        "bitcoin_cash"
+      ],
       "date_listed": "2022-11-09",
-      "entity_id": 39585,
+      "entities": [
+        {
+          "entity_designation_date": "2022-11-09",
+          "entity_id": "39585",
+          "entity_name": "Peijnenburg Alex Adrianus Martinus",
+          "party_type": "Individual",
+          "programs": [
+            "ILLICIT-DRUGS-EO14059"
+          ]
+        }
+      ],
+      "entity_designation_date": "2022-11-09",
+      "entity_id": "39585",
       "entity_name": "Peijnenburg Alex Adrianus Martinus",
       "evm_compatible": false,
+      "first_seen": "2026-12-10",
       "ofac_tickers": [
         "BCH"
       ],
@@ -54,10 +114,31 @@
     },
     {
       "address": "qq3vlashthktqpeppuv7trmw070e3mydgq63zq348v",
+      "address_checksum": null,
+      "address_normalized": "qq3vlashthktqpeppuv7trmw070e3mydgq63zq348v",
+      "chain": "bitcoin_cash",
+      "chains": [
+        "bitcoin_cash"
+      ],
       "date_listed": "2021-04-15",
-      "entity_id": 31212,
+      "entities": [
+        {
+          "entity_designation_date": "2021-04-15",
+          "entity_id": "31212",
+          "entity_name": "SOUTHFRONT",
+          "party_type": "Entity",
+          "programs": [
+            "CYBER2",
+            "ELECTION-EO13848",
+            "NPWMD"
+          ]
+        }
+      ],
+      "entity_designation_date": "2021-04-15",
+      "entity_id": "31212",
       "entity_name": "SOUTHFRONT",
       "evm_compatible": false,
+      "first_seen": "2026-12-10",
       "ofac_tickers": [
         "BCH"
       ],
@@ -72,10 +153,29 @@
     },
     {
       "address": "qqyuc9s700plhzr6awzru7g5z2d2p906uyrm6ht0r0",
+      "address_checksum": null,
+      "address_normalized": "qqyuc9s700plhzr6awzru7g5z2d2p906uyrm6ht0r0",
+      "chain": "bitcoin_cash",
+      "chains": [
+        "bitcoin_cash"
+      ],
       "date_listed": "2022-11-09",
-      "entity_id": 39593,
+      "entities": [
+        {
+          "entity_designation_date": "2022-11-09",
+          "entity_id": "39593",
+          "entity_name": "Grimm Matthew Simon",
+          "party_type": "Individual",
+          "programs": [
+            "ILLICIT-DRUGS-EO14059"
+          ]
+        }
+      ],
+      "entity_designation_date": "2022-11-09",
+      "entity_id": "39593",
       "entity_name": "Grimm Matthew Simon",
       "evm_compatible": false,
+      "first_seen": "2026-12-10",
       "ofac_tickers": [
         "BCH"
       ],
@@ -88,10 +188,29 @@
     },
     {
       "address": "qz9f2vz3033sg5vc5mf7m7xshmj0jugy4ummf05jk8",
+      "address_checksum": null,
+      "address_normalized": "qz9f2vz3033sg5vc5mf7m7xshmj0jugy4ummf05jk8",
+      "chain": "bitcoin_cash",
+      "chains": [
+        "bitcoin_cash"
+      ],
       "date_listed": "2022-11-09",
-      "entity_id": 39593,
+      "entities": [
+        {
+          "entity_designation_date": "2022-11-09",
+          "entity_id": "39593",
+          "entity_name": "Grimm Matthew Simon",
+          "party_type": "Individual",
+          "programs": [
+            "ILLICIT-DRUGS-EO14059"
+          ]
+        }
+      ],
+      "entity_designation_date": "2022-11-09",
+      "entity_id": "39593",
       "entity_name": "Grimm Matthew Simon",
       "evm_compatible": false,
+      "first_seen": "2026-12-10",
       "ofac_tickers": [
         "BCH"
       ],
@@ -104,10 +223,31 @@
     },
     {
       "address": "qzjv8hrdvz6edu4gkzpnd4w6jc7zf296g5e9kkq4lx",
+      "address_checksum": null,
+      "address_normalized": "qzjv8hrdvz6edu4gkzpnd4w6jc7zf296g5e9kkq4lx",
+      "chain": "bitcoin_cash",
+      "chains": [
+        "bitcoin_cash"
+      ],
       "date_listed": "2021-04-15",
-      "entity_id": 31212,
+      "entities": [
+        {
+          "entity_designation_date": "2021-04-15",
+          "entity_id": "31212",
+          "entity_name": "SOUTHFRONT",
+          "party_type": "Entity",
+          "programs": [
+            "CYBER2",
+            "ELECTION-EO13848",
+            "NPWMD"
+          ]
+        }
+      ],
+      "entity_designation_date": "2021-04-15",
+      "entity_id": "31212",
       "entity_name": "SOUTHFRONT",
       "evm_compatible": false,
+      "first_seen": "2026-12-10",
       "ofac_tickers": [
         "BCH"
       ],
@@ -123,5 +263,5 @@
   ],
   "chain": "bitcoin_cash",
   "source_list": "SDN",
-  "source_xml_url": "https://www.treasury.gov/ofac/downloads/sanctions/1.0/sdn_advanced.xml"
+  "source_xml_url": "https://sanctionslistservice.ofac.treas.gov/api/publicationpreview/exports/sdn_advanced.xml"
 }

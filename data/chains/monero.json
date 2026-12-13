@@ -3,10 +3,30 @@
   "addresses": [
     {
       "address": "44dZUJ7w1T3fKAvFW8XyXUVoAGSbFvXef2wcbnsjNKGWYorpLJBjth5VKSFhLGkpYKJb2J341tdZHBnbpv72WL7e8zuxfR2",
+      "address_checksum": null,
+      "address_normalized": "44dZUJ7w1T3fKAvFW8XyXUVoAGSbFvXef2wcbnsjNKGWYorpLJBjth5VKSFhLGkpYKJb2J341tdZHBnbpv72WL7e8zuxfR2",
+      "chain": "monero",
+      "chains": [
+        "monero"
+      ],
       "date_listed": "2015-09-29",
-      "entity_id": 18647,
+      "entities": [
+        {
+          "entity_designation_date": "2015-09-29",
+          "entity_id": "18647",
+          "entity_name": "ISIL Khorasan",
+          "party_type": "Entity",
+          "programs": [
+            "FTO",
+            "SDGT"
+          ]
+        }
+      ],
+      "entity_designation_date": "2015-09-29",
+      "entity_id": "18647",
       "entity_name": "ISIL Khorasan",
       "evm_compatible": false,
+      "first_seen": "2026-12-10",
       "ofac_tickers": [
         "XMR"
       ],
@@ -20,10 +40,30 @@
     },
     {
       "address": "45ezvPejNsKYntjhyyeb7fbfzi1sxYQozc5Ffseh8jPGW4JZQQVXykNTfK5uGFiij7Hp3qPv3T5HCR7F3Fnmz2mzE1aKQwo",
+      "address_checksum": null,
+      "address_normalized": "45ezvPejNsKYntjhyyeb7fbfzi1sxYQozc5Ffseh8jPGW4JZQQVXykNTfK5uGFiij7Hp3qPv3T5HCR7F3Fnmz2mzE1aKQwo",
+      "chain": "monero",
+      "chains": [
+        "monero"
+      ],
       "date_listed": "2015-09-29",
-      "entity_id": 18647,
+      "entities": [
+        {
+          "entity_designation_date": "2015-09-29",
+          "entity_id": "18647",
+          "entity_name": "ISIL Khorasan",
+          "party_type": "Entity",
+          "programs": [
+            "FTO",
+            "SDGT"
+          ]
+        }
+      ],
+      "entity_designation_date": "2015-09-29",
+      "entity_id": "18647",
       "entity_name": "ISIL Khorasan",
       "evm_compatible": false,
+      "first_seen": "2026-12-10",
       "ofac_tickers": [
         "XMR"
       ],
@@ -37,10 +77,30 @@
     },
     {
       "address": "47FVhkRkWgnLs81UBqgY8ui6axAB1627HJjkY2qPnWxMbGfx7387kcY6RzScHgGMQAaH6CBxKXAS4862tS2fhs9BRdmuyav",
+      "address_checksum": null,
+      "address_normalized": "47FVhkRkWgnLs81UBqgY8ui6axAB1627HJjkY2qPnWxMbGfx7387kcY6RzScHgGMQAaH6CBxKXAS4862tS2fhs9BRdmuyav",
+      "chain": "monero",
+      "chains": [
+        "monero"
+      ],
       "date_listed": "2015-09-29",
-      "entity_id": 18647,
+      "entities": [
+        {
+          "entity_designation_date": "2015-09-29",
+          "entity_id": "18647",
+          "entity_name": "ISIL Khorasan",
+          "party_type": "Entity",
+          "programs": [
+            "FTO",
+            "SDGT"
+          ]
+        }
+      ],
+      "entity_designation_date": "2015-09-29",
+      "entity_id": "18647",
       "entity_name": "ISIL Khorasan",
       "evm_compatible": false,
+      "first_seen": "2026-12-10",
       "ofac_tickers": [
         "XMR"
       ],
@@ -54,10 +114,31 @@
     },
     {
       "address": "49HqitRzdnhYjgTEAhgGpCfsjdTeMbUTU6cyR4JV1R7k2Eej9rGT8JpFiYDa4tZM6RZiFrHmMzgSrhHEqpDYKBe5B2ufNsL",
+      "address_checksum": null,
+      "address_normalized": "49HqitRzdnhYjgTEAhgGpCfsjdTeMbUTU6cyR4JV1R7k2Eej9rGT8JpFiYDa4tZM6RZiFrHmMzgSrhHEqpDYKBe5B2ufNsL",
+      "chain": "monero",
+      "chains": [
+        "monero"
+      ],
       "date_listed": "2021-04-15",
-      "entity_id": 31212,
+      "entities": [
+        {
+          "entity_designation_date": "2021-04-15",
+          "entity_id": "31212",
+          "entity_name": "SOUTHFRONT",
+          "party_type": "Entity",
+          "programs": [
+            "CYBER2",
+            "ELECTION-EO13848",
+            "NPWMD"
+          ]
+        }
+      ],
+      "entity_designation_date": "2021-04-15",
+      "entity_id": "31212",
       "entity_name": "SOUTHFRONT",
       "evm_compatible": false,
+      "first_seen": "2026-12-10",
       "ofac_tickers": [
         "XMR"
       ],
@@ -72,10 +153,29 @@
     },
     {
       "address": "5be5543ff73456ab9f2d207887e2af87322c651ea1a873c5b25b7ffae456c320",
+      "address_checksum": null,
+      "address_normalized": "5be5543ff73456ab9f2d207887e2af87322c651ea1a873c5b25b7ffae456c320",
+      "chain": "monero",
+      "chains": [
+        "monero"
+      ],
       "date_listed": "2020-09-16",
-      "entity_id": 29585,
+      "entities": [
+        {
+          "entity_designation_date": "2020-09-16",
+          "entity_id": "29585",
+          "entity_name": "KARASAVIDI Dmitrii",
+          "party_type": "Individual",
+          "programs": [
+            "CYBER2"
+          ]
+        }
+      ],
+      "entity_designation_date": "2020-09-16",
+      "entity_id": "29585",
       "entity_name": "KARASAVIDI Dmitrii",
       "evm_compatible": false,
+      "first_seen": "2026-12-10",
       "ofac_tickers": [
         "XMR"
       ],
@@ -88,10 +188,29 @@
     },
     {
       "address": "84AwzjeFWXNEuhj8LWinXo93AqYr6wS8ZcnaBCoGhrL7EtvBMBovdhiUSV9xLhjrPA8t64hYSaMc8bHtWXoV9129EHUjU62",
+      "address_checksum": null,
+      "address_normalized": "84AwzjeFWXNEuhj8LWinXo93AqYr6wS8ZcnaBCoGhrL7EtvBMBovdhiUSV9xLhjrPA8t64hYSaMc8bHtWXoV9129EHUjU62",
+      "chain": "monero",
+      "chains": [
+        "monero"
+      ],
       "date_listed": "2025-03-04",
-      "entity_id": 53033,
+      "entities": [
+        {
+          "entity_designation_date": "2025-03-04",
+          "entity_id": "53033",
+          "entity_name": "Parsarad Behrouz",
+          "party_type": "Individual",
+          "programs": [
+            "ILLICIT-DRUGS-EO14059"
+          ]
+        }
+      ],
+      "entity_designation_date": "2025-03-04",
+      "entity_id": "53033",
       "entity_name": "Parsarad Behrouz",
       "evm_compatible": false,
+      "first_seen": "2026-12-10",
       "ofac_tickers": [
         "XMR"
       ],
@@ -104,10 +223,29 @@
     },
     {
       "address": "86ze8c9oUftDSTxzFBhfSJYpjvw6GYkqjeEaggy3hBVL1ou2tk79DfSj5YiZ3wjDHp541tizcQ8bVCxCtVHQncuc3asa8wz",
+      "address_checksum": null,
+      "address_normalized": "86ze8c9oUftDSTxzFBhfSJYpjvw6GYkqjeEaggy3hBVL1ou2tk79DfSj5YiZ3wjDHp541tizcQ8bVCxCtVHQncuc3asa8wz",
+      "chain": "monero",
+      "chains": [
+        "monero"
+      ],
       "date_listed": "2025-03-04",
-      "entity_id": 53033,
+      "entities": [
+        {
+          "entity_designation_date": "2025-03-04",
+          "entity_id": "53033",
+          "entity_name": "Parsarad Behrouz",
+          "party_type": "Individual",
+          "programs": [
+            "ILLICIT-DRUGS-EO14059"
+          ]
+        }
+      ],
+      "entity_designation_date": "2025-03-04",
+      "entity_id": "53033",
       "entity_name": "Parsarad Behrouz",
       "evm_compatible": false,
+      "first_seen": "2026-12-10",
       "ofac_tickers": [
         "XMR"
       ],
@@ -120,10 +258,29 @@
     },
     {
       "address": "87XWTP9tBECHXCwbyMK1KENoy4GeXkRviNzmhNc5Pvo5ExZ1QXjtRRyFeXPuHf7fNiS7KzBZNJeGweJhMbFB647171y66id",
+      "address_checksum": null,
+      "address_normalized": "87XWTP9tBECHXCwbyMK1KENoy4GeXkRviNzmhNc5Pvo5ExZ1QXjtRRyFeXPuHf7fNiS7KzBZNJeGweJhMbFB647171y66id",
+      "chain": "monero",
+      "chains": [
+        "monero"
+      ],
       "date_listed": "2025-03-04",
-      "entity_id": 53033,
+      "entities": [
+        {
+          "entity_designation_date": "2025-03-04",
+          "entity_id": "53033",
+          "entity_name": "Parsarad Behrouz",
+          "party_type": "Individual",
+          "programs": [
+            "ILLICIT-DRUGS-EO14059"
+          ]
+        }
+      ],
+      "entity_designation_date": "2025-03-04",
+      "entity_id": "53033",
       "entity_name": "Parsarad Behrouz",
       "evm_compatible": false,
+      "first_seen": "2026-12-10",
       "ofac_tickers": [
         "XMR"
       ],
@@ -136,10 +293,31 @@
     },
     {
       "address": "884Bz8UH63aYsjVdkfWfScRYWZGGNbjFL7pztqvWNSrtYT4reFSwyvkCj9KEGUtheHhhMUj87ciTBFyzoesrMJ4L1FvSoxL",
+      "address_checksum": null,
+      "address_normalized": "884Bz8UH63aYsjVdkfWfScRYWZGGNbjFL7pztqvWNSrtYT4reFSwyvkCj9KEGUtheHhhMUj87ciTBFyzoesrMJ4L1FvSoxL",
+      "chain": "monero",
+      "chains": [
+        "monero"
+      ],
       "date_listed": "2021-04-15",
-      "entity_id": 31212,
+      "entities": [
+        {
+          "entity_designation_date": "2021-04-15",
+          "entity_id": "31212",
+          "entity_name": "SOUTHFRONT",
+          "party_type": "Entity",
+          "programs": [
+            "CYBER2",
+            "ELECTION-EO13848",
+            "NPWMD"
+          ]
+        }
+      ],
+      "entity_designation_date": "2021-04-15",
+      "entity_id": "31212",
       "entity_name": "SOUTHFRONT",
       "evm_compatible": false,
+      "first_seen": "2026-12-10",
       "ofac_tickers": [
         "XMR"
       ],
@@ -154,10 +332,29 @@
     },
     {
       "address": "88wRZuGMuC5YQvXpKpeLFHQeZWW28XtGyZCizkqeypTaRcjzNNKVrCg7PpoEeWaj5A7wwbh5M2X9ycXrfUkbeptACsG4bVn",
+      "address_checksum": null,
+      "address_normalized": "88wRZuGMuC5YQvXpKpeLFHQeZWW28XtGyZCizkqeypTaRcjzNNKVrCg7PpoEeWaj5A7wwbh5M2X9ycXrfUkbeptACsG4bVn",
+      "chain": "monero",
+      "chains": [
+        "monero"
+      ],
       "date_listed": "2025-03-04",
-      "entity_id": 53033,
+      "entities": [
+        {
+          "entity_designation_date": "2025-03-04",
+          "entity_id": "53033",
+          "entity_name": "Parsarad Behrouz",
+          "party_type": "Individual",
+          "programs": [
+            "ILLICIT-DRUGS-EO14059"
+          ]
+        }
+      ],
+      "entity_designation_date": "2025-03-04",
+      "entity_id": "53033",
       "entity_name": "Parsarad Behrouz",
       "evm_compatible": false,
+      "first_seen": "2026-12-10",
       "ofac_tickers": [
         "XMR"
       ],
@@ -170,10 +367,29 @@
     },
     {
       "address": "8ANG5NBnApL94YAKRfCSaS7g2fjEi1DWVcFNTn3wQ5HpfsgtnusgxaXE24bbhXukTgF8esRnMsWaReRiqNbSBSbmRE5Nm5M",
+      "address_checksum": null,
+      "address_normalized": "8ANG5NBnApL94YAKRfCSaS7g2fjEi1DWVcFNTn3wQ5HpfsgtnusgxaXE24bbhXukTgF8esRnMsWaReRiqNbSBSbmRE5Nm5M",
+      "chain": "monero",
+      "chains": [
+        "monero"
+      ],
       "date_listed": "2025-03-04",
-      "entity_id": 53033,
+      "entities": [
+        {
+          "entity_designation_date": "2025-03-04",
+          "entity_id": "53033",
+          "entity_name": "Parsarad Behrouz",
+          "party_type": "Individual",
+          "programs": [
+            "ILLICIT-DRUGS-EO14059"
+          ]
+        }
+      ],
+      "entity_designation_date": "2025-03-04",
+      "entity_id": "53033",
       "entity_name": "Parsarad Behrouz",
       "evm_compatible": false,
+      "first_seen": "2026-12-10",
       "ofac_tickers": [
         "XMR"
       ],
@@ -187,5 +403,5 @@
   ],
   "chain": "monero",
   "source_list": "SDN",
-  "source_xml_url": "https://www.treasury.gov/ofac/downloads/sanctions/1.0/sdn_advanced.xml"
+  "source_xml_url": "https://sanctionslistservice.ofac.treas.gov/api/publicationpreview/exports/sdn_advanced.xml"
 }

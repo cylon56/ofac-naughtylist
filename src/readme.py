@@ -1,8 +1,8 @@
 """Update the 'Current sanctions snapshot' section of README.md from generated data.
 
 Kept as part of the core pipeline (rather than a deploy script) so that the
-snapshot is refreshed on every ``python -m src.main`` run, regardless of which
-runner (GitHub Actions, Railway cron, or a local invocation) executes it.
+snapshot is refreshed on every ``python -m src.main`` run, whether it runs in
+GitHub Actions or locally.
 """
 
 import json
@@ -16,14 +16,21 @@ _CHAIN_DISPLAY_NAMES = {
     "bitcoin_cash": "Bitcoin Cash",
     "bitcoin_gold": "Bitcoin Gold",
     "bitcoin_sv": "Bitcoin SV",
+    "bnb_beacon": "BNB Beacon Chain",
 }
 
-_TABLE_HEADER = "| Chain | Addresses | Last Added | File |"
-_TABLE_DIVIDER = "| ----- | --------: | ---------- | ---- |"
+_TABLE_HEADER = "| Chain | Addresses | Latest Designation | File |"
+_TABLE_DIVIDER = "| ----- | --------: | ------------------ | ---- |"
+# Matches the current header and the v1 "Last Added" header it replaces.
+_TABLE_HEADER_RE = r"\| Chain \| Addresses \| (?:Latest Designation|Last Added) \| File \|"
 
 
 def _chain_label(chain: str) -> str:
     return _CHAIN_DISPLAY_NAMES.get(chain, chain.replace("_", " ").title())
+
+
+def _designation_date(address: dict) -> str | None:
+    return address.get("entity_designation_date") or address.get("date_listed") or None
 
 
 def _build_table(meta: dict, chains_dir: str) -> str:
@@ -32,13 +39,13 @@ def _build_table(meta: dict, chains_dir: str) -> str:
         try:
             with open(os.path.join(chains_dir, f"{chain}.json")) as f:
                 chain_data = json.load(f)
-            last_added = max(
-                (a["date_listed"] for a in chain_data["addresses"] if a.get("date_listed")),
+            latest = max(
+                (d for a in chain_data["addresses"] if (d := _designation_date(a))),
                 default="unknown",
             )
-        except (FileNotFoundError, json.JSONDecodeError):
-            last_added = "unknown"
-        rows.append((chain, count, last_added))
+        except (FileNotFoundError, json.JSONDecodeError, KeyError):
+            latest = "unknown"
+        rows.append((chain, count, latest))
 
     # Sort by descending count, then chain name, for a stable, readable table.
     rows.sort(key=lambda r: (-r[1], r[0]))
@@ -76,9 +83,11 @@ def update_readme(readme_path: str, data_dir: str) -> bool:
         logger.warning("metadata.json not readable at %s; skipping README update", metadata_path)
         return False
 
-    last_updated = meta["last_updated"][:10]
-    total_addresses = meta["total_addresses"]
-    total_entities = meta["total_unique_entities"]
+    last_updated = (meta.get("last_updated") or "unknown")[:10]
+    total_addresses = meta.get("total_addresses", 0)
+    total_entities = meta.get("total_unique_entities", 0)
+    issue = meta.get("ofac_date_of_issue")
+    issue_part = f" | OFAC list dated **{issue}**" if issue else ""
 
     table = _build_table(meta, os.path.join(data_dir, "chains"))
 
@@ -87,16 +96,18 @@ def update_readme(readme_path: str, data_dir: str) -> bool:
 
     updated = re.sub(
         r"> Last updated:.*",
-        f"> Last updated: **{last_updated}** | **{total_addresses} addresses** "
-        f"across **{total_entities} sanctioned entities**",
+        lambda _m: (
+            f"> Last updated: **{last_updated}**{issue_part} | **{total_addresses} addresses** "
+            f"across **{total_entities} sanctioned entities**"
+        ),
         readme,
         count=1,
     )
     # Replace the existing table block (header through its final row). The block
-    # runs until a blank line or end of file. re.escape avoids treating the
-    # replacement text as a regex template.
+    # runs until a blank line or end of file. A function replacement avoids
+    # treating the table text as a regex template.
     updated = re.sub(
-        re.escape(_TABLE_HEADER) + r".*?(?=\n\n|\Z)",
+        _TABLE_HEADER_RE + r".*?(?=\n\n|\Z)",
         lambda _m: table,
         updated,
         count=1,

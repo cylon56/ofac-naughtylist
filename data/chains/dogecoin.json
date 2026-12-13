@@ -1,0 +1,78 @@
+{
+  "address_count": 2,
+  "addresses": [
+    {
+      "address": "DHzAVdEoL3PjGeLWNdEJwwMA1CeQ9J9Cpo",
+      "address_checksum": null,
+      "address_normalized": "DHzAVdEoL3PjGeLWNdEJwwMA1CeQ9J9Cpo",
+      "chain": "dogecoin",
+      "chains": [
+        "dogecoin"
+      ],
+      "date_listed": "2026-07-13",
+      "entities": [
+        {
+          "entity_designation_date": "2026-07-13",
+          "entity_id": "57978",
+          "entity_name": "Rashevskyi Dmytro",
+          "party_type": "Individual",
+          "programs": [
+            "CYBER4"
+          ]
+        }
+      ],
+      "entity_designation_date": "2026-07-13",
+      "entity_id": "57978",
+      "entity_name": "Rashevskyi Dmytro",
+      "evm_compatible": false,
+      "first_seen": "2026-12-10",
+      "ofac_tickers": [
+        "DOGE"
+      ],
+      "programs": [
+        "CYBER4"
+      ],
+      "source_feature_ids": [
+        98896
+      ]
+    },
+    {
+      "address": "DTqpKQ96rqkTvHcohQQd9BksmgRjasHgGo",
+      "address_checksum": null,
+      "address_normalized": "DTqpKQ96rqkTvHcohQQd9BksmgRjasHgGo",
+      "chain": "dogecoin",
+      "chains": [
+        "dogecoin"
+      ],
+      "date_listed": "2026-07-13",
+      "entities": [
+        {
+          "entity_designation_date": "2026-07-13",
+          "entity_id": "57978",
+          "entity_name": "Rashevskyi Dmytro",
+          "party_type": "Individual",
+          "programs": [
+            "CYBER4"
+          ]
+        }
+      ],
+      "entity_designation_date": "2026-07-13",
+      "entity_id": "57978",
+      "entity_name": "Rashevskyi Dmytro",
+      "evm_compatible": false,
+      "first_seen": "2026-12-10",
+      "ofac_tickers": [
+        "DOGE"
+      ],
+      "programs": [
+        "CYBER4"
+      ],
+      "source_feature_ids": [
+        98900
+      ]
+    }
+  ],
+  "chain": "dogecoin",
+  "source_list": "SDN",
+  "source_xml_url": "https://sanctionslistservice.ofac.treas.gov/api/publicationpreview/exports/sdn_advanced.xml"
+}

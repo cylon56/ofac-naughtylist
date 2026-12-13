@@ -3,10 +3,29 @@
   "addresses": [
     {
       "address": "rnXyVQzgxZe7TR1EPzTkGj2jxH4LMJYh66",
+      "address_checksum": null,
+      "address_normalized": "rnXyVQzgxZe7TR1EPzTkGj2jxH4LMJYh66",
+      "chain": "ripple",
+      "chains": [
+        "ripple"
+      ],
       "date_listed": "2021-11-08",
-      "entity_id": 33854,
+      "entities": [
+        {
+          "entity_designation_date": "2021-11-08",
+          "entity_id": "33854",
+          "entity_name": "CHATEX",
+          "party_type": "Entity",
+          "programs": [
+            "CYBER2"
+          ]
+        }
+      ],
+      "entity_designation_date": "2021-11-08",
+      "entity_id": "33854",
       "entity_name": "CHATEX",
       "evm_compatible": false,
+      "first_seen": "2026-12-10",
       "ofac_tickers": [
         "XRP"
       ],
@@ -20,5 +39,5 @@
   ],
   "chain": "ripple",
   "source_list": "SDN",
-  "source_xml_url": "https://www.treasury.gov/ofac/downloads/sanctions/1.0/sdn_advanced.xml"
+  "source_xml_url": "https://sanctionslistservice.ofac.treas.gov/api/publicationpreview/exports/sdn_advanced.xml"
 }

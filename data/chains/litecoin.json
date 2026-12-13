@@ -3,10 +3,29 @@
   "addresses": [
     {
       "address": "LNf2JDiuunBz7GMDKFYHN4rq5meXWxiwfb",
+      "address_checksum": null,
+      "address_normalized": "LNf2JDiuunBz7GMDKFYHN4rq5meXWxiwfb",
+      "chain": "litecoin",
+      "chains": [
+        "litecoin"
+      ],
       "date_listed": "2024-05-28",
-      "entity_id": 43421,
+      "entities": [
+        {
+          "entity_designation_date": "2024-05-28",
+          "entity_id": "43421",
+          "entity_name": "Wang Yunhe",
+          "party_type": "Individual",
+          "programs": [
+            "CYBER2"
+          ]
+        }
+      ],
+      "entity_designation_date": "2024-05-28",
+      "entity_id": "43421",
       "entity_name": "Wang Yunhe",
       "evm_compatible": false,
+      "first_seen": "2026-12-10",
       "ofac_tickers": [
         "LTC"
       ],
@@ -19,10 +38,29 @@
     },
     {
       "address": "LNwgtMxcKUQ51dw7bQL1yPQjBVZh6QEqsd",
+      "address_checksum": null,
+      "address_normalized": "LNwgtMxcKUQ51dw7bQL1yPQjBVZh6QEqsd",
+      "chain": "litecoin",
+      "chains": [
+        "litecoin"
+      ],
       "date_listed": "2020-09-16",
-      "entity_id": 29585,
+      "entities": [
+        {
+          "entity_designation_date": "2020-09-16",
+          "entity_id": "29585",
+          "entity_name": "KARASAVIDI Dmitrii",
+          "party_type": "Individual",
+          "programs": [
+            "CYBER2"
+          ]
+        }
+      ],
+      "entity_designation_date": "2020-09-16",
+      "entity_id": "29585",
       "entity_name": "KARASAVIDI Dmitrii",
       "evm_compatible": false,
+      "first_seen": "2026-12-10",
       "ofac_tickers": [
         "LTC"
       ],
@@ -35,10 +73,30 @@
     },
     {
       "address": "LQAhYwwK5AR1JQiQPr7vu8Pu4b6qcxxvNB",
+      "address_checksum": null,
+      "address_normalized": "LQAhYwwK5AR1JQiQPr7vu8Pu4b6qcxxvNB",
+      "chain": "litecoin",
+      "chains": [
+        "litecoin"
+      ],
       "date_listed": "2021-04-15",
-      "entity_id": 30518,
+      "entities": [
+        {
+          "entity_designation_date": "2021-04-15",
+          "entity_id": "30518",
+          "entity_name": "Secondeye Solution",
+          "party_type": "Entity",
+          "programs": [
+            "CYBER2",
+            "ELECTION-EO13848"
+          ]
+        }
+      ],
+      "entity_designation_date": "2021-04-15",
+      "entity_id": "30518",
       "entity_name": "Secondeye Solution",
       "evm_compatible": false,
+      "first_seen": "2026-12-10",
       "ofac_tickers": [
         "LTC"
       ],
@@ -52,10 +110,30 @@
     },
     {
       "address": "LWnbjLYUfqeokfbWM4FcU7uk2FP2DSxuWS",
+      "address_checksum": null,
+      "address_normalized": "LWnbjLYUfqeokfbWM4FcU7uk2FP2DSxuWS",
+      "chain": "litecoin",
+      "chains": [
+        "litecoin"
+      ],
       "date_listed": "2020-09-10",
-      "entity_id": 29703,
+      "entities": [
+        {
+          "entity_designation_date": "2020-09-10",
+          "entity_id": "29703",
+          "entity_name": "Andreyev Anton Nikolaeyvich",
+          "party_type": "Individual",
+          "programs": [
+            "CYBER2",
+            "ELECTION-EO13848"
+          ]
+        }
+      ],
+      "entity_designation_date": "2020-09-10",
+      "entity_id": "29703",
       "entity_name": "Andreyev Anton Nikolaeyvich",
       "evm_compatible": false,
+      "first_seen": "2026-12-10",
       "ofac_tickers": [
         "LTC"
       ],
@@ -69,10 +147,30 @@
     },
     {
       "address": "LaYUy1DGfVSuSF5KbPhbLrm8kRotqiwUJn",
+      "address_checksum": null,
+      "address_normalized": "LaYUy1DGfVSuSF5KbPhbLrm8kRotqiwUJn",
+      "chain": "litecoin",
+      "chains": [
+        "litecoin"
+      ],
       "date_listed": "2020-09-10",
-      "entity_id": 29703,
+      "entities": [
+        {
+          "entity_designation_date": "2020-09-10",
+          "entity_id": "29703",
+          "entity_name": "Andreyev Anton Nikolaeyvich",
+          "party_type": "Individual",
+          "programs": [
+            "CYBER2",
+            "ELECTION-EO13848"
+          ]
+        }
+      ],
+      "entity_designation_date": "2020-09-10",
+      "entity_id": "29703",
       "entity_name": "Andreyev Anton Nikolaeyvich",
       "evm_compatible": false,
+      "first_seen": "2026-12-10",
       "ofac_tickers": [
         "LTC"
       ],
@@ -86,10 +184,29 @@
     },
     {
       "address": "LaizKtS5DUhPuP1nTQcc83MS7HwK6vk85z",
+      "address_checksum": null,
+      "address_normalized": "LaizKtS5DUhPuP1nTQcc83MS7HwK6vk85z",
+      "chain": "litecoin",
+      "chains": [
+        "litecoin"
+      ],
       "date_listed": "2019-08-21",
-      "entity_id": 26323,
+      "entities": [
+        {
+          "entity_designation_date": "2019-08-21",
+          "entity_id": "26323",
+          "entity_name": "Zheng Guanghua",
+          "party_type": "Individual",
+          "programs": [
+            "SDNTK"
+          ]
+        }
+      ],
+      "entity_designation_date": "2019-08-21",
+      "entity_id": "26323",
       "entity_name": "Zheng Guanghua",
       "evm_compatible": false,
+      "first_seen": "2026-12-10",
       "ofac_tickers": [
         "LTC"
       ],
@@ -102,10 +219,29 @@
     },
     {
       "address": "LbPAqHvemZBv3pvAqiAtDnZ3U1t6EziaL1",
+      "address_checksum": null,
+      "address_normalized": "LbPAqHvemZBv3pvAqiAtDnZ3U1t6EziaL1",
+      "chain": "litecoin",
+      "chains": [
+        "litecoin"
+      ],
       "date_listed": "2026-07-13",
-      "entity_id": 57978,
+      "entities": [
+        {
+          "entity_designation_date": "2026-07-13",
+          "entity_id": "57978",
+          "entity_name": "Rashevskyi Dmytro",
+          "party_type": "Individual",
+          "programs": [
+            "CYBER4"
+          ]
+        }
+      ],
+      "entity_designation_date": "2026-07-13",
+      "entity_id": "57978",
       "entity_name": "Rashevskyi Dmytro",
       "evm_compatible": false,
+      "first_seen": "2026-12-10",
       "ofac_tickers": [
         "LTC"
       ],
@@ -118,10 +254,29 @@
     },
     {
       "address": "LcP1DumXkNJbBtSYD3XxAfsJ2nZR5hLdpM",
+      "address_checksum": null,
+      "address_normalized": "LcP1DumXkNJbBtSYD3XxAfsJ2nZR5hLdpM",
+      "chain": "litecoin",
+      "chains": [
+        "litecoin"
+      ],
       "date_listed": "2026-07-13",
-      "entity_id": 57978,
+      "entities": [
+        {
+          "entity_designation_date": "2026-07-13",
+          "entity_id": "57978",
+          "entity_name": "Rashevskyi Dmytro",
+          "party_type": "Individual",
+          "programs": [
+            "CYBER4"
+          ]
+        }
+      ],
+      "entity_designation_date": "2026-07-13",
+      "entity_id": "57978",
       "entity_name": "Rashevskyi Dmytro",
       "evm_compatible": false,
+      "first_seen": "2026-12-10",
       "ofac_tickers": [
         "LTC"
       ],
@@ -134,10 +289,40 @@
     },
     {
       "address": "LeKvNdNEzgQkzVVnRdV3fAu2DSF1nLsNw6",
+      "address_checksum": null,
+      "address_normalized": "LeKvNdNEzgQkzVVnRdV3fAu2DSF1nLsNw6",
+      "chain": "litecoin",
+      "chains": [
+        "litecoin"
+      ],
       "date_listed": "2021-04-15",
-      "entity_id": 30518,
+      "entities": [
+        {
+          "entity_designation_date": "2021-04-15",
+          "entity_id": "30518",
+          "entity_name": "Secondeye Solution",
+          "party_type": "Entity",
+          "programs": [
+            "CYBER2",
+            "ELECTION-EO13848"
+          ]
+        },
+        {
+          "entity_designation_date": "2021-04-15",
+          "entity_id": "30520",
+          "entity_name": "RAZA Mujtaba Ali",
+          "party_type": "Individual",
+          "programs": [
+            "CYBER2",
+            "ELECTION-EO13848"
+          ]
+        }
+      ],
+      "entity_designation_date": "2021-04-15",
+      "entity_id": "30518",
       "entity_name": "Secondeye Solution",
       "evm_compatible": false,
+      "first_seen": "2026-12-10",
       "ofac_tickers": [
         "LTC"
       ],
@@ -152,16 +337,36 @@
     },
     {
       "address": "Leo3j36nn1JcsUQruytQhFUdCdCH5YHMR3",
+      "address_checksum": null,
+      "address_normalized": "Leo3j36nn1JcsUQruytQhFUdCdCH5YHMR3",
+      "chain": "litecoin",
+      "chains": [
+        "litecoin"
+      ],
       "date_listed": "2020-09-10",
-      "entity_id": 29702,
+      "entities": [
+        {
+          "entity_designation_date": "2020-09-10",
+          "entity_id": "29702",
+          "entity_name": "Lifshits Artem Mikhaylovich",
+          "party_type": "Individual",
+          "programs": [
+            "ELECTION-EO13848",
+            "CYBER2"
+          ]
+        }
+      ],
+      "entity_designation_date": "2020-09-10",
+      "entity_id": "29702",
       "entity_name": "Lifshits Artem Mikhaylovich",
       "evm_compatible": false,
+      "first_seen": "2026-12-10",
       "ofac_tickers": [
         "LTC"
       ],
       "programs": [
-        "ELECTION-EO13848",
-        "CYBER2"
+        "CYBER2",
+        "ELECTION-EO13848"
       ],
       "source_feature_ids": [
         36617
@@ -169,10 +374,30 @@
     },
     {
       "address": "LgwmgYnraU2uBWHVFUDgAmFCPYj5Yw8C9L",
+      "address_checksum": null,
+      "address_normalized": "LgwmgYnraU2uBWHVFUDgAmFCPYj5Yw8C9L",
+      "chain": "litecoin",
+      "chains": [
+        "litecoin"
+      ],
       "date_listed": "2021-04-15",
-      "entity_id": 30518,
+      "entities": [
+        {
+          "entity_designation_date": "2021-04-15",
+          "entity_id": "30518",
+          "entity_name": "Secondeye Solution",
+          "party_type": "Entity",
+          "programs": [
+            "CYBER2",
+            "ELECTION-EO13848"
+          ]
+        }
+      ],
+      "entity_designation_date": "2021-04-15",
+      "entity_id": "30518",
       "entity_name": "Secondeye Solution",
       "evm_compatible": false,
+      "first_seen": "2026-12-10",
       "ofac_tickers": [
         "LTC"
       ],
@@ -186,10 +411,30 @@
     },
     {
       "address": "M8yFL6SFC6TreATegTyuSYkDfDRbisdpT3",
+      "address_checksum": null,
+      "address_normalized": "M8yFL6SFC6TreATegTyuSYkDfDRbisdpT3",
+      "chain": "litecoin",
+      "chains": [
+        "litecoin"
+      ],
       "date_listed": "2024-09-26",
-      "entity_id": 50641,
+      "entities": [
+        {
+          "entity_designation_date": "2024-09-26",
+          "entity_id": "50641",
+          "entity_name": "Cryptex",
+          "party_type": "Entity",
+          "programs": [
+            "CYBER2",
+            "RUSSIA-EO14024"
+          ]
+        }
+      ],
+      "entity_designation_date": "2024-09-26",
+      "entity_id": "50641",
       "entity_name": "Cryptex",
       "evm_compatible": false,
+      "first_seen": "2026-12-10",
       "ofac_tickers": [
         "LTC"
       ],
@@ -203,10 +448,29 @@
     },
     {
       "address": "ltc1qr8ntsedq8tv0svmxqhzvdcdl5k7kntdmnhwep7",
+      "address_checksum": null,
+      "address_normalized": "ltc1qr8ntsedq8tv0svmxqhzvdcdl5k7kntdmnhwep7",
+      "chain": "litecoin",
+      "chains": [
+        "litecoin"
+      ],
       "date_listed": "2026-07-13",
-      "entity_id": 57975,
+      "entities": [
+        {
+          "entity_designation_date": "2026-07-13",
+          "entity_id": "57975",
+          "entity_name": "First VPN Service",
+          "party_type": "Entity",
+          "programs": [
+            "CYBER4"
+          ]
+        }
+      ],
+      "entity_designation_date": "2026-07-13",
+      "entity_id": "57975",
       "entity_name": "First VPN Service",
       "evm_compatible": false,
+      "first_seen": "2026-12-10",
       "ofac_tickers": [
         "LTC"
       ],
@@ -220,5 +484,5 @@
   ],
   "chain": "litecoin",
   "source_list": "SDN",
-  "source_xml_url": "https://www.treasury.gov/ofac/downloads/sanctions/1.0/sdn_advanced.xml"
+  "source_xml_url": "https://sanctionslistservice.ofac.treas.gov/api/publicationpreview/exports/sdn_advanced.xml"
 }

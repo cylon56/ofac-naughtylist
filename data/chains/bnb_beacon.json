@@ -1,0 +1,43 @@
+{
+  "address_count": 1,
+  "addresses": [
+    {
+      "address": "bnb136ns6lfw4zs5hg4n85vdthaad7hq5m4gtkgf23",
+      "address_checksum": null,
+      "address_normalized": "bnb136ns6lfw4zs5hg4n85vdthaad7hq5m4gtkgf23",
+      "chain": "bnb_beacon",
+      "chains": [
+        "bnb_beacon"
+      ],
+      "date_listed": "2026-08-07",
+      "entities": [
+        {
+          "entity_designation_date": "2026-08-07",
+          "entity_id": "58258",
+          "entity_name": "CRYPTO HOME DMCC",
+          "party_type": "Entity",
+          "programs": [
+            "SDGT"
+          ]
+        }
+      ],
+      "entity_designation_date": "2026-08-07",
+      "entity_id": "58258",
+      "entity_name": "CRYPTO HOME DMCC",
+      "evm_compatible": false,
+      "first_seen": "2026-12-10",
+      "ofac_tickers": [
+        "BNB"
+      ],
+      "programs": [
+        "SDGT"
+      ],
+      "source_feature_ids": [
+        99986
+      ]
+    }
+  ],
+  "chain": "bnb_beacon",
+  "source_list": "SDN",
+  "source_xml_url": "https://sanctionslistservice.ofac.treas.gov/api/publicationpreview/exports/sdn_advanced.xml"
+}

@@ -2,18 +2,32 @@ name: Update the naughtylist
 
 on:
   schedule:
-    # Run daily at 00:00 UTC
-    - cron: '0 0 * * *'
+    # Every 6 hours at :17 (off the top of the hour to avoid scheduler congestion)
+    - cron: '17 */6 * * *'
   workflow_dispatch:
     # Allow manual trigger
+  push:
+    # Redeploy when the site/API changes; the copies in data/ are gitignored
+    # build artifacts, so they no longer show up as a data diff.
+    branches: [main]
+    paths: ['static/**', 'worker/**', 'wrangler.jsonc', 'src/**']
+
+concurrency:
+  group: update-ofac-data
+  cancel-in-progress: false
 
 permissions:
   contents: write
+  issues: write
 
 jobs:
   update:
     runs-on: ubuntu-latest
     timeout-minutes: 30
+    env:
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+      CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+      NAUGHTYLIST_BASE_URL: https://ofac.naughtylist.net
 
     steps:
       - name: Checkout repository
@@ -22,10 +36,15 @@ jobs:
       - name: Set up Python
         uses: actions/setup-python@v5
         with:
-          python-version: '3.11'
+          python-version: '3.12'
+          cache: pip
+          cache-dependency-path: requirements*.txt
 
       - name: Install dependencies
-        run: pip install -r requirements.txt
+        run: pip install -r requirements-dev.txt
+
+      - name: Run tests
+        run: pytest tests/ -q
 
       - name: Run update pipeline
         run: python -m src.main
@@ -33,7 +52,12 @@ jobs:
       - name: Check for changes
         id: diff
         run: |
-          git diff --quiet data/ README.md && echo "changed=false" >> $GITHUB_OUTPUT || echo "changed=true" >> $GITHUB_OUTPUT
+          git add -N data/ README.md
+          if git diff --quiet -- data/ README.md; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
 
       - name: Commit and push changes
         if: steps.diff.outputs.changed == 'true'
@@ -44,4 +68,43 @@ jobs:
           TIMESTAMP=$(date -u +"%Y-%m-%d %H:%M UTC")
           ADDR_COUNT=$(python -c "import json; print(json.load(open('data/metadata.json'))['total_addresses'])")
           git commit -m "naughtylist updated — ${TIMESTAMP} — ${ADDR_COUNT} addresses checked twice"
-          git push
+          git pull --rebase origin "${GITHUB_REF_NAME}"
+          git push origin "HEAD:${GITHUB_REF_NAME}"
+
+      - name: Report unmapped tickers
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          TICKERS=$(python -c "import json; print(', '.join(json.load(open('data/metadata.json')).get('unmapped_tickers') or []))")
+          if [ -z "$TICKERS" ]; then
+            echo "No unmapped tickers."
+            exit 0
+          fi
+          echo "::warning::Unmapped OFAC tickers: ${TICKERS}"
+          gh label create unmapped-ticker --color D93F0B \
+            --description "OFAC ticker missing from config/chain_mapping.yaml" 2>/dev/null || true
+          BODY=$(printf '%s\n' \
+            "OFAC lists digital currency addresses under ticker(s) that are not in \`config/chain_mapping.yaml\`:" \
+            "" \
+            "**${TICKERS}**" \
+            "" \
+            "Their addresses are published in \`data/chains/unknown.json\` until a mapping is added to \`direct_mappings\` (or \`multi_chain_tickers\`)." \
+            "" \
+            "Last seen by run ${GITHUB_SERVER_URL}/${GITHUB_REPOSITORY}/actions/runs/${GITHUB_RUN_ID}.")
+          ISSUE=$(gh issue list --label unmapped-ticker --state open --limit 1 --json number --jq '.[0].number // empty')
+          if [ -n "$ISSUE" ]; then
+            gh issue edit "$ISSUE" --title "Unmapped OFAC ticker(s): ${TICKERS}" --body "$BODY"
+          else
+            gh issue create --label unmapped-ticker --title "Unmapped OFAC ticker(s): ${TICKERS}" --body "$BODY"
+          fi
+
+      - name: Set up Node
+        if: env.CLOUDFLARE_API_TOKEN != '' && (steps.diff.outputs.changed == 'true' || github.event_name != 'schedule')
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Deploy to Cloudflare Workers
+        # Skipped until CLOUDFLARE_API_TOKEN / CLOUDFLARE_ACCOUNT_ID secrets are set.
+        if: env.CLOUDFLARE_API_TOKEN != '' && (steps.diff.outputs.changed == 'true' || github.event_name != 'schedule')
+        run: npx --yes wrangler@4 deploy
