@@ -4,10 +4,9 @@
   "main": "worker/index.js",
   "compatibility_date": "2026-10-20",
   "workers_dev": true,
-  // Attach a custom domain or route once DNS is configured on Cloudflare:
-  // "routes": [
-  //   { "pattern": "ofac.example.com", "custom_domain": true }
-  // ],
+  "routes": [
+    { "pattern": "ofac.naughtylist.net", "custom_domain": true }
+  ],
   "assets": {
     "directory": "./data",
     "binding": "ASSETS",

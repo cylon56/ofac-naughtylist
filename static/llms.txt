@@ -2,7 +2,7 @@
 
 > Free, daily-updated U.S. Treasury OFAC SDN digital currency sanctions dataset, REST lookup API, privacy-preserving k-anonymity API, and read-only MCP server.
 
-Base URL: deployed Cloudflare Worker origin (e.g. `https://ofac-naughtylist.<subdomain>.workers.dev` or your custom domain).
+Base URL: `https://ofac.naughtylist.net` (Cloudflare Workers + Static Assets).
 
 ## Live Worker API
 
