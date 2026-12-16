@@ -17,9 +17,9 @@
     "zcash": 4
   },
   "dataset_sha256": "beb6f56beff4d0c1a7e86cd4f61638860d2bb37647034bcdc2d7443d15977cf4",
-  "last_checked": "2026-12-16T08:35:26Z",
+  "last_checked": "2026-12-16T21:04:57Z",
   "last_updated": "2026-11-20T06:55:50Z",
-  "ofac_date_of_issue": "2026-12-15",
+  "ofac_date_of_issue": "2026-12-16",
   "ofac_tickers_found": [
     "ARB",
     "BCH",
@@ -44,7 +44,7 @@
   ],
   "schema_version": "2.0.0",
   "source_list": "SDN",
-  "source_xml_sha256": "bcc8a793ea491e9dded27f04ae93782cf7e9b10f508db6b35b19235af7f4d5f7",
+  "source_xml_sha256": "6aeb4fb8ca6b6b85ff384a7ad1d9b3d94a14a394078e4d7f813253eb0d0ecd91",
   "source_xml_url": "https://sanctionslistservice.ofac.treas.gov/api/publicationpreview/exports/sdn_advanced.xml",
   "total_addresses": 1065,
   "total_unique_entities": 114,
