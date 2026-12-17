@@ -44,7 +44,7 @@ curl https://ofac.naughtylist.net/chains/evm.json
 
 ## Current sanctions snapshot
 
-> Last updated: **2026-11-20** | OFAC list dated **2026-12-16** | **1065 addresses** across **114 sanctioned entities**
+> Last updated: **2026-11-20** | OFAC list dated **2026-12-17** | **1065 addresses** across **114 sanctioned entities**
 
 | Chain | Addresses | Latest Designation | File |
 | ----- | --------: | ------------------ | ---- |
